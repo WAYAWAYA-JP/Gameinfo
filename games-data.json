@@ -580,6 +580,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/clair-obscur-expedition-33/info/",
         "date": "2026-11-28"
+      },
+      {
+        "title": "Resident Evil 4 (2023)",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Resident Evil 4 (2023)がVariousで-79%セール中です。",
+        "price": "$8.46",
+        "originalPrice": "",
+        "discount": "-79%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/resident-evil-4-2023/info/",
+        "date": "2026-11-28"
       }
     ],
     "review": [
@@ -985,8 +997,21 @@
         "url": "https://automaton-media.com/articles/newsjp/20261128-481458/",
         "date": "2026-11-28",
         "is_translated": false
+      },
+      {
+        "title": "【Queen's Domain review: The finest metroidvania ...】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Queen's Domain review: The finest metroidvania ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
+        "date": "2026-11-28",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-11-28T06:20:26.523587"
+  "last_updated": "2026-11-28T17:22:31.548733"
 }
