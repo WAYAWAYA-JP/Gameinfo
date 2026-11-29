@@ -186,42 +186,6 @@
     ],
     "sale": [
       {
-        "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "platform": "Various",
-        "type": "sale",
-        "description": "S.T.A.L.K.E.R. 2: Heart of ChornobylがVariousで-43%セール中です。",
-        "price": "$34.39",
-        "originalPrice": "",
-        "discount": "-43%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/stalker-2-heart-of-chornobyl/info/",
-        "date": "2026-11-22"
-      },
-      {
-        "title": "Ready Or Not",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Ready Or NotがVariousで-59%セール中です。",
-        "price": "$20.45",
-        "originalPrice": "",
-        "discount": "-59%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/ready-or-not/info/",
-        "date": "2026-11-22"
-      },
-      {
-        "title": "RoboCop: Rogue City",
-        "platform": "Various",
-        "type": "sale",
-        "description": "RoboCop: Rogue CityがVariousで-93%セール中です。",
-        "price": "$2.81",
-        "originalPrice": "",
-        "discount": "-93%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/robocop-rogue-city/info/",
-        "date": "2026-11-22"
-      },
-      {
         "title": "Resident Evil Requiem",
         "platform": "Various",
         "type": "sale",
@@ -596,110 +560,6 @@
     ],
     "review": [
       {
-        "title": "【古書店経営ゲーム「Tiny Bookshop」の販売が遂に100万本を突破、初のDLC「Art...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【古書店経営ゲーム「Tiny Bookshop」の販売が遂に100万本を突破、初のDLC「Art...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173077.html",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
-        "title": "【新作『デジモンアリシオン』を先行プレイ！ 初心者の主人公と一緒に覚えるカードバトル、“進化”と...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【新作『デジモンアリシオン』を先行プレイ！ 初心者の主人公と一緒に覚えるカードバトル、“進化”と...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/11/24/191464.html",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
-        "title": "【『GTA6』にて「鳥類図鑑を爆速コンプ」する野鳥専門家あらわる。生息地は“経験”で探る、プロの...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『GTA6』にて「鳥類図鑑を爆速コンプ」する野鳥専門家あらわる。生息地は“経験”で探る、プロの...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261124-480679/",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
-        "title": "【高評価Steam終末村ホラー『Leviathan: Rhino』に“日本語改善アプデ”到来。巨...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【高評価Steam終末村ホラー『Leviathan: Rhino』に“日本語改善アプデ”到来。巨...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261124-480622/",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
-        "title": "【魔女っ子パリィローグライク『Witch the Showdown』さっそく「非常に好評」で人気...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【魔女っ子パリィローグライク『Witch the Showdown』さっそく「非常に好評」で人気...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261124-480706/",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
-        "title": "【ダーク西部劇ソウルライクFPS「Guns of Eschaton」のCo-opプレイを紹介する...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【ダーク西部劇ソウルライクFPS「Guns of Eschaton」のCo-opプレイを紹介する...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173129.html",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
-        "title": "【バブル時代の日本が支配した架空のアメリカを描く「昭和米国物語」の発売日が2027年10月28日...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【バブル時代の日本が支配した架空のアメリカを描く「昭和米国物語」の発売日が2027年10月28日...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173083.html",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
-        "title": "【『閃乱カグラ』シリーズ最新作『シノビNEXUS ―閃乱カグラ―』11月29日に配信決定！引き直...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【『閃乱カグラ』シリーズ最新作『シノビNEXUS ―閃乱カグラ―』11月29日に配信決定！引き直...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/11/24/191495.html",
-        "date": "2026-11-24",
-        "is_translated": false
-      },
-      {
         "title": "【基本プレイ無料『閃乱カグラ』新作スマホRPG『シノビNEXUS』は、シノビを“愛でる”手段がぎ...】",
         "platform": "AUTOMATON",
         "type": "review",
@@ -1013,5 +873,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-28T19:48:04.481537"
+  "last_updated": "2026-11-29T01:53:00.104578"
 }
