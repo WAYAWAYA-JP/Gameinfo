@@ -484,6 +484,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/the-alters/info/",
         "date": "2026-12-01"
+      },
+      {
+        "title": "Stray",
+        "platform": "Various",
+        "type": "sale",
+        "description": "StrayがVariousで-50%セール中です。",
+        "price": "$14.95",
+        "originalPrice": "",
+        "discount": "-50%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/stray/info/",
+        "date": "2026-12-01"
       }
     ],
     "review": [
@@ -798,8 +810,73 @@
         "url": "https://doope.jp/2026/12173318.html",
         "date": "2026-12-01",
         "is_translated": false
+      },
+      {
+        "title": "【フリュー新作『アスターコード』先行プレイ感想。ちゃんと難しい、「基礎」があるフリュー式正統派ソ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【フリュー新作『アスターコード』先行プレイ感想。ちゃんと難しい、「基礎」があるフリュー式正統派ソ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/astercord-20261201-481786/",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "【本格ドレス仕立て屋ゲーム「Dressmaker」に新たな生地やニューゲーム+を導入する次期アッ...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【本格ドレス仕立て屋ゲーム「Dressmaker」に新たな生地やニューゲーム+を導入する次期アッ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173326.html",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "【発表されたばかりの『アスターコード』先行プレイレポをいち早くお届け！ 終末世界のソウルライクA...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【発表されたばかりの『アスターコード』先行プレイレポをいち早くお届け！ 終末世界のソウルライクA...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/01/191926.html",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "【『ドラクエモンスターズ4』「体験版をプレイ済み」派と「製品版でイチから遊ぶ」派、果たしてどちら...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【『ドラクエモンスターズ4』「体験版をプレイ済み」派と「製品版でイチから遊ぶ」派、果たしてどちら...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/01/191924.html",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "【Indie devs \"devastated\" after Valve cancels Feb...：レビュー】",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "【Indie devs \"devastated\" after Valve cancels Feb...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
+        "date": "2026-12-01",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-01T09:43:46.678574"
+  "last_updated": "2026-12-01T14:18:53.795699"
 }
