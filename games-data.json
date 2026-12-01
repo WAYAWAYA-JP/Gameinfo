@@ -472,6 +472,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/pragmata/info/",
         "date": "2026-11-30"
+      },
+      {
+        "title": "The Alters",
+        "platform": "Various",
+        "type": "sale",
+        "description": "The AltersがVariousで-66%セール中です。",
+        "price": "$11.85",
+        "originalPrice": "",
+        "discount": "-66%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/the-alters/info/",
+        "date": "2026-12-01"
       }
     ],
     "review": [
@@ -760,8 +772,34 @@
         "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
         "date": "2026-11-30",
         "is_translated": true
+      },
+      {
+        "title": "【基本プレイ無料SRPG×SLG『三國志 戦棋版』サービス始動、『FFタクティクス』コラボも開幕...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料SRPG×SLG『三國志 戦棋版』サービス始動、『FFタクティクス』コラボも開幕...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481856/",
+        "date": "2026-12-01",
+        "is_translated": false
+      },
+      {
+        "title": "【“Doc”の刷新やランクマッチプレイリストの大幅な変更を含む「Rainbow Six Sieg...】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【“Doc”の刷新やランクマッチプレイリストの大幅な変更を含む「Rainbow Six Sieg...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173318.html",
+        "date": "2026-12-01",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-01T01:36:13.056048"
+  "last_updated": "2026-12-01T09:43:46.678574"
 }
