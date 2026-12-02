@@ -170,6 +170,18 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/arc-system-works-evo-collection-holiday-encore",
         "date": "2026-11-30"
+      },
+      {
+        "title": "Cursed Gate bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Cursed Gate bundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/cursed-gate-bundle",
+        "date": "2026-12-02"
       }
     ],
     "sale": [
@@ -952,8 +964,60 @@
         "url": "https://automaton-media.com/articles/newsjp/20261202-482182/",
         "date": "2026-12-02",
         "is_translated": false
+      },
+      {
+        "title": "【Thief: The Dark Project Remastered review: A ne...】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Thief: The Dark Project Remastered review: A ne...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
+        "date": "2026-12-02",
+        "is_translated": true
+      },
+      {
+        "title": "【SteelSeries Sensei Pro review】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【SteelSeries Sensei Pro review】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-sensei-pro-review/",
+        "date": "2026-12-02",
+        "is_translated": true
+      },
+      {
+        "title": "【Razer Huntsman V3 HE Magnetic 8KHz TKL gaming k...：レビュー】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Razer Huntsman V3 HE Magnetic 8KHz TKL gaming k...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/gaming-keyboards/razer-huntsman-v3-he-magnetic-8-khz-tenkeyless-review/",
+        "date": "2026-12-02",
+        "is_translated": true
+      },
+      {
+        "title": "【Apple Studio Display XDR monitor review】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Apple Studio Display XDR monitor review】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/",
+        "date": "2026-12-02",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-02T10:32:55.814182"
+  "last_updated": "2026-12-02T16:34:41.013756"
 }
