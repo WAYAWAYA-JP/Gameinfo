@@ -174,66 +174,6 @@
     ],
     "sale": [
       {
-        "title": "FINAL FANTASY VII REBIRTH",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REBIRTHがSteamで85% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥6,578",
-        "discount": "85% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2909400",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "FINAL FANTASY VII REMAKE INTERGRADE",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REMAKE INTERGRADEがSteamで82% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥5,478",
-        "discount": "82% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1462040",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "CONTROL Resonant",
-        "platform": "Various",
-        "type": "sale",
-        "description": "CONTROL ResonantがVariousで-34%セール中です。",
-        "price": "$39.31",
-        "originalPrice": "",
-        "discount": "-34%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/control-resonant/info/",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "007 First Light",
-        "platform": "Various",
-        "type": "sale",
-        "description": "007 First LightがVariousで-50%セール中です。",
-        "price": "$34.99",
-        "originalPrice": "",
-        "discount": "-50%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/007-first-light/info/",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "STAR WARS: Galactic Racer™",
-        "platform": "Various",
-        "type": "sale",
-        "description": "STAR WARS: Galactic Racer™がVariousで-29%セール中です。",
-        "price": "$42.59",
-        "originalPrice": "",
-        "discount": "-29%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/star-wars-galactic-racer/info/",
-        "date": "2026-11-25"
-      },
-      {
         "title": "SILENT HILL f",
         "platform": "Steam",
         "type": "sale",
@@ -496,35 +436,33 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/stray/info/",
         "date": "2026-12-01"
+      },
+      {
+        "title": "Bread & Fred",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Bread & FredがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/bread-and-fred/info/",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "Horizon Forbidden West Complete Edition",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Horizon Forbidden West Complete EditionがVariousで-16%セール中です。",
+        "price": "$50.39",
+        "originalPrice": "",
+        "discount": "-16%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/horizon-forbidden-west-complete-edition/info/",
+        "date": "2026-12-02"
       }
     ],
     "review": [
-      {
-        "title": "【基本プレイ無料着せ替えオープンワールド『インフィニティニキ』大型アプデVer.3.0では「銃を...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料着せ替えオープンワールド『インフィニティニキ』大型アプデVer.3.0では「銃を...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261127-481372/",
-        "date": "2026-11-27",
-        "is_translated": false
-      },
-      {
-        "title": "【電動エルゴノミクスチェア「LiberNovo Omni Gen」は長時間ゲーマー/ライターを救...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【電動エルゴノミクスチェア「LiberNovo Omni Gen」は長時間ゲーマー/ライターを救...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173235.html",
-        "date": "2026-11-27",
-        "is_translated": false
-      },
       {
         "title": "【MMORPG『メイプルストーリー』大型アプデ「OVERDRIVE」盛りだくさんな詳細お披露目。...：レビュー】",
         "platform": "AUTOMATON",
@@ -875,8 +813,86 @@
         "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
         "date": "2026-12-01",
         "is_translated": true
+      },
+      {
+        "title": "【『サブノーティカ2』に初大型アプデで人気再燃中。タールまみれの巨大新エリアを新型メカで“殴って...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『サブノーティカ2』に初大型アプデで人気再燃中。タールまみれの巨大新エリアを新型メカで“殴って...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482091/",
+        "date": "2026-12-02",
+        "is_translated": false
+      },
+      {
+        "title": "【2027年内の導入を予定している新コンテンツをまとめた「Enshrouded」のロードマップが...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【2027年内の導入を予定している新コンテンツをまとめた「Enshrouded」のロードマップが...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173375.html",
+        "date": "2026-12-02",
+        "is_translated": false
+      },
+      {
+        "title": "【「Gothic 1 Remake」特集第3回：歴史的名作はどう生まれ変わったのか、忘れられない...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【「Gothic 1 Remake」特集第3回：歴史的名作はどう生まれ変わったのか、忘れられない...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12172978.html",
+        "date": "2026-12-02",
+        "is_translated": false
+      },
+      {
+        "title": "【映画「ストリートファイター」のデジタル配信が本日解禁、8分を超える吹き替え版の長尺プレビュー映像も】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【映画「ストリートファイター」のデジタル配信が本日解禁、8分を超える吹き替え版の長尺プレビュー映像も】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173345.html",
+        "date": "2026-12-02",
+        "is_translated": false
+      },
+      {
+        "title": "【傑作Sci-Fi工場建築運用シム「Satisfactory」のクリスマスイベント“FICSMA...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【傑作Sci-Fi工場建築運用シム「Satisfactory」のクリスマスイベント“FICSMA...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173341.html",
+        "date": "2026-12-02",
+        "is_translated": false
+      },
+      {
+        "title": "【Megaspeed reportedly had over $13 billion in Nv...：レビュー】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Megaspeed reportedly had over $13 billion in Nv...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
+        "date": "2026-12-01",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-01T14:18:53.795699"
+  "last_updated": "2026-12-02T06:33:11.737303"
 }
