@@ -544,6 +544,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/warhammer-40000-dawn-of-war-iv/info/",
         "date": "2026-12-03"
+      },
+      {
+        "title": "Resident Evil Requiem",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Resident Evil RequiemがVariousで-47%セール中です。",
+        "price": "$37.23",
+        "originalPrice": "",
+        "discount": "-47%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/resident-evil-requiem/info/",
+        "date": "2026-12-03"
       }
     ],
     "review": [
@@ -1040,8 +1052,21 @@
         "url": "https://www.polygon.com/ryan-gosling-project-hail-mary-best-film-2026/",
         "date": "2026-12-03",
         "is_translated": true
+      },
+      {
+        "title": "【スケイヴンの残虐な暗殺者を描くステルス系アクションプラットフォーマー「Warhammer Ag...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【スケイヴンの残虐な暗殺者を描くステルス系アクションプラットフォーマー「Warhammer Ag...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173484.html",
+        "date": "2026-12-03",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-03T20:51:52.252665"
+  "last_updated": "2026-12-03T23:47:41.249995"
 }
