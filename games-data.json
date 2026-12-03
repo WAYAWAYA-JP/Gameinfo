@@ -1,43 +1,6 @@
 {
   "pc": {
-    "free": [
-      {
-        "title": "Mark of the Deep",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "『Mark of the Deep』は、緻密なストーリー展開と、高く評価されているメトロイドヴァニアやソウルライクゲームの要素を組み合わせた壮大な海賊アドベンチャーです。プレイヤーは海賊ルーキーとして、呪われた島の謎を解き明かし、行方不明の仲間たちを探し出す旅に出ることになります！",
-        "price": "無料",
-        "originalPrice": "¥23",
-        "discount": "100% OFF",
-        "deadline": "2026年11月26日まで",
-        "url": "https://store.epicgames.com/ja/p/2fd257a6cd80405a833f9004ff07993a",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "ファイアストン - 放置クリッカーオンラインRPG",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "『Firestone: Online Idle RPG』は放置系RPGのマルチプレイファンタジーゲーム。ヒーロー🧙‍♂️を集め、装備やスキルを強化し、放置バトルに送り出すか、連続クリッカーで強いボスを倒しましょう！ギルドフレンドとチャットしたり、PvP対戦⚔️もできます。遊び方はあなた次第！",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月03日まで",
-        "url": "https://store.epicgames.com/ja/p/1185abfe7c554a1e8c528aba37bf3d0f",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Bread and Fred",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see …",
-        "price": "無料",
-        "originalPrice": "¥14",
-        "discount": "100% OFF",
-        "deadline": "2026年12月03日まで",
-        "url": "https://store.epicgames.com/ja/p/3435439bd89847608f5299fb297d1466",
-        "date": "2026-11-26"
-      }
-    ],
+    "free": [],
     "bundle": [
       {
         "title": "Pixel Traditions 5 Bundle",
@@ -197,102 +160,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "SILENT HILL f",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "SILENT HILL fがSteamで72% OFFセール中です。",
-        "price": "¥2,402",
-        "originalPrice": "¥8,580",
-        "discount": "72% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2947440",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "SILENT HILL 2 & SILENT HILL f スタンダードデュアルパック",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "SILENT HILL 2 & SILENT HILL f スタンダードデュアルパックがSteamで65% OFFセール中です。",
-        "price": "¥4,312",
-        "originalPrice": "¥12,320",
-        "discount": "65% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1412913",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "SILENT HILL 2",
-        "platform": "Various",
-        "type": "sale",
-        "description": "SILENT HILL 2がVariousで-72%セール中です。",
-        "price": "$19.59",
-        "originalPrice": "",
-        "discount": "-72%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/silent-hill-2/info/",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Ghost of Tsushima DIRECTOR'S CUT",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Ghost of Tsushima DIRECTOR'S CUTがSteamで50% OFFセール中です。",
-        "price": "¥3,795",
-        "originalPrice": "¥7,590",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2215430",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Contractor: The Clean Up Part II",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Contractor: The Clean Up Part IIがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/contractor-the-clean-up-part-ii/info/",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Monster Hunter Wilds",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Monster Hunter WildsがVariousで-64%セール中です。",
-        "price": "$25.45",
-        "originalPrice": "",
-        "discount": "-64%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/monster-hunter-wilds/info/",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "ARC Raiders",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "ARC RaidersがSteamで50% OFFセール中です。",
-        "price": "¥3,195",
-        "originalPrice": "¥6,390",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1808500",
-        "date": "2026-11-26"
-      },
-      {
-        "title": "Cuphead",
-        "platform": "Various",
-        "type": "sale",
-        "description": "CupheadがVariousで-30%セール中です。",
-        "price": "$13.99",
-        "originalPrice": "",
-        "discount": "-30%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/cuphead/info/",
-        "date": "2026-11-26"
-      },
       {
         "title": "サイバーパンク2077",
         "platform": "Steam",
@@ -544,100 +411,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/marvels-spider-man-remastered/info/",
         "date": "2026-12-02"
+      },
+      {
+        "title": "God of War",
+        "platform": "Various",
+        "type": "sale",
+        "description": "God of WarがVariousで-50%セール中です。",
+        "price": "$24.99",
+        "originalPrice": "",
+        "discount": "-50%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/god-of-war/info/",
+        "date": "2026-12-03"
       }
     ],
     "review": [
-      {
-        "title": "【MMORPG『メイプルストーリー』大型アプデ「OVERDRIVE」盛りだくさんな詳細お披露目。...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【MMORPG『メイプルストーリー』大型アプデ「OVERDRIVE」盛りだくさんな詳細お披露目。...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/maplestory-20261128-482448/",
-        "date": "2026-11-28",
-        "is_translated": false
-      },
-      {
-        "title": "【元BlizzardのベテランRob Pardo氏率いるBonfire Studiosのデビュー...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【元BlizzardのベテランRob Pardo氏率いるBonfire Studiosのデビュー...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173249.html",
-        "date": "2026-11-28",
-        "is_translated": false
-      },
-      {
-        "title": "【力を持つ歯を抜き差ししながらダンジョンの最深部を目指すローグライクRPG「Sol Cesto」...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【力を持つ歯を抜き差ししながらダンジョンの最深部を目指すローグライクRPG「Sol Cesto」...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173265.html",
-        "date": "2026-11-28",
-        "is_translated": false
-      },
-      {
-        "title": "【「ジョジョ」印象的な「To Be Continued」矢印がライトに！インテリアとしてはもちろ...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【「ジョジョ」印象的な「To Be Continued」矢印がライトに！インテリアとしてはもちろ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/11/28/191719.html",
-        "date": "2026-11-28",
-        "is_translated": false
-      },
-      {
-        "title": "【『ゼンゼロ』元NPC「セシリア」がプレイアブル化！伝説の歌姫にして妄想エンジェルの先生、初登場...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【『ゼンゼロ』元NPC「セシリア」がプレイアブル化！伝説の歌姫にして妄想エンジェルの先生、初登場...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/11/28/191718.html",
-        "date": "2026-11-28",
-        "is_translated": false
-      },
-      {
-        "title": "【PvPvEホラーFPS『HUNGER』、「最後のオープンベータ」が同接1万人超の活況。怪物と生...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【PvPvEホラーFPS『HUNGER』、「最後のオープンベータ」が同接1万人超の活況。怪物と生...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261128-481458/",
-        "date": "2026-11-28",
-        "is_translated": false
-      },
-      {
-        "title": "【Queen's Domain review: The finest metroidvania ...】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Queen's Domain review: The finest metroidvania ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
-        "date": "2026-11-28",
-        "is_translated": true
-      },
       {
         "title": "【『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白く...】",
         "platform": "AUTOMATON",
@@ -1066,8 +854,34 @@
         "url": "https://www.rockpapershotgun.com/our-studio-is-now-facing-more-than-80k-in-debt-food-devils-devs-detail-consequences-of-steams-approval-backlog-delaying-its-launch",
         "date": "2026-12-02",
         "is_translated": true
+      },
+      {
+        "title": "【どサイバーパンクARPG『アセント』完全版がNintendo Switch 2で配信開始。協力...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【どサイバーパンクARPG『アセント』完全版がNintendo Switch 2で配信開始。協力...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261203-482359/",
+        "date": "2026-12-03",
+        "is_translated": false
+      },
+      {
+        "title": "【遺伝子組み替えネコ育成ローグライク「Mewgenics」にクイックプレイモードを導入するベータ...】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【遺伝子組み替えネコ育成ローグライク「Mewgenics」にクイックプレイモードを導入するベータ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173354.html",
+        "date": "2026-12-03",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-02T20:07:35.148115"
+  "last_updated": "2026-12-03T10:58:51.332524"
 }
