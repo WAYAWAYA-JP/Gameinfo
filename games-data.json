@@ -24,6 +24,18 @@
         "deadline": "2026年12月03日まで",
         "url": "https://store.epicgames.com/ja/p/3435439bd89847608f5299fb297d1466",
         "date": "2026-12-03"
+      },
+      {
+        "title": "Strange Antiquities",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel t…",
+        "price": "無料",
+        "originalPrice": "¥17",
+        "discount": "100% OFF",
+        "deadline": "2026年12月10日まで",
+        "url": "https://store.epicgames.com/ja/p/e87a7fa33e704dedb97a9927f0750857",
+        "date": "2026-12-03"
       }
     ],
     "bundle": [
@@ -496,6 +508,42 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/dark-souls-iii/info/",
         "date": "2026-12-03"
+      },
+      {
+        "title": "SILENT HILL 2 & SILENT HILL f スタンダードデュアルパック",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "SILENT HILL 2 & SILENT HILL f スタンダードデュアルパックがSteamで65% OFFセール中です。",
+        "price": "¥4,312",
+        "originalPrice": "¥12,320",
+        "discount": "65% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1412913",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Strange Antiquities",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Strange AntiquitiesがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/strange-antiquities/info/",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Warhammer 40,000: Dawn of War IV",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Warhammer 40,000: Dawn of War IVがVariousで-24%セール中です。",
+        "price": "$45.49",
+        "originalPrice": "",
+        "discount": "-24%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/warhammer-40000-dawn-of-war-iv/info/",
+        "date": "2026-12-03"
       }
     ],
     "review": [
@@ -953,8 +1001,47 @@
         "url": "https://doope.jp/2026/12173354.html",
         "date": "2026-12-03",
         "is_translated": false
+      },
+      {
+        "title": "【独創的な目玉焼きゲーム「Arctic Eggs」のPS5とNintendo Switch版が1...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【独創的な目玉焼きゲーム「Arctic Eggs」のPS5とNintendo Switch版が1...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173445.html",
+        "date": "2026-12-03",
+        "is_translated": false
+      },
+      {
+        "title": "【Path of Exile 2's Brand-New Classes Are Both Am...：レビュー】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【Path of Exile 2's Brand-New Classes Are Both Am...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/path-of-exile-2-poe2-shadow-duelist-preview/",
+        "date": "2026-12-03",
+        "is_translated": true
+      },
+      {
+        "title": "【Ryan Gosling's Sci-Fi Epic is Officially Named ...：レビュー】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【Ryan Gosling's Sci-Fi Epic is Officially Named ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/ryan-gosling-project-hail-mary-best-film-2026/",
+        "date": "2026-12-03",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-03T14:51:30.047699"
+  "last_updated": "2026-12-03T20:51:52.252665"
 }
