@@ -544,6 +544,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/mafia-hotel/info/",
         "date": "2026-12-04"
+      },
+      {
+        "title": "サイバーパンク2077",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "サイバーパンク2077がSteamで70% OFFセール中です。",
+        "price": "¥2,633",
+        "originalPrice": "¥8,778",
+        "discount": "70% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1091500",
+        "date": "2026-12-04"
       }
     ],
     "review": [
@@ -1043,5 +1055,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-04T10:31:25.557691"
+  "last_updated": "2026-12-04T12:58:51.372878"
 }
