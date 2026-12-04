@@ -40,18 +40,6 @@
     ],
     "bundle": [
       {
-        "title": "Pixel Traditions 5 Bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Pixel Traditions 5 BundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/pixel-traditions5-bundle",
-        "date": "2026-11-24"
-      },
-      {
         "title": "Pay What You WantGet Shadows of Doubt, Gloomwood, Intravenou",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -197,30 +185,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "サイバーパンク2077",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "サイバーパンク2077がSteamで70% OFFセール中です。",
-        "price": "¥2,633",
-        "originalPrice": "¥8,778",
-        "discount": "70% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1091500",
-        "date": "2026-11-27"
-      },
-      {
-        "title": "魔法使いの夜",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "魔法使いの夜がSteamで50% OFFセール中です。",
-        "price": "¥3,300",
-        "originalPrice": "¥6,600",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2052410",
-        "date": "2026-11-27"
-      },
       {
         "title": "Hogwarts Legacy",
         "platform": "Various",
@@ -556,48 +520,33 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/resident-evil-requiem/info/",
         "date": "2026-12-03"
+      },
+      {
+        "title": "Street Fighter 6",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Street Fighter 6がSteamで50% OFFセール中です。",
+        "price": "¥2,495",
+        "originalPrice": "¥4,990",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1364780",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "MAFIA HOTEL",
+        "platform": "Various",
+        "type": "sale",
+        "description": "MAFIA HOTELがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/mafia-hotel/info/",
+        "date": "2026-12-04"
       }
     ],
     "review": [
-      {
-        "title": "【『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白く...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白く...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
-        "date": "2026-11-29",
-        "is_translated": false
-      },
-      {
-        "title": "【『GTA6』はひたすら寄り道しちゃう。『MONOMOON』は謎解きの質が高くてかなりすごいゲー...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『GTA6』はひたすら寄り道しちゃう。『MONOMOON』は謎解きの質が高くてかなりすごいゲー...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/now-gaming/20261129-481564/",
-        "date": "2026-11-29",
-        "is_translated": false
-      },
-      {
-        "title": "【少女を救うために何を捨てるのか。「冷たい方程式」に抗い、命の重さを計算する取捨選択ローグライト...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【少女を救うために何を捨てるのか。「冷たい方程式」に抗い、命の重さを計算する取捨選択ローグライト...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/special-column/20261129-481548/",
-        "date": "2026-11-29",
-        "is_translated": false
-      },
       {
         "title": "【『レッド・デッド・リデンプション2』Steam版、ここにきて初の「同接10万人」突破。“『GT...：レビュー】",
         "platform": "AUTOMATON",
@@ -609,19 +558,6 @@
         "deadline": "",
         "url": "https://automaton-media.com/articles/newsjp/20261130-481579/",
         "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【傑作「Red Dead Redemption 2」のSteam同接ピークが過去最高となる10万...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【傑作「Red Dead Redemption 2」のSteam同接ピークが過去最高となる10万...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173273.html",
-        "date": "2026-11-29",
         "is_translated": false
       },
       {
@@ -1065,8 +1001,47 @@
         "url": "https://doope.jp/2026/12173484.html",
         "date": "2026-12-03",
         "is_translated": false
+      },
+      {
+        "title": "【最大4人協力アライグマ空き巣ゲーム『Dumpster Gang』好評率99%の大人気スタート。...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【最大4人協力アライグマ空き巣ゲーム『Dumpster Gang』好評率99%の大人気スタート。...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261204-482795/",
+        "date": "2026-12-04",
+        "is_translated": false
+      },
+      {
+        "title": "【猫になって冒険するTRPG『夜のあしあと』は、猫だから全然プレイヤーの思いどおりにならない。で...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【猫になって冒険するTRPG『夜のあしあと』は、猫だから全然プレイヤーの思いどおりにならない。で...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/special-column/yoruashi-20261204-482415/",
+        "date": "2026-12-04",
+        "is_translated": false
+      },
+      {
+        "title": "【初代プレイステーションには、世界に数百台しかない幻の「ミッドナイトブルー」が存在する！そのうち...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【初代プレイステーションには、世界に数百台しかない幻の「ミッドナイトブルー」が存在する！そのうち...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/04/192109.html",
+        "date": "2026-12-04",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-03T23:47:41.249995"
+  "last_updated": "2026-12-04T10:31:25.557691"
 }
