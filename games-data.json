@@ -556,6 +556,18 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/1091500",
         "date": "2026-12-04"
+      },
+      {
+        "title": "Edge of Memories - Legacy Costume Pack",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Edge of Memories - Legacy Costume PackがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
+        "date": "2026-12-04"
       }
     ],
     "review": [
@@ -1052,8 +1064,21 @@
         "url": "https://www.inside-games.jp/article/2026/12/04/192109.html",
         "date": "2026-12-04",
         "is_translated": false
+      },
+      {
+        "title": "【スーパーヒーロー職場コメディ「Dispatch」のシーズン2が遂にアナウンス、シーズン1の選択...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【スーパーヒーロー職場コメディ「Dispatch」のシーズン2が遂にアナウンス、シーズン1の選択...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173424.html",
+        "date": "2026-12-04",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-04T12:58:51.372878"
+  "last_updated": "2026-12-04T17:43:13.986561"
 }
