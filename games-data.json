@@ -40,66 +40,6 @@
     ],
     "bundle": [
       {
-        "title": "Pay What You WantGet Shadows of Doubt, Gloomwood, Intravenou",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Shadows of Doubt, Gloomwood, IntravenouのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/covert-operations-stealth-bundle",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "Power Halt Bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Power Halt BundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/power-halt-bundle",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "Pay What You WantGet Worshippers of Cthulhu, Galacticare, ST",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Worshippers of Cthulhu, Galacticare, STのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/builders-blueprint-bundle",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "Pay What You WantGet Zoominoes, Into The Grid, Hungry Horror",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Zoominoes, Into The Grid, Hungry HorrorのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/deck-the-halls-with-deckbuilders",
-        "date": "2026-11-25"
-      },
-      {
-        "title": "Pay What You WantGet Journey To The Savage Planet, Who's You",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Journey To The Savage Planet, Who's YouのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/seriously-unserious-collection",
-        "date": "2026-11-25"
-      },
-      {
         "title": "Pay What You WantGet Palworld, V Rising, Subnautica: Below Z",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -221,42 +161,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "Hogwarts Legacy",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Hogwarts LegacyがVariousで-92%セール中です。",
-        "price": "$5.09",
-        "originalPrice": "",
-        "discount": "-92%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/hogwarts-legacy/info/",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "Clair Obscur: Expedition 33",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Clair Obscur: Expedition 33がVariousで-32%セール中です。",
-        "price": "$33.84",
-        "originalPrice": "",
-        "discount": "-32%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/clair-obscur-expedition-33/info/",
-        "date": "2026-11-28"
-      },
-      {
-        "title": "Resident Evil 4 (2023)",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Resident Evil 4 (2023)がVariousで-79%セール中です。",
-        "price": "$8.46",
-        "originalPrice": "",
-        "discount": "-79%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/resident-evil-4-2023/info/",
-        "date": "2026-11-28"
-      },
       {
         "title": "The Last of Us™ Part I",
         "platform": "Various",
@@ -604,126 +508,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
         "date": "2026-12-04"
+      },
+      {
+        "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+        "platform": "Various",
+        "type": "sale",
+        "description": "S.T.A.L.K.E.R. 2: Heart of ChornobylがVariousで-40%セール中です。",
+        "price": "$35.99",
+        "originalPrice": "",
+        "discount": "-40%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/stalker-2-heart-of-chornobyl/info/",
+        "date": "2026-12-05"
       }
     ],
     "review": [
-      {
-        "title": "【『レッド・デッド・リデンプション2』Steam版、ここにきて初の「同接10万人」突破。“『GT...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『レッド・デッド・リデンプション2』Steam版、ここにきて初の「同接10万人」突破。“『GT...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261130-481579/",
-        "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【もちもち子犬と冒険アクション『ワルツとジャム』は「死後の世界」で七つの大罪を巡る、でも妙にユル...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【もちもち子犬と冒険アクション『ワルツとジャム』は「死後の世界」で七つの大罪を巡る、でも妙にユル...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/wj-20261130-481635/",
-        "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【スーパーの電子ペーパー値札でプレイできる脅威の「DOOM」移植が登場】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【スーパーの電子ペーパー値札でプレイできる脅威の「DOOM」移植が登場】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173256.html",
-        "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【『Slay the Spire 2』の絶対消せない「アセンダーの災厄」を無理やり消した人あらわ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『Slay the Spire 2』の絶対消せない「アセンダーの災厄」を無理やり消した人あらわ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261130-481770/",
-        "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【Nintendo Switch 2を「南極で」プレイした人あらわる。やりすぎ天然冷却環境】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Nintendo Switch 2を「南極で」プレイした人あらわる。やりすぎ天然冷却環境】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261130-481749/",
-        "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【『カオスゼロナイトメア』初の協力プレイモード「コアブレイク」は友情と強欲がせめぎ合う“闇のゲー...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『カオスゼロナイトメア』初の協力プレイモード「コアブレイク」は友情と強欲がせめぎ合う“闇のゲー...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261130-481715/",
-        "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【モジュール型の飛行船で大空を翔るローグライクデッキビルダー「Cloudsphere」の第2弾プ...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【モジュール型の飛行船で大空を翔るローグライクデッキビルダー「Cloudsphere」の第2弾プ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/11173257.html",
-        "date": "2026-11-30",
-        "is_translated": false
-      },
-      {
-        "title": "【Warhammer 40,000: Dawn of War 4 review – The be...】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Warhammer 40,000: Dawn of War 4 review – The be...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
-        "date": "2026-11-30",
-        "is_translated": true
-      },
-      {
-        "title": "【Warhammer 40,000: Dawn of War 4's campaign is a...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【Warhammer 40,000: Dawn of War 4's campaign is a...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
-        "date": "2026-11-30",
-        "is_translated": true
-      },
       {
         "title": "【基本プレイ無料SRPG×SLG『三國志 戦棋版』サービス始動、『FFタクティクス』コラボも開幕...】",
         "platform": "AUTOMATON",
@@ -1113,8 +912,60 @@
         "url": "https://doope.jp/2026/12173424.html",
         "date": "2026-12-04",
         "is_translated": false
+      },
+      {
+        "title": "【コナンやソロモン・ケーンが共闘するローグライトなアクションRPG「Conan: The Bla...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【コナンやソロモン・ケーンが共闘するローグライトなアクションRPG「Conan: The Bla...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173513.html",
+        "date": "2026-12-05",
+        "is_translated": false
+      },
+      {
+        "title": "【解禁が迫る「Marathon」PvEモード“遠征”の本格的なゲームプレイ映像がお披露目】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【解禁が迫る「Marathon」PvEモード“遠征”の本格的なゲームプレイ映像がお披露目】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173419.html",
+        "date": "2026-12-05",
+        "is_translated": false
+      },
+      {
+        "title": "【歴史的名作が甦るフルリメイク「Heroes of Might and Magic III Re...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【歴史的名作が甦るフルリメイク「Heroes of Might and Magic III Re...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173429.html",
+        "date": "2026-12-05",
+        "is_translated": false
+      },
+      {
+        "title": "【待望のローンチを果たした「Rayman Legends Retold」の発売後ロードマップがお披露目：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【待望のローンチを果たした「Rayman Legends Retold」の発売後ロードマップがお披露目：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173428.html",
+        "date": "2026-12-05",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-04T20:35:19.287481"
+  "last_updated": "2026-12-05T02:46:31.204308"
 }
