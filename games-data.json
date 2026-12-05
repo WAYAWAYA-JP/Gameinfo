@@ -158,6 +158,18 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/love-you-to-death-bundle-holiday-encore",
         "date": "2026-12-04"
+      },
+      {
+        "title": "Power Halt Bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Power Halt BundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/power-halt-bundle",
+        "date": "2026-12-05"
       }
     ],
     "sale": [
@@ -967,5 +979,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-05T02:46:31.204308"
+  "last_updated": "2026-12-05T06:01:56.727994"
 }
