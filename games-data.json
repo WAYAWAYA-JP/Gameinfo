@@ -40,18 +40,6 @@
     ],
     "bundle": [
       {
-        "title": "Pay What You WantGet Palworld, V Rising, Subnautica: Below Z",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Palworld, V Rising, Subnautica: Below ZのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/survival-fittest",
-        "date": "2026-11-26"
-      },
-      {
         "title": "HHPixel Traditions 5 Bundle",
         "platform": "IndieGala",
         "type": "bundle",
@@ -173,18 +161,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "The Last of Us™ Part I",
-        "platform": "Various",
-        "type": "sale",
-        "description": "The Last of Us™ Part IがVariousで-56%セール中です。",
-        "price": "$26.35",
-        "originalPrice": "",
-        "discount": "-56%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/the-last-of-us-part-i/info/",
-        "date": "2026-11-29"
-      },
       {
         "title": "Cyberpunk 2077",
         "platform": "Various",
@@ -536,97 +512,6 @@
     ],
     "review": [
       {
-        "title": "【基本プレイ無料SRPG×SLG『三國志 戦棋版』サービス始動、『FFタクティクス』コラボも開幕...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料SRPG×SLG『三國志 戦棋版』サービス始動、『FFタクティクス』コラボも開幕...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261201-481856/",
-        "date": "2026-12-01",
-        "is_translated": false
-      },
-      {
-        "title": "【“Doc”の刷新やランクマッチプレイリストの大幅な変更を含む「Rainbow Six Sieg...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【“Doc”の刷新やランクマッチプレイリストの大幅な変更を含む「Rainbow Six Sieg...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173318.html",
-        "date": "2026-12-01",
-        "is_translated": false
-      },
-      {
-        "title": "【フリュー新作『アスターコード』先行プレイ感想。ちゃんと難しい、「基礎」があるフリュー式正統派ソ...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【フリュー新作『アスターコード』先行プレイ感想。ちゃんと難しい、「基礎」があるフリュー式正統派ソ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/astercord-20261201-481786/",
-        "date": "2026-12-01",
-        "is_translated": false
-      },
-      {
-        "title": "【本格ドレス仕立て屋ゲーム「Dressmaker」に新たな生地やニューゲーム+を導入する次期アッ...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【本格ドレス仕立て屋ゲーム「Dressmaker」に新たな生地やニューゲーム+を導入する次期アッ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173326.html",
-        "date": "2026-12-01",
-        "is_translated": false
-      },
-      {
-        "title": "【発表されたばかりの『アスターコード』先行プレイレポをいち早くお届け！ 終末世界のソウルライクA...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【発表されたばかりの『アスターコード』先行プレイレポをいち早くお届け！ 終末世界のソウルライクA...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/01/191926.html",
-        "date": "2026-12-01",
-        "is_translated": false
-      },
-      {
-        "title": "【『ドラクエモンスターズ4』「体験版をプレイ済み」派と「製品版でイチから遊ぶ」派、果たしてどちら...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【『ドラクエモンスターズ4』「体験版をプレイ済み」派と「製品版でイチから遊ぶ」派、果たしてどちら...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/01/191924.html",
-        "date": "2026-12-01",
-        "is_translated": false
-      },
-      {
-        "title": "【Indie devs \"devastated\" after Valve cancels Feb...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【Indie devs \"devastated\" after Valve cancels Feb...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
-        "date": "2026-12-01",
-        "is_translated": true
-      },
-      {
         "title": "【『サブノーティカ2』に初大型アプデで人気再燃中。タールまみれの巨大新エリアを新型メカで“殴って...：レビュー】",
         "platform": "AUTOMATON",
         "type": "review",
@@ -690,19 +575,6 @@
         "url": "https://doope.jp/2026/12173341.html",
         "date": "2026-12-02",
         "is_translated": false
-      },
-      {
-        "title": "【Megaspeed reportedly had over $13 billion in Nv...：レビュー】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Megaspeed reportedly had over $13 billion in Nv...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
-        "date": "2026-12-01",
-        "is_translated": true
       },
       {
         "title": "【『カオスゼロナイトメア』最新アプデで初の協力プレイモード実装。力はあわせるけど装備は取り合い、...】",
@@ -1005,5 +877,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-05T20:11:33.170275"
+  "last_updated": "2026-12-06T02:03:54.845338"
 }
