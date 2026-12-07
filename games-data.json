@@ -158,6 +158,18 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/survival-fittest",
         "date": "2026-12-06"
+      },
+      {
+        "title": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:のバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle",
+        "date": "2026-12-07"
       }
     ],
     "sale": [
@@ -459,6 +471,30 @@
         "discount": "-32%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/monster-hunter-wilds/info/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Dune: Awakening",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Dune: AwakeningがVariousで-50%セール中です。",
+        "price": "$24.99",
+        "originalPrice": "",
+        "discount": "-50%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/dune-awakening/info/",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Dragon's Dogma 2",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Dragon's Dogma 2がVariousで-32%セール中です。",
+        "price": "$27.27",
+        "originalPrice": "",
+        "discount": "-32%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/dragons-dogma-2/info/",
         "date": "2026-12-07"
       }
     ],
@@ -813,8 +849,99 @@
         "url": "https://automaton-media.com/articles/newsjp/20261207-483141/",
         "date": "2026-12-07",
         "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/ragn-20261207-483221/",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
+        "title": "【人気ケモノゲーム『Changed』開発者、5年以上続く「削除された模倣ゲームのファン」からの誹...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【人気ケモノゲーム『Changed』開発者、5年以上続く「削除された模倣ゲームのファン」からの誹...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261207-483206/",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
+        "title": "【「Marathon: 共生」アップデートのシネマティックトレーラーがお披露目、オープンプレイウ...】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【「Marathon: 共生」アップデートのシネマティックトレーラーがお披露目、オープンプレイウ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173589.html",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
+        "title": "【「Star Wars: Galactic Racer」に複数の名機を導入する初のビークルパック...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【「Star Wars: Galactic Racer」に複数の名機を導入する初のビークルパック...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173576.html",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
+        "title": "【Guns Of Eschaton review: A game world whose sys...】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Guns Of Eschaton review: A game world whose sys...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+        "date": "2026-12-07",
+        "is_translated": true
+      },
+      {
+        "title": "【Maono PD200W review】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Maono PD200W review】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
+        "date": "2026-12-07",
+        "is_translated": true
+      },
+      {
+        "title": "【Star Wars Galactic Racer's first major update, ...：レビュー】",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "【Star Wars Galactic Racer's first major update, ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+        "date": "2026-12-07",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-07T06:16:25.649804"
+  "last_updated": "2026-12-07T22:29:47.432907"
 }
