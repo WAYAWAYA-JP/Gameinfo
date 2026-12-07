@@ -436,6 +436,30 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/stalker-2-heart-of-chornobyl/info/",
         "date": "2026-12-05"
+      },
+      {
+        "title": "グランド・セフト・オートV エンハンスト",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "グランド・セフト・オートV エンハンストがSteamで56% OFFセール中です。",
+        "price": "¥2,851",
+        "originalPrice": "¥6,480",
+        "discount": "56% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/3240220",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "Monster Hunter Wilds",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Monster Hunter WildsがVariousで-32%セール中です。",
+        "price": "$27.27",
+        "originalPrice": "",
+        "discount": "-32%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/monster-hunter-wilds/info/",
+        "date": "2026-12-07"
       }
     ],
     "review": [
@@ -763,8 +787,34 @@
         "url": "https://doope.jp/2026/12173543.html",
         "date": "2026-12-06",
         "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料人気すごろくゲーム『アストラル☆パーティー』に『まのさば』のエマ＆ヒロ参戦へ、シ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料人気すごろくゲーム『アストラル☆パーティー』に『まのさば』のエマ＆ヒロ参戦へ、シ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261207-483168/",
+        "date": "2026-12-07",
+        "is_translated": false
+      },
+      {
+        "title": "【“フレンドスロップ”系ゲーム、「人気作のプレイヤー被りまくり」とのデータ分析。『PEAK』を遊...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【“フレンドスロップ”系ゲーム、「人気作のプレイヤー被りまくり」とのデータ分析。『PEAK』を遊...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261207-483141/",
+        "date": "2026-12-07",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-07T02:16:03.841408"
+  "last_updated": "2026-12-07T06:16:25.649804"
 }
