@@ -484,6 +484,42 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/cairn/info/",
         "date": "2026-12-08"
+      },
+      {
+        "title": "Hollow Knight",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Hollow KnightがSteamで50% OFFセール中です。",
+        "price": "¥850",
+        "originalPrice": "¥1,700",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/367520",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Hollow Knight: Silksong",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Hollow Knight: SilksongがVariousで-25%セール中です。",
+        "price": "$14.99",
+        "originalPrice": "",
+        "discount": "-25%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/hollow-knight-silksong/info/",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "The Blood of Dawnwalker",
+        "platform": "Various",
+        "type": "sale",
+        "description": "The Blood of DawnwalkerがVariousで-15%セール中です。",
+        "price": "$59.49",
+        "originalPrice": "",
+        "discount": "-15%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/the-blood-of-dawnwalker/info/",
+        "date": "2026-12-08"
       }
     ],
     "review": [
@@ -863,8 +899,60 @@
         "url": "https://doope.jp/2026/12173599.html",
         "date": "2026-12-07",
         "is_translated": false
+      },
+      {
+        "title": "【『Portal 2』突如アプデで「協力プレイの野良マッチング機能」停止、“ゲームエンジンの脆弱...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『Portal 2』突如アプデで「協力プレイの野良マッチング機能」停止、“ゲームエンジンの脆弱...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261208-483325/",
+        "date": "2026-12-08",
+        "is_translated": false
+      },
+      {
+        "title": "【注目集めた45人塔昇りバトロワ『アーケロン』12月31日にサービス終了、資金が尽きた開発元は閉...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【注目集めた45人塔昇りバトロワ『アーケロン』12月31日にサービス終了、資金が尽きた開発元は閉...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261208-483305/",
+        "date": "2026-12-08",
+        "is_translated": false
+      },
+      {
+        "title": "【注目の大都市オープンワールド『無限大ANANTA』、カンフー・麻雀・治安最悪街歩きなど情報量多...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【注目の大都市オープンワールド『無限大ANANTA』、カンフー・麻雀・治安最悪街歩きなど情報量多...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261208-483273/",
+        "date": "2026-12-08",
+        "is_translated": false
+      },
+      {
+        "title": "【「他のライフシムの代替作品にとどまらない、はるかに大きな存在」海外レビューハイスコア『プチプラ...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【「他のライフシムの代替作品にとどまらない、はるかに大きな存在」海外レビューハイスコア『プチプラ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/08/192290.html",
+        "date": "2026-12-08",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-08T01:41:45.511245"
+  "last_updated": "2026-12-08T06:59:33.953736"
 }
