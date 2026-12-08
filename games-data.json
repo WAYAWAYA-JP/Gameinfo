@@ -40,18 +40,6 @@
     ],
     "bundle": [
       {
-        "title": "Lusty Lab Bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Lusty Lab BundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/lusty-lab-bundle",
-        "date": "2026-11-28"
-      },
-      {
         "title": "Pay What You WantGet Firefighting Simulator: Ignite, Storage",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -173,30 +161,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "The Alters",
-        "platform": "Various",
-        "type": "sale",
-        "description": "The AltersがVariousで-66%セール中です。",
-        "price": "$11.85",
-        "originalPrice": "",
-        "discount": "-66%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/the-alters/info/",
-        "date": "2026-12-01"
-      },
-      {
-        "title": "Stray",
-        "platform": "Various",
-        "type": "sale",
-        "description": "StrayがVariousで-50%セール中です。",
-        "price": "$14.95",
-        "originalPrice": "",
-        "discount": "-50%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/stray/info/",
-        "date": "2026-12-01"
-      },
       {
         "title": "Bread & Fred",
         "platform": "Various",
@@ -496,87 +460,33 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/dragons-dogma-2/info/",
         "date": "2026-12-07"
+      },
+      {
+        "title": "Red Dead Redemption",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Red Dead RedemptionがSteamで60% OFFセール中です。",
+        "price": "¥2,728",
+        "originalPrice": "¥6,820",
+        "discount": "60% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/2668510",
+        "date": "2026-12-08"
+      },
+      {
+        "title": "Cairn",
+        "platform": "Various",
+        "type": "sale",
+        "description": "CairnがVariousで-37%セール中です。",
+        "price": "$18.89",
+        "originalPrice": "",
+        "discount": "-37%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/cairn/info/",
+        "date": "2026-12-08"
       }
     ],
     "review": [
-      {
-        "title": "【どサイバーパンクARPG『アセント』完全版がNintendo Switch 2で配信開始。協力...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【どサイバーパンクARPG『アセント』完全版がNintendo Switch 2で配信開始。協力...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261203-482359/",
-        "date": "2026-12-03",
-        "is_translated": false
-      },
-      {
-        "title": "【遺伝子組み替えネコ育成ローグライク「Mewgenics」にクイックプレイモードを導入するベータ...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【遺伝子組み替えネコ育成ローグライク「Mewgenics」にクイックプレイモードを導入するベータ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173354.html",
-        "date": "2026-12-03",
-        "is_translated": false
-      },
-      {
-        "title": "【独創的な目玉焼きゲーム「Arctic Eggs」のPS5とNintendo Switch版が1...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【独創的な目玉焼きゲーム「Arctic Eggs」のPS5とNintendo Switch版が1...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173445.html",
-        "date": "2026-12-03",
-        "is_translated": false
-      },
-      {
-        "title": "【Path of Exile 2's Brand-New Classes Are Both Am...：レビュー】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【Path of Exile 2's Brand-New Classes Are Both Am...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/path-of-exile-2-poe2-shadow-duelist-preview/",
-        "date": "2026-12-03",
-        "is_translated": true
-      },
-      {
-        "title": "【Ryan Gosling's Sci-Fi Epic is Officially Named ...：レビュー】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【Ryan Gosling's Sci-Fi Epic is Officially Named ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/ryan-gosling-project-hail-mary-best-film-2026/",
-        "date": "2026-12-03",
-        "is_translated": true
-      },
-      {
-        "title": "【スケイヴンの残虐な暗殺者を描くステルス系アクションプラットフォーマー「Warhammer Ag...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【スケイヴンの残虐な暗殺者を描くステルス系アクションプラットフォーマー「Warhammer Ag...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173484.html",
-        "date": "2026-12-03",
-        "is_translated": false
-      },
       {
         "title": "【最大4人協力アライグマ空き巣ゲーム『Dumpster Gang』好評率99%の大人気スタート。...：レビュー】",
         "platform": "AUTOMATON",
@@ -940,8 +850,21 @@
         "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
         "date": "2026-12-07",
         "is_translated": true
+      },
+      {
+        "title": "【新ダメージヒーロー“ハドソン”が参戦する「オーバーウォッチ」シーズン6のローンチトレーラーがお...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【新ダメージヒーロー“ハドソン”が参戦する「オーバーウォッチ」シーズン6のローンチトレーラーがお...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173599.html",
+        "date": "2026-12-07",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-07T22:29:47.432907"
+  "last_updated": "2026-12-08T01:41:45.511245"
 }
