@@ -174,90 +174,6 @@
     ],
     "sale": [
       {
-        "title": "Bread & Fred",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Bread & FredがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/bread-and-fred/info/",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Horizon Forbidden West Complete Edition",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Horizon Forbidden West Complete EditionがVariousで-16%セール中です。",
-        "price": "$50.39",
-        "originalPrice": "",
-        "discount": "-16%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/horizon-forbidden-west-complete-edition/info/",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "FINAL FANTASY VII REBIRTH",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REBIRTHがSteamで85% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥6,578",
-        "discount": "85% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2909400",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "FINAL FANTASY VII REMAKE INTERGRADE",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REMAKE INTERGRADEがSteamで82% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥5,478",
-        "discount": "82% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1462040",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Red Dead Redemption 2",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Red Dead Redemption 2がVariousで-80%セール中です。",
-        "price": "$11.96",
-        "originalPrice": "",
-        "discount": "-80%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/red-dead-redemption-2/info/",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "God of War Ragnarök",
-        "platform": "Various",
-        "type": "sale",
-        "description": "God of War RagnarökがVariousで-33%セール中です。",
-        "price": "$39.99",
-        "originalPrice": "",
-        "discount": "-33%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/god-of-war-ragnarok/info/",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Marvel's Spider-Man Remastered",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Marvel's Spider-Man RemasteredがVariousで-50%セール中です。",
-        "price": "$29.99",
-        "originalPrice": "",
-        "discount": "-50%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/marvels-spider-man-remastered/info/",
-        "date": "2026-12-02"
-      },
-      {
         "title": "God of War",
         "platform": "Various",
         "type": "sale",
@@ -544,61 +460,33 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/julai/info/",
         "date": "2026-12-08"
+      },
+      {
+        "title": "PRAGMATA",
+        "platform": "Various",
+        "type": "sale",
+        "description": "PRAGMATAがVariousで-40%セール中です。",
+        "price": "$35.93",
+        "originalPrice": "",
+        "discount": "-40%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/pragmata/info/",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Warhammer 40,000: Rogue Trader",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Warhammer 40,000: Rogue TraderがVariousで-80%セール中です。",
+        "price": "$9.95",
+        "originalPrice": "",
+        "discount": "-80%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/warhammer-40000-rogue-trader/info/",
+        "date": "2026-12-09"
       }
     ],
     "review": [
-      {
-        "title": "【最大4人協力アライグマ空き巣ゲーム『Dumpster Gang』好評率99%の大人気スタート。...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【最大4人協力アライグマ空き巣ゲーム『Dumpster Gang』好評率99%の大人気スタート。...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261204-482795/",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
-      {
-        "title": "【猫になって冒険するTRPG『夜のあしあと』は、猫だから全然プレイヤーの思いどおりにならない。で...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【猫になって冒険するTRPG『夜のあしあと』は、猫だから全然プレイヤーの思いどおりにならない。で...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/special-column/yoruashi-20261204-482415/",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
-      {
-        "title": "【初代プレイステーションには、世界に数百台しかない幻の「ミッドナイトブルー」が存在する！そのうち...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【初代プレイステーションには、世界に数百台しかない幻の「ミッドナイトブルー」が存在する！そのうち...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/04/192109.html",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
-      {
-        "title": "【スーパーヒーロー職場コメディ「Dispatch」のシーズン2が遂にアナウンス、シーズン1の選択...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【スーパーヒーロー職場コメディ「Dispatch」のシーズン2が遂にアナウンス、シーズン1の選択...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173424.html",
-        "date": "2026-12-04",
-        "is_translated": false
-      },
       {
         "title": "【コナンやソロモン・ケーンが共闘するローグライトなアクションRPG「Conan: The Bla...：レビュー】",
         "platform": "doope!",
@@ -1079,8 +967,60 @@
         "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
         "date": "2026-12-08",
         "is_translated": true
+      },
+      {
+        "title": "【Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483644/",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
+      {
+        "title": "【『GTA6』のラジオ楽曲に潜む「不気味な隠しメッセージ」が見つかる。滑空する男、“プレイヤーが...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『GTA6』のラジオ楽曲に潜む「不気味な隠しメッセージ」が見つかる。滑空する男、“プレイヤーが...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483626/",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
+      {
+        "title": "【“多腕ガンマン”ソウルライクFPS『ガンズ・オブ・エスカトン』、さっそく「非常に好評」の人気ぶ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【“多腕ガンマン”ソウルライクFPS『ガンズ・オブ・エスカトン』、さっそく「非常に好評」の人気ぶ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483595/",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
+      {
+        "title": "【オムニック探偵“ハドソン”が参戦する「オーバーウォッチ」シーズン6“影の行方”が本日開幕：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【オムニック探偵“ハドソン”が参戦する「オーバーウォッチ」シーズン6“影の行方”が本日開幕：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173660.html",
+        "date": "2026-12-09",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-08T23:23:55.624727"
+  "last_updated": "2026-12-09T05:19:45.499799"
 }
