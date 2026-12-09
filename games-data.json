@@ -170,6 +170,42 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem",
         "date": "2026-12-08"
+      },
+      {
+        "title": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The Midni",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The MidniのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/upload-vr-winter-2026",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Pay What You WantGet Spirit City: Lofi Sessions, Teeto, and ",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Spirit City: Lofi Sessions, Teeto, and のバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Avenger Princess bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Avenger Princess bundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/avenger-princess-bundle",
+        "date": "2026-12-09"
       }
     ],
     "sale": [
@@ -507,6 +543,30 @@
         "discount": "-56%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/dead-cells/info/",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Dying Light 2: Reloaded Edition",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Dying Light 2: Reloaded EditionがSteamで90% OFFセール中です。",
+        "price": "¥809",
+        "originalPrice": "¥8,090",
+        "discount": "90% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/129576",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Dying Light: The Beast Restored Land",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Dying Light: The Beast Restored LandがVariousで-60%セール中です。",
+        "price": "$23.95",
+        "originalPrice": "",
+        "discount": "-60%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/dying-light-the-beast-restored-land/info/",
         "date": "2026-12-09"
       }
     ],
@@ -1082,8 +1142,34 @@
         "url": "https://www.inside-games.jp/article/2026/12/09/192365.html",
         "date": "2026-12-09",
         "is_translated": false
+      },
+      {
+        "title": "【『シャドウバース ワールズビヨンド』公式、対戦中のAI利用は禁止と明言。“AIに相談しながらプ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『シャドウバース ワールズビヨンド』公式、対戦中のAI利用は禁止と明言。“AIに相談しながらプ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483703/",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
+      {
+        "title": "【The House Before review: a cyborg mansion of ro...】",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "【The House Before review: a cyborg mansion of ro...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
+        "date": "2026-12-09",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-09T09:41:36.011939"
+  "last_updated": "2026-12-09T23:53:49.874039"
 }
