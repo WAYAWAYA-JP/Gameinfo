@@ -484,6 +484,30 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/warhammer-40000-rogue-trader/info/",
         "date": "2026-12-09"
+      },
+      {
+        "title": "Zi",
+        "platform": "Various",
+        "type": "sale",
+        "description": "ZiがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/zi/info/",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Dead Cells",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Dead CellsがVariousで-56%セール中です。",
+        "price": "$11.09",
+        "originalPrice": "",
+        "discount": "-56%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/dead-cells/info/",
+        "date": "2026-12-09"
       }
     ],
     "review": [
@@ -1019,8 +1043,47 @@
         "url": "https://doope.jp/2026/12173660.html",
         "date": "2026-12-09",
         "is_translated": false
+      },
+      {
+        "title": "【ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
+      {
+        "title": "【科学ADVシリーズのスタッフが贈る新作ホラー『覗怪』の調査システム公開！プレイヤーの行動によっ...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【科学ADVシリーズのスタッフが贈る新作ホラー『覗怪』の調査システム公開！プレイヤーの行動によっ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/09/192366.html",
+        "date": "2026-12-09",
+        "is_translated": false
+      },
+      {
+        "title": "【リアルすぎる『GTA6』の犯罪描写、「ゲームだから」と割り切れる？ それともドン引き？ プレイ...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【リアルすぎる『GTA6』の犯罪描写、「ゲームだから」と割り切れる？ それともドン引き？ プレイ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/09/192365.html",
+        "date": "2026-12-09",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-09T05:19:45.499799"
+  "last_updated": "2026-12-09T09:41:36.011939"
 }
