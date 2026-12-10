@@ -1,68 +1,7 @@
 {
   "pc": {
-    "free": [
-      {
-        "title": "ファイアストン - 放置クリッカーオンラインRPG",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "『Firestone: Online Idle RPG』は放置系RPGのマルチプレイファンタジーゲーム。ヒーロー🧙‍♂️を集め、装備やスキルを強化し、放置バトルに送り出すか、連続クリッカーで強いボスを倒しましょう！ギルドフレンドとチャットしたり、PvP対戦⚔️もできます。遊び方はあなた次第！",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月03日まで",
-        "url": "https://store.epicgames.com/ja/p/1185abfe7c554a1e8c528aba37bf3d0f",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Bread and Fred",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see …",
-        "price": "無料",
-        "originalPrice": "¥14",
-        "discount": "100% OFF",
-        "deadline": "2026年12月03日まで",
-        "url": "https://store.epicgames.com/ja/p/3435439bd89847608f5299fb297d1466",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Strange Antiquities",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel t…",
-        "price": "無料",
-        "originalPrice": "¥17",
-        "discount": "100% OFF",
-        "deadline": "2026年12月10日まで",
-        "url": "https://store.epicgames.com/ja/p/e87a7fa33e704dedb97a9927f0750857",
-        "date": "2026-12-03"
-      }
-    ],
+    "free": [],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Firefighting Simulator: Ignite, Storage",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Firefighting Simulator: Ignite, StorageのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/astragon-cyber-monday-simfest",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Pay What You WantGet Guilty Gear -STRIVE-, Blazblue CentralF",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Guilty Gear -STRIVE-, Blazblue CentralFのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/arc-system-works-evo-collection-holiday-encore",
-        "date": "2026-11-30"
-      },
       {
         "title": "Cursed Gate bundle",
         "platform": "IndieGala",
@@ -209,114 +148,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "God of War",
-        "platform": "Various",
-        "type": "sale",
-        "description": "God of WarがVariousで-50%セール中です。",
-        "price": "$24.99",
-        "originalPrice": "",
-        "discount": "-50%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/god-of-war/info/",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "ARC Raiders",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "ARC RaidersがSteamで50% OFFセール中です。",
-        "price": "¥3,195",
-        "originalPrice": "¥6,390",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1808500",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "SILENT HILL f",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "SILENT HILL fがSteamで72% OFFセール中です。",
-        "price": "¥2,402",
-        "originalPrice": "¥8,580",
-        "discount": "72% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2947440",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Ghost of Tsushima DIRECTOR'S CUT",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Ghost of Tsushima DIRECTOR'S CUTがVariousで-42%セール中です。",
-        "price": "$34.95",
-        "originalPrice": "",
-        "discount": "-42%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/ghost-of-tsushima-directors-cut/info/",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "DARK SOULS III",
-        "platform": "Various",
-        "type": "sale",
-        "description": "DARK SOULS IIIがVariousで-58%セール中です。",
-        "price": "$25.45",
-        "originalPrice": "",
-        "discount": "-58%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dark-souls-iii/info/",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "SILENT HILL 2 & SILENT HILL f スタンダードデュアルパック",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "SILENT HILL 2 & SILENT HILL f スタンダードデュアルパックがSteamで65% OFFセール中です。",
-        "price": "¥4,312",
-        "originalPrice": "¥12,320",
-        "discount": "65% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1412913",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Strange Antiquities",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Strange AntiquitiesがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/strange-antiquities/info/",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Warhammer 40,000: Dawn of War IV",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Warhammer 40,000: Dawn of War IVがVariousで-24%セール中です。",
-        "price": "$45.49",
-        "originalPrice": "",
-        "discount": "-24%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/warhammer-40000-dawn-of-war-iv/info/",
-        "date": "2026-12-03"
-      },
-      {
-        "title": "Resident Evil Requiem",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Resident Evil RequiemがVariousで-47%セール中です。",
-        "price": "$37.23",
-        "originalPrice": "",
-        "discount": "-47%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/resident-evil-requiem/info/",
-        "date": "2026-12-03"
-      },
       {
         "title": "Street Fighter 6",
         "platform": "Steam",
@@ -568,87 +399,33 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/dying-light-the-beast-restored-land/info/",
         "date": "2026-12-09"
+      },
+      {
+        "title": "No Man's Sky",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "No Man's SkyがSteamで60% OFFセール中です。",
+        "price": "¥2,600",
+        "originalPrice": "¥6,500",
+        "discount": "60% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/275850",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Call of Juarez: Gunslinger",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Call of Juarez: GunslingerがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/call-of-juarez-gunslinger/info/",
+        "date": "2026-12-10"
       }
     ],
     "review": [
-      {
-        "title": "【コナンやソロモン・ケーンが共闘するローグライトなアクションRPG「Conan: The Bla...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【コナンやソロモン・ケーンが共闘するローグライトなアクションRPG「Conan: The Bla...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173513.html",
-        "date": "2026-12-05",
-        "is_translated": false
-      },
-      {
-        "title": "【解禁が迫る「Marathon」PvEモード“遠征”の本格的なゲームプレイ映像がお披露目】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【解禁が迫る「Marathon」PvEモード“遠征”の本格的なゲームプレイ映像がお披露目】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173419.html",
-        "date": "2026-12-05",
-        "is_translated": false
-      },
-      {
-        "title": "【歴史的名作が甦るフルリメイク「Heroes of Might and Magic III Re...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【歴史的名作が甦るフルリメイク「Heroes of Might and Magic III Re...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173429.html",
-        "date": "2026-12-05",
-        "is_translated": false
-      },
-      {
-        "title": "【待望のローンチを果たした「Rayman Legends Retold」の発売後ロードマップがお披露目：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【待望のローンチを果たした「Rayman Legends Retold」の発売後ロードマップがお披露目：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173428.html",
-        "date": "2026-12-05",
-        "is_translated": false
-      },
-      {
-        "title": "【最大4人協力・重機サンドボックス『Dirt Town』、「重機がリアルだしどこでも掘れる」とか...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【最大4人協力・重機サンドボックス『Dirt Town』、「重機がリアルだしどこでも掘れる」とか...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261205-482990/",
-        "date": "2026-12-05",
-        "is_translated": false
-      },
-      {
-        "title": "【フリュー新作『アスターコード』城所P、ユーザー質問にとにかく答えまくる企画を実施。想定プレイ時...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【フリュー新作『アスターコード』城所P、ユーザー質問にとにかく答えまくる企画を実施。想定プレイ時...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261205-483007/",
-        "date": "2026-12-05",
-        "is_translated": false
-      },
       {
         "title": "【『雨のちハレ女』天気予報が力になる、独特のゲーム性が判明！ 初公開のプレイ映像でユニークなシス...】",
         "platform": "インサイド",
@@ -1168,8 +945,47 @@
         "url": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
         "date": "2026-12-09",
         "is_translated": true
+      },
+      {
+        "title": "【JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/edge-of-memories-20261210-483759/",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
+        "title": "【2Dソウルライクアクションのシリーズ3作目「Salt and Sacrilege」がアナウンス...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【2Dソウルライクアクションのシリーズ3作目「Salt and Sacrilege」がアナウンス...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173748.html",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
+        "title": "【Daniel Mullins氏が最新作「Pony Island 2: Panda Circus...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【Daniel Mullins氏が最新作「Pony Island 2: Panda Circus...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173723.html",
+        "date": "2026-12-10",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-09T23:53:49.874039"
+  "last_updated": "2026-12-10T02:44:14.617030"
 }
