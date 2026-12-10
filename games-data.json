@@ -1,6 +1,19 @@
 {
   "pc": {
-    "free": [],
+    "free": [
+      {
+        "title": "Strange Antiquities",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel t…",
+        "price": "無料",
+        "originalPrice": "¥17",
+        "discount": "100% OFF",
+        "deadline": "2026年12月10日まで",
+        "url": "https://store.epicgames.com/ja/p/e87a7fa33e704dedb97a9927f0750857",
+        "date": "2026-12-10"
+      }
+    ],
     "bundle": [
       {
         "title": "Cursed Gate bundle",
@@ -422,6 +435,18 @@
         "discount": "-100%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/call-of-juarez-gunslinger/info/",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Strange Antiquities",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Strange AntiquitiesがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/strange-antiquities/info/",
         "date": "2026-12-10"
       }
     ],
@@ -984,8 +1009,47 @@
         "url": "https://doope.jp/2026/12173723.html",
         "date": "2026-12-10",
         "is_translated": false
+      },
+      {
+        "title": "【高評価ADV『シュレディンガーズ・コール』の2026年を振り返りながら裏話を教えてもらった。読...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【高評価ADV『シュレディンガーズ・コール』の2026年を振り返りながら裏話を教えてもらった。読...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/interviewsjp/sc-20261210-483870/",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料モンスター集めオープンワールド『アニモ』シーズン2「鳴海での音拾い」開幕で新エリ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料モンスター集めオープンワールド『アニモ』シーズン2「鳴海での音拾い」開幕で新エリ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261210-483839/",
+        "date": "2026-12-10",
+        "is_translated": false
+      },
+      {
+        "title": "【ボリュームが凄い！『勝利の女神：NIKKE』より「エレグ」が1/4スケールフィギュア化、表情・...：レビュー】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【ボリュームが凄い！『勝利の女神：NIKKE』より「エレグ」が1/4スケールフィギュア化、表情・...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/10/192434.html",
+        "date": "2026-12-10",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-10T02:44:14.617030"
+  "last_updated": "2026-12-10T09:12:39.784097"
 }
