@@ -496,6 +496,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/skull-and-bones-deluxe-edition/info/",
         "date": "2026-12-11"
+      },
+      {
+        "title": "Clair Obscur: Expedition 33",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Clair Obscur: Expedition 33がVariousで-35%セール中です。",
+        "price": "$32.49",
+        "originalPrice": "",
+        "discount": "-35%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/clair-obscur-expedition-33/info/",
+        "date": "2026-12-11"
       }
     ],
     "review": [
@@ -1164,5 +1176,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-11T10:47:05.856975"
+  "last_updated": "2026-12-11T13:43:11.184169"
 }
