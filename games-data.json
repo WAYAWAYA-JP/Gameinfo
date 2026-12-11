@@ -12,6 +12,18 @@
         "deadline": "2026年12月10日まで",
         "url": "https://store.epicgames.com/ja/p/e87a7fa33e704dedb97a9927f0750857",
         "date": "2026-12-10"
+      },
+      {
+        "title": "Skull and Bones Deluxe Edition",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Skull and Bones Deluxe EditionがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月17日まで",
+        "url": "https://store.epicgames.com/ja/p/skull-and-bones--deluxe-edition",
+        "date": "2026-12-11"
       }
     ],
     "bundle": [
@@ -161,54 +173,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "Street Fighter 6",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Street Fighter 6がSteamで50% OFFセール中です。",
-        "price": "¥2,495",
-        "originalPrice": "¥4,990",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1364780",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "MAFIA HOTEL",
-        "platform": "Various",
-        "type": "sale",
-        "description": "MAFIA HOTELがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/mafia-hotel/info/",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "サイバーパンク2077",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "サイバーパンク2077がSteamで70% OFFセール中です。",
-        "price": "¥2,633",
-        "originalPrice": "¥8,778",
-        "discount": "70% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1091500",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Edge of Memories - Legacy Costume Pack",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Edge of Memories - Legacy Costume PackがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
-        "date": "2026-12-04"
-      },
       {
         "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
         "platform": "Various",
@@ -448,74 +412,57 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/strange-antiquities/info/",
         "date": "2026-12-10"
+      },
+      {
+        "title": "ASTRONEER",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "ASTRONEERがSteamで90% OFFセール中です。",
+        "price": "¥350",
+        "originalPrice": "¥3,500",
+        "discount": "90% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/361420",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Mount & Blade II: Bannerlord",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Mount & Blade II: BannerlordがSteamで60% OFFセール中です。",
+        "price": "¥2,600",
+        "originalPrice": "¥6,500",
+        "discount": "60% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/261550",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "Resident Evil Requiem",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Resident Evil RequiemがVariousで-50%セール中です。",
+        "price": "$34.95",
+        "originalPrice": "",
+        "discount": "-50%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/resident-evil-requiem/info/",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "007 First Light",
+        "platform": "Various",
+        "type": "sale",
+        "description": "007 First LightがVariousで-56%セール中です。",
+        "price": "$30.49",
+        "originalPrice": "",
+        "discount": "-56%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/007-first-light/info/",
+        "date": "2026-12-11"
       }
     ],
     "review": [
-      {
-        "title": "【『雨のちハレ女』天気予報が力になる、独特のゲーム性が判明！ 初公開のプレイ映像でユニークなシス...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【『雨のちハレ女』天気予報が力になる、独特のゲーム性が判明！ 初公開のプレイ映像でユニークなシス...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/06/192174.html",
-        "date": "2026-12-06",
-        "is_translated": false
-      },
-      {
-        "title": "【『Slay the Spire 2』新モード/キャラ導入でまた新しい味がして楽しい。『Poké...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『Slay the Spire 2』新モード/キャラ導入でまた新しい味がして楽しい。『Poké...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/now-gaming/20261206-483087/",
-        "date": "2026-12-06",
-        "is_translated": false
-      },
-      {
-        "title": "【『シャドウバース ワールズビヨンド』にて“開発中のカードゲームAI”を使ったプレイヤーがレート...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『シャドウバース ワールズビヨンド』にて“開発中のカードゲームAI”を使ったプレイヤーがレート...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
-        "date": "2026-12-06",
-        "is_translated": false
-      },
-      {
-        "title": "【着せ替えRPG『シャイニングニキ』にて無料でもらえる「誕生日記念ドレス」が豪華、グラフィック進...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【着せ替えRPG『シャイニングニキ』にて無料でもらえる「誕生日記念ドレス」が豪華、グラフィック進...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261206-483076/",
-        "date": "2026-12-06",
-        "is_translated": false
-      },
-      {
-        "title": "【Crusader Kings 3's director admits to using AI ...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【Crusader Kings 3's director admits to using AI ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
-        "date": "2026-12-06",
-        "is_translated": true
-      },
       {
         "title": "【「『The Elder Scrolls VI: Sentinel』発売まで生きられないかも」と...：レビュー】",
         "platform": "AUTOMATON",
@@ -540,32 +487,6 @@
         "deadline": "",
         "url": "https://doope.jp/2026/12116049.html",
         "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【古書店経営ゲーム「Tiny Bookshop」初のDLC“Arts and Crafts”が発...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【古書店経営ゲーム「Tiny Bookshop」初のDLC“Arts and Crafts”が発...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173545.html",
-        "date": "2026-12-06",
-        "is_translated": false
-      },
-      {
-        "title": "【新ヒーロー“ハドソン”ゲームプレイを紹介する「オーバーウォッチ」の吹き替えトレーラーが公開、新...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【新ヒーロー“ハドソン”ゲームプレイを紹介する「オーバーウォッチ」の吹き替えトレーラーが公開、新...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173543.html",
-        "date": "2026-12-06",
         "is_translated": false
       },
       {
@@ -1074,8 +995,86 @@
         "url": "https://www.polygon.com/dune-part-three-lowest-critic-reviews/",
         "date": "2026-12-10",
         "is_translated": true
+      },
+      {
+        "title": "【最大3人マルチ対応ローグライトアクション『Windblown』来年3月5日に正式リリース決定。...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【最大3人マルチ対応ローグライトアクション『Windblown』来年3月5日に正式リリース決定。...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261211-484146/",
+        "date": "2026-12-11",
+        "is_translated": false
+      },
+      {
+        "title": "【TGA26：“Atomic”ユニバースが舞台となるMMORPGシューター「Atomic Hea...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【TGA26：“Atomic”ユニバースが舞台となるMMORPGシューター「Atomic Hea...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173430.html",
+        "date": "2026-12-11",
+        "is_translated": false
+      },
+      {
+        "title": "【TGA26：フロム・ソフトウェアの完全新作「The Duskbloods」の発売日が2027年...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【TGA26：フロム・ソフトウェアの完全新作「The Duskbloods」の発売日が2027年...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12169964.html",
+        "date": "2026-12-11",
+        "is_translated": false
+      },
+      {
+        "title": "【TGA26：タミル料理ゲーム“Venba”を生んだVisai Gamesの次回作「Veera」...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【TGA26：タミル料理ゲーム“Venba”を生んだVisai Gamesの次回作「Veera」...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12146396.html",
+        "date": "2026-12-11",
+        "is_translated": false
+      },
+      {
+        "title": "【スイッチ2版『ゼノブレイド3』はDLSS活用で解像度・フレームレートが大幅進化！テック系メディ...：レビュー】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【スイッチ2版『ゼノブレイド3』はDLSS活用で解像度・フレームレートが大幅進化！テック系メディ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/11/192470.html",
+        "date": "2026-12-11",
+        "is_translated": false
+      },
+      {
+        "title": "【New Control Resonant demo lets you try the acti...：レビュー】",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "【New Control Resonant demo lets you try the acti...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+        "date": "2026-12-10",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-10T13:01:12.582301"
+  "last_updated": "2026-12-11T02:19:37.951990"
 }
