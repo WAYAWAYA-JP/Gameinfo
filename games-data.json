@@ -484,6 +484,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/red-dead-redemption-2/info/",
         "date": "2026-12-11"
+      },
+      {
+        "title": "Skull and Bones Deluxe Edition",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Skull and Bones Deluxe EditionがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/skull-and-bones-deluxe-edition/info/",
+        "date": "2026-12-11"
       }
     ],
     "review": [
@@ -1136,8 +1148,21 @@
         "url": "https://doope.jp/2026/12173541.html",
         "date": "2026-12-11",
         "is_translated": false
+      },
+      {
+        "title": "【Steamで「賛否両論」だったゲーム『Storyteller』、3年半かけて「圧倒的に好評」ま...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【Steamで「賛否両論」だったゲーム『Storyteller』、3年半かけて「圧倒的に好評」ま...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261211-484417/",
+        "date": "2026-12-11",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-11T05:38:16.902272"
+  "last_updated": "2026-12-11T10:47:05.856975"
 }
