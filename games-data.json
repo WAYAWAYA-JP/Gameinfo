@@ -28,30 +28,6 @@
     ],
     "bundle": [
       {
-        "title": "Cursed Gate bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Cursed Gate bundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/cursed-gate-bundle",
-        "date": "2026-12-02"
-      },
-      {
-        "title": "Pay What You WantGet Metal Slug Tactics, Dark Deity 2, Wande",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Metal Slug Tactics, Dark Deity 2, WandeのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/a-tactical-turn-of-events",
-        "date": "2026-12-02"
-      },
-      {
         "title": "Pay What You WantGet Humankind Definitive Edition, A Space f",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -170,21 +146,45 @@
         "deadline": "",
         "url": "https://www.indiegala.com/bundle/avenger-princess-bundle",
         "date": "2026-12-09"
+      },
+      {
+        "title": "Pay What You WantGet Bloodstained: Ritual of the Night, Citi",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Bloodstained: Ritual of the Night, CitiのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/humble-15th-anniversary-indie-icons-showcase-holiday-encore",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Pay What You WantGet Formula Legends – Formula E: Electric E",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Formula Legends – Formula E: Electric EのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Pay What You WantGet Bokuten - Why I Became an Angel, ef - t",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Bokuten - Why I Became an Angel, ef - tのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats",
+        "date": "2026-12-12"
       }
     ],
     "sale": [
-      {
-        "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "platform": "Various",
-        "type": "sale",
-        "description": "S.T.A.L.K.E.R. 2: Heart of ChornobylがVariousで-40%セール中です。",
-        "price": "$35.99",
-        "originalPrice": "",
-        "discount": "-40%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/stalker-2-heart-of-chornobyl/info/",
-        "date": "2026-12-05"
-      },
       {
         "title": "グランド・セフト・オートV エンハンスト",
         "platform": "Steam",
@@ -511,162 +511,6 @@
       }
     ],
     "review": [
-      {
-        "title": "【「『The Elder Scrolls VI: Sentinel』発売まで生きられないかも」と...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【「『The Elder Scrolls VI: Sentinel』発売まで生きられないかも」と...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261207-483117/",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【クトゥルフ神話のドリームランドを探索するダークファンタジーCRPG「Cyclopean II:...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【クトゥルフ神話のドリームランドを探索するダークファンタジーCRPG「Cyclopean II:...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12116049.html",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料人気すごろくゲーム『アストラル☆パーティー』に『まのさば』のエマ＆ヒロ参戦へ、シ...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料人気すごろくゲーム『アストラル☆パーティー』に『まのさば』のエマ＆ヒロ参戦へ、シ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261207-483168/",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【“フレンドスロップ”系ゲーム、「人気作のプレイヤー被りまくり」とのデータ分析。『PEAK』を遊...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【“フレンドスロップ”系ゲーム、「人気作のプレイヤー被りまくり」とのデータ分析。『PEAK』を遊...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261207-483141/",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料『ラグナロク：アドベンチャーズ』試遊感想。戦闘も育成もかなり“楽”、成長を眺める...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/ragn-20261207-483221/",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【人気ケモノゲーム『Changed』開発者、5年以上続く「削除された模倣ゲームのファン」からの誹...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【人気ケモノゲーム『Changed』開発者、5年以上続く「削除された模倣ゲームのファン」からの誹...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261207-483206/",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【「Marathon: 共生」アップデートのシネマティックトレーラーがお披露目、オープンプレイウ...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【「Marathon: 共生」アップデートのシネマティックトレーラーがお披露目、オープンプレイウ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173589.html",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【「Star Wars: Galactic Racer」に複数の名機を導入する初のビークルパック...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【「Star Wars: Galactic Racer」に複数の名機を導入する初のビークルパック...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173576.html",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
-      {
-        "title": "【Guns Of Eschaton review: A game world whose sys...】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Guns Of Eschaton review: A game world whose sys...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
-        "date": "2026-12-07",
-        "is_translated": true
-      },
-      {
-        "title": "【Maono PD200W review】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Maono PD200W review】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
-        "date": "2026-12-07",
-        "is_translated": true
-      },
-      {
-        "title": "【Star Wars Galactic Racer's first major update, ...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【Star Wars Galactic Racer's first major update, ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
-        "date": "2026-12-07",
-        "is_translated": true
-      },
-      {
-        "title": "【新ダメージヒーロー“ハドソン”が参戦する「オーバーウォッチ」シーズン6のローンチトレーラーがお...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【新ダメージヒーロー“ハドソン”が参戦する「オーバーウォッチ」シーズン6のローンチトレーラーがお...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173599.html",
-        "date": "2026-12-07",
-        "is_translated": false
-      },
       {
         "title": "【『Portal 2』突如アプデで「協力プレイの野良マッチング機能」停止、“ゲームエンジンの脆弱...】",
         "platform": "AUTOMATON",
@@ -1173,8 +1017,34 @@
         "url": "https://automaton-media.com/articles/newsjp/20261211-484417/",
         "date": "2026-12-11",
         "is_translated": false
+      },
+      {
+        "title": "【ハクスラARPG『Path of Exile 2』、正式リリースでSteam同接「約57万人」...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【ハクスラARPG『Path of Exile 2』、正式リリースでSteam同接「約57万人」...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261212-484620/",
+        "date": "2026-12-12",
+        "is_translated": false
+      },
+      {
+        "title": "【Armored Core Prisoner's Vigil is a bigger, gloo...：レビュー】",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "【Armored Core Prisoner's Vigil is a bigger, gloo...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+        "date": "2026-12-11",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-11T13:43:11.184169"
+  "last_updated": "2026-12-12T02:08:55.045952"
 }
