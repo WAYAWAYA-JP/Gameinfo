@@ -532,165 +532,33 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/stalker-2-heart-of-chornobyl/info/",
         "date": "2026-12-12"
+      },
+      {
+        "title": "Dying Light - Hellraid",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Dying Light - HellraidがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/dying-light-hellraid/info/",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "PInlody Midnight Gold",
+        "platform": "Various",
+        "type": "sale",
+        "description": "PInlody Midnight GoldがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+        "date": "2026-12-13"
       }
     ],
     "review": [
-      {
-        "title": "【『Portal 2』突如アプデで「協力プレイの野良マッチング機能」停止、“ゲームエンジンの脆弱...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『Portal 2』突如アプデで「協力プレイの野良マッチング機能」停止、“ゲームエンジンの脆弱...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261208-483325/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【注目集めた45人塔昇りバトロワ『アーケロン』12月31日にサービス終了、資金が尽きた開発元は閉...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【注目集めた45人塔昇りバトロワ『アーケロン』12月31日にサービス終了、資金が尽きた開発元は閉...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261208-483305/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【注目の大都市オープンワールド『無限大ANANTA』、カンフー・麻雀・治安最悪街歩きなど情報量多...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【注目の大都市オープンワールド『無限大ANANTA』、カンフー・麻雀・治安最悪街歩きなど情報量多...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261208-483273/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【「他のライフシムの代替作品にとどまらない、はるかに大きな存在」海外レビューハイスコア『プチプラ...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【「他のライフシムの代替作品にとどまらない、はるかに大きな存在」海外レビューハイスコア『プチプラ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/08/192290.html",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【『勝利の女神：NIKKE 』より「レッドフード」がプライズフィギュア「フィグライフ!」に登場！...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【『勝利の女神：NIKKE 』より「レッドフード」がプライズフィギュア「フィグライフ!」に登場！...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/08/192304.html",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【ついに別の星系に飛び立つ『Warframe』。大型アプデ「Warframe：Tau」が“ハード...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【ついに別の星系に飛び立つ『Warframe』。大型アプデ「Warframe：Tau」が“ハード...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/interviewsjp/warframe-tau-20261209-483508/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【『Warframe』大型アプデ「Tau」先行プレイ感想。待望のTau星系はカジノなディストピア...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『Warframe』大型アプデ「Tau」先行プレイ感想。待望のTau星系はカジノなディストピア...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/warframe-tau-20261209-483506/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【発売5年目の『グランツーリスモ７』、山内一典氏による自己評価は「85点」。大型アプデ試遊＆世界...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【発売5年目の『グランツーリスモ７』、山内一典氏による自己評価は「85点」。大型アプデ試遊＆世界...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/gt7-20261208-483471/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【『メイプルストーリー』大型アプデ「OVERDRIVE」は “おまかせ狩り”が新鮮な新職「レテ」...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『メイプルストーリー』大型アプデ「OVERDRIVE」は “おまかせ狩り”が新鮮な新職「レテ」...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/maplestory-overdrive-20261208-483450/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【作物を死に追いやる“逆農業”ゲーム『Unharvest』Steamでいきなり大人気に。疫病もイ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【作物を死に追いやる“逆農業”ゲーム『Unharvest』Steamでいきなり大人気に。疫病もイ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261208-483441/",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【「Teardown」に本格的なレースモードを導入する“ラリー”アップデートが本日配信、ローンチ...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【「Teardown」に本格的なレースモードを導入する“ラリー”アップデートが本日配信、ローンチ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173654.html",
-        "date": "2026-12-08",
-        "is_translated": false
-      },
-      {
-        "title": "【Square Enix Collective, the company's indie pub...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【Square Enix Collective, the company's indie pub...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
-        "date": "2026-12-08",
-        "is_translated": true
-      },
       {
         "title": "【Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％...：レビュー】",
         "platform": "AUTOMATON",
@@ -1106,8 +974,21 @@
         "url": "https://automaton-media.com/articles/newsjp/20261212-484684/",
         "date": "2026-12-12",
         "is_translated": false
+      },
+      {
+        "title": "【Grand Theft Auto: Vice City review (2003)】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Grand Theft Auto: Vice City review (2003)】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+        "date": "2026-12-12",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-12T13:42:33.899803"
+  "last_updated": "2026-12-13T00:52:33.792058"
 }
