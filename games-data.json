@@ -28,42 +28,6 @@
     ],
     "bundle": [
       {
-        "title": "Pay What You WantGet Humankind Definitive Edition, A Space f",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Humankind Definitive Edition, A Space fのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/award-nomination-bundle-2026",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Pay What You WantGet Magical Delicacy, Flock, Gemporium: A C",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Magical Delicacy, Flock, Gemporium: A CのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/wholesome-snack-2026-showcase-bundle",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Pay What You WantGet Have a Nice Death, Ghost Watchers, DEVO",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Have a Nice Death, Ghost Watchers, DEVOのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/love-you-to-death-bundle-holiday-encore",
-        "date": "2026-12-04"
-      },
-      {
         "title": "Power Halt Bundle",
         "platform": "IndieGala",
         "type": "bundle",
@@ -197,54 +161,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "グランド・セフト・オートV エンハンスト",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "グランド・セフト・オートV エンハンストがSteamで56% OFFセール中です。",
-        "price": "¥2,851",
-        "originalPrice": "¥6,480",
-        "discount": "56% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/3240220",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Monster Hunter Wilds",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Monster Hunter WildsがVariousで-32%セール中です。",
-        "price": "$27.27",
-        "originalPrice": "",
-        "discount": "-32%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/monster-hunter-wilds/info/",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Dune: Awakening",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Dune: AwakeningがVariousで-50%セール中です。",
-        "price": "$24.99",
-        "originalPrice": "",
-        "discount": "-50%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dune-awakening/info/",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Dragon's Dogma 2",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Dragon's Dogma 2がVariousで-32%セール中です。",
-        "price": "$27.27",
-        "originalPrice": "",
-        "discount": "-32%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dragons-dogma-2/info/",
-        "date": "2026-12-07"
-      },
       {
         "title": "Red Dead Redemption",
         "platform": "Steam",
@@ -568,126 +484,45 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/wondering-heart/info/",
         "date": "2026-12-13"
+      },
+      {
+        "title": "MELTY BLOOD: TYPE LUMINA",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "MELTY BLOOD: TYPE LUMINAがSteamで90% OFFセール中です。",
+        "price": "¥748",
+        "originalPrice": "¥7,480",
+        "discount": "90% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1372280",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "World of Warships — Starter Pack: Ishizuchi",
+        "platform": "Various",
+        "type": "sale",
+        "description": "World of Warships — Starter Pack: IshizuchiがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/world-of-warships-starter-pack-ishizuchi/info/",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "Edge of Memories - Legacy Costume Pack",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Edge of Memories - Legacy Costume PackがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
+        "date": "2026-12-14"
       }
     ],
     "review": [
-      {
-        "title": "【Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483644/",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【『GTA6』のラジオ楽曲に潜む「不気味な隠しメッセージ」が見つかる。滑空する男、“プレイヤーが...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『GTA6』のラジオ楽曲に潜む「不気味な隠しメッセージ」が見つかる。滑空する男、“プレイヤーが...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483626/",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【“多腕ガンマン”ソウルライクFPS『ガンズ・オブ・エスカトン』、さっそく「非常に好評」の人気ぶ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【“多腕ガンマン”ソウルライクFPS『ガンズ・オブ・エスカトン』、さっそく「非常に好評」の人気ぶ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483595/",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【オムニック探偵“ハドソン”が参戦する「オーバーウォッチ」シーズン6“影の行方”が本日開幕：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【オムニック探偵“ハドソン”が参戦する「オーバーウォッチ」シーズン6“影の行方”が本日開幕：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173660.html",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【ゲーム開発者泣かせの“ステージの抜け道”を瞬時に探すAI技術が登場、人間の「1万4000倍速」...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【科学ADVシリーズのスタッフが贈る新作ホラー『覗怪』の調査システム公開！プレイヤーの行動によっ...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【科学ADVシリーズのスタッフが贈る新作ホラー『覗怪』の調査システム公開！プレイヤーの行動によっ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/09/192366.html",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【リアルすぎる『GTA6』の犯罪描写、「ゲームだから」と割り切れる？ それともドン引き？ プレイ...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【リアルすぎる『GTA6』の犯罪描写、「ゲームだから」と割り切れる？ それともドン引き？ プレイ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/09/192365.html",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【『シャドウバース ワールズビヨンド』公式、対戦中のAI利用は禁止と明言。“AIに相談しながらプ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『シャドウバース ワールズビヨンド』公式、対戦中のAI利用は禁止と明言。“AIに相談しながらプ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261209-483703/",
-        "date": "2026-12-09",
-        "is_translated": false
-      },
-      {
-        "title": "【The House Before review: a cyborg mansion of ro...】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【The House Before review: a cyborg mansion of ro...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
-        "date": "2026-12-09",
-        "is_translated": true
-      },
       {
         "title": "【JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや...】",
         "platform": "AUTOMATON",
@@ -1025,8 +860,34 @@
         "url": "https://automaton-media.com/articles/newsjp/20261213-484766/",
         "date": "2026-12-13",
         "is_translated": false
+      },
+      {
+        "title": "【待望の正式F2Pローンチを果たした「Path of Exile 2」のSteam同時接続者数が...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【待望の正式F2Pローンチを果たした「Path of Exile 2」のSteam同時接続者数が...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173835.html",
+        "date": "2026-12-13",
+        "is_translated": false
+      },
+      {
+        "title": "【最大16人で楽しめる月面まるごとお掃除ゲーム「Moon Sweepers」の大型アップデート配...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【最大16人で楽しめる月面まるごとお掃除ゲーム「Moon Sweepers」の大型アップデート配...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173836.html",
+        "date": "2026-12-13",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-13T11:43:46.102386"
+  "last_updated": "2026-12-14T00:31:35.409146"
 }
