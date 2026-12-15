@@ -28,18 +28,6 @@
     ],
     "bundle": [
       {
-        "title": "Power Halt Bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Power Halt BundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/power-halt-bundle",
-        "date": "2026-12-05"
-      },
-      {
         "title": "Pay What You WantGet Palworld, V Rising, Subnautica: Below Z",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -158,81 +146,21 @@
         "deadline": "",
         "url": "https://www.indiegala.com/bundle/cursed-gate-bundle",
         "date": "2026-12-12"
+      },
+      {
+        "title": "HHPower Halt Bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "HHPower Halt BundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/power-halt-bundle",
+        "date": "2026-12-15"
       }
     ],
     "sale": [
-      {
-        "title": "Red Dead Redemption",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Red Dead RedemptionがSteamで60% OFFセール中です。",
-        "price": "¥2,728",
-        "originalPrice": "¥6,820",
-        "discount": "60% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2668510",
-        "date": "2026-12-08"
-      },
-      {
-        "title": "Cairn",
-        "platform": "Various",
-        "type": "sale",
-        "description": "CairnがVariousで-37%セール中です。",
-        "price": "$18.89",
-        "originalPrice": "",
-        "discount": "-37%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/cairn/info/",
-        "date": "2026-12-08"
-      },
-      {
-        "title": "Hollow Knight",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Hollow KnightがSteamで50% OFFセール中です。",
-        "price": "¥850",
-        "originalPrice": "¥1,700",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/367520",
-        "date": "2026-12-08"
-      },
-      {
-        "title": "Hollow Knight: Silksong",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Hollow Knight: SilksongがVariousで-25%セール中です。",
-        "price": "$14.99",
-        "originalPrice": "",
-        "discount": "-25%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/hollow-knight-silksong/info/",
-        "date": "2026-12-08"
-      },
-      {
-        "title": "The Blood of Dawnwalker",
-        "platform": "Various",
-        "type": "sale",
-        "description": "The Blood of DawnwalkerがVariousで-15%セール中です。",
-        "price": "$59.49",
-        "originalPrice": "",
-        "discount": "-15%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/the-blood-of-dawnwalker/info/",
-        "date": "2026-12-08"
-      },
-      {
-        "title": "Julai",
-        "platform": "Various",
-        "type": "sale",
-        "description": "JulaiがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/julai/info/",
-        "date": "2026-12-08"
-      },
       {
         "title": "PRAGMATA",
         "platform": "Various",
@@ -532,113 +460,21 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/3240220",
         "date": "2026-12-14"
+      },
+      {
+        "title": "Street Fighter 6",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Street Fighter 6がSteamで50% OFFセール中です。",
+        "price": "¥2,495",
+        "originalPrice": "¥4,990",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1364780",
+        "date": "2026-12-15"
       }
     ],
     "review": [
-      {
-        "title": "【JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【JRPGリスペクト『エッジ オブ メモリーズ』先行プレイ感想。クラシックなRPG……と思いきや...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/edge-of-memories-20261210-483759/",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "【2Dソウルライクアクションのシリーズ3作目「Salt and Sacrilege」がアナウンス...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【2Dソウルライクアクションのシリーズ3作目「Salt and Sacrilege」がアナウンス...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173748.html",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "【Daniel Mullins氏が最新作「Pony Island 2: Panda Circus...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【Daniel Mullins氏が最新作「Pony Island 2: Panda Circus...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173723.html",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "【高評価ADV『シュレディンガーズ・コール』の2026年を振り返りながら裏話を教えてもらった。読...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【高評価ADV『シュレディンガーズ・コール』の2026年を振り返りながら裏話を教えてもらった。読...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/interviewsjp/sc-20261210-483870/",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料モンスター集めオープンワールド『アニモ』シーズン2「鳴海での音拾い」開幕で新エリ...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料モンスター集めオープンワールド『アニモ』シーズン2「鳴海での音拾い」開幕で新エリ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261210-483839/",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "【ボリュームが凄い！『勝利の女神：NIKKE』より「エレグ」が1/4スケールフィギュア化、表情・...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【ボリュームが凄い！『勝利の女神：NIKKE』より「エレグ」が1/4スケールフィギュア化、表情・...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/10/192434.html",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "【「CONTROL Resonant」の無料Steam体験版が配信開始、待望のフォトモードを含む...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【「CONTROL Resonant」の無料Steam体験版が配信開始、待望のフォトモードを含む...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173733.html",
-        "date": "2026-12-10",
-        "is_translated": false
-      },
-      {
-        "title": "【Dune: Part Three Debuts With the Lowest Review ...】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【Dune: Part Three Debuts With the Lowest Review ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/dune-part-three-lowest-critic-reviews/",
-        "date": "2026-12-10",
-        "is_translated": true
-      },
       {
         "title": "【最大3人マルチ対応ローグライトアクション『Windblown』来年3月5日に正式リリース決定。...：レビュー】",
         "platform": "AUTOMATON",
@@ -703,19 +539,6 @@
         "url": "https://www.inside-games.jp/article/2026/12/11/192470.html",
         "date": "2026-12-11",
         "is_translated": false
-      },
-      {
-        "title": "【New Control Resonant demo lets you try the acti...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【New Control Resonant demo lets you try the acti...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
-        "date": "2026-12-10",
-        "is_translated": true
       },
       {
         "title": "【『バイオハザード RE:ベロニカ』来年秋発売へ。ゲームプレイ映像も初公開】",
@@ -1002,8 +825,73 @@
         "url": "https://automaton-media.com/articles/newsjp/20261214-484938/",
         "date": "2026-12-14",
         "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『サカつく2026』が12月16日に『サカつく2027』に大進化。弱くても大成長...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『サカつく2026』が12月16日に『サカつく2027』に大進化。弱くても大成長...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261215-484987/",
+        "date": "2026-12-15",
+        "is_translated": false
+      },
+      {
+        "title": "【マルチプレイヤーパーティゲーム「Sledding Game」のクリスマスアップデートが配信】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【マルチプレイヤーパーティゲーム「Sledding Game」のクリスマスアップデートが配信】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173902.html",
+        "date": "2026-12-15",
+        "is_translated": false
+      },
+      {
+        "title": "【美しい沖縄のロケーションや新要素が確認できる「Forza Horizon 6: Racers ...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【美しい沖縄のロケーションや新要素が確認できる「Forza Horizon 6: Racers ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173874.html",
+        "date": "2026-12-14",
+        "is_translated": false
+      },
+      {
+        "title": "【Larian Studios最新作「Divinity」初のゲームプレイお披露目が2027年4月...】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【Larian Studios最新作「Divinity」初のゲームプレイお披露目が2027年4月...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173879.html",
+        "date": "2026-12-14",
+        "is_translated": false
+      },
+      {
+        "title": "【傑作“Dispatch”を生んだAdHocが脚本を手がける「Until Dawn 2 -祟り島...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【傑作“Dispatch”を生んだAdHocが脚本を手がける「Until Dawn 2 -祟り島...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173878.html",
+        "date": "2026-12-14",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-14T12:29:12.088700"
+  "last_updated": "2026-12-15T06:08:03.772172"
 }
