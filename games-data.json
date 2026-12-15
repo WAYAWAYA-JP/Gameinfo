@@ -484,6 +484,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/julai/info/",
         "date": "2026-12-15"
+      },
+      {
+        "title": "Kingdom Come: Deliverance II",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Kingdom Come: Deliverance IIがVariousで-70%セール中です。",
+        "price": "$17.79",
+        "originalPrice": "",
+        "discount": "-70%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/kingdom-come-deliverance-ii/info/",
+        "date": "2026-12-15"
       }
     ],
     "review": [
@@ -928,8 +940,73 @@
         "url": "https://automaton-media.com/articles/newsjp/20261215-485049/",
         "date": "2026-12-15",
         "is_translated": false
+      },
+      {
+        "title": "【ロバート山本博さんの『ファイアーエムブレム 万紫千紅』実況プレイ、第2部クリアしたけど“チーム...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【ロバート山本博さんの『ファイアーエムブレム 万紫千紅』実況プレイ、第2部クリアしたけど“チーム...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261215-485151/",
+        "date": "2026-12-15",
+        "is_translated": false
+      },
+      {
+        "title": "【H・G・ウェルズの“宇宙戦争”にインスパイアされたアクションアドベンチャー「The War o...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【H・G・ウェルズの“宇宙戦争”にインスパイアされたアクションアドベンチャー「The War o...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173880.html",
+        "date": "2026-12-15",
+        "is_translated": false
+      },
+      {
+        "title": "【愛犬とのんびり釣りが楽しめる「Cast n Chill」のPS5版発売日が2026年12月21...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【愛犬とのんびり釣りが楽しめる「Cast n Chill」のPS5版発売日が2026年12月21...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173877.html",
+        "date": "2026-12-15",
+        "is_translated": false
+      },
+      {
+        "title": "【和風アクションRPG『朧村正怪奇譚』4日連続の実機プレイ映像第1弾「百姫伝編」公開！奥義の自由...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【和風アクションRPG『朧村正怪奇譚』4日連続の実機プレイ映像第1弾「百姫伝編」公開！奥義の自由...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/15/192758.html",
+        "date": "2026-12-15",
+        "is_translated": false
+      },
+      {
+        "title": "【Armored Core Prisoner's Vigil might not be a nu...：レビュー】",
+        "platform": "Rock Paper Shotgun",
+        "type": "review",
+        "description": "【Armored Core Prisoner's Vigil might not be a nu...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
+        "date": "2026-12-15",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-15T09:53:40.328200"
+  "last_updated": "2026-12-15T15:16:30.633154"
 }
