@@ -448,6 +448,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/bunnyhop/info/",
         "date": "2026-12-16"
+      },
+      {
+        "title": "REMNANT II®",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "REMNANT II®がSteamで90% OFFセール中です。",
+        "price": "¥550",
+        "originalPrice": "¥5,500",
+        "discount": "90% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1282100",
+        "date": "2026-12-16"
       }
     ],
     "review": [
@@ -931,8 +943,34 @@
         "url": "https://www.inside-games.jp/article/2026/12/16/192803.html",
         "date": "2026-12-16",
         "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料探偵アクションRPG『白銀の城』、ドジっ子メイド「フウ」の“永久コンボ”が発見さ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料探偵アクションRPG『白銀の城』、ドジっ子メイド「フウ」の“永久コンボ”が発見さ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261216-485352/",
+        "date": "2026-12-16",
+        "is_translated": false
+      },
+      {
+        "title": "【32年前の名作レースゲーム『リッジレーサー2』アーケードアーカイブスで復活、12月17日配信へ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【32年前の名作レースゲーム『リッジレーサー2』アーケードアーカイブスで復活、12月17日配信へ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261216-485320/",
+        "date": "2026-12-16",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-16T09:26:36.385521"
+  "last_updated": "2026-12-16T11:00:45.583677"
 }
