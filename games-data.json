@@ -158,6 +158,42 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/survival-fittest",
         "date": "2026-12-16"
+      },
+      {
+        "title": "Pay What You WantGet Mr. Sleepy Man, Antonblast, Shovel Knig",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Mr. Sleepy Man, Antonblast, Shovel KnigのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/choctopus-platform-peril",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Pay What You WantGet Skull Horde, Tiny Auto Knights, Monster",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Skull Horde, Tiny Auto Knights, MonsterのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Massive Music 5 Bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Massive Music 5 BundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/massive-music5-bundle",
+        "date": "2026-12-16"
       }
     ],
     "sale": [
@@ -459,6 +495,30 @@
         "discount": "90% OFF",
         "deadline": "",
         "url": "https://store.steampowered.com/app/1282100",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Marathon",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "MarathonがSteamで50% OFFセール中です。",
+        "price": "¥2,240",
+        "originalPrice": "¥4,480",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/3065800",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Courier of the Dead",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Courier of the DeadがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
         "date": "2026-12-16"
       }
     ],
@@ -969,8 +1029,21 @@
         "url": "https://automaton-media.com/articles/newsjp/20261216-485320/",
         "date": "2026-12-16",
         "is_translated": false
+      },
+      {
+        "title": "【GU×「ジョジョ」コラボ商品、レビュー欄がお祭り状態にー「肌触りがディ・モールト ベネ」「ほお...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【GU×「ジョジョ」コラボ商品、レビュー欄がお祭り状態にー「肌触りがディ・モールト ベネ」「ほお...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/16/192812.html",
+        "date": "2026-12-16",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-16T11:00:45.583677"
+  "last_updated": "2026-12-16T19:17:04.968816"
 }
