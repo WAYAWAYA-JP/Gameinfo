@@ -28,18 +28,6 @@
     ],
     "bundle": [
       {
-        "title": "Pay What You WantGet Palworld, V Rising, Subnautica: Below Z",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Palworld, V Rising, Subnautica: Below ZのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/survival-fittest",
-        "date": "2026-12-06"
-      },
-      {
         "title": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -161,78 +149,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "PRAGMATA",
-        "platform": "Various",
-        "type": "sale",
-        "description": "PRAGMATAがVariousで-40%セール中です。",
-        "price": "$35.93",
-        "originalPrice": "",
-        "discount": "-40%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/pragmata/info/",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Warhammer 40,000: Rogue Trader",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Warhammer 40,000: Rogue TraderがVariousで-80%セール中です。",
-        "price": "$9.95",
-        "originalPrice": "",
-        "discount": "-80%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/warhammer-40000-rogue-trader/info/",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Zi",
-        "platform": "Various",
-        "type": "sale",
-        "description": "ZiがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/zi/info/",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Dead Cells",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Dead CellsがVariousで-56%セール中です。",
-        "price": "$11.09",
-        "originalPrice": "",
-        "discount": "-56%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dead-cells/info/",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Dying Light 2: Reloaded Edition",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Dying Light 2: Reloaded EditionがSteamで90% OFFセール中です。",
-        "price": "¥809",
-        "originalPrice": "¥8,090",
-        "discount": "90% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/129576",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Dying Light: The Beast Restored Land",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Dying Light: The Beast Restored LandがVariousで-60%セール中です。",
-        "price": "$23.95",
-        "originalPrice": "",
-        "discount": "-60%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dying-light-the-beast-restored-land/info/",
-        "date": "2026-12-09"
-      },
       {
         "title": "No Man's Sky",
         "platform": "Steam",
@@ -508,126 +424,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/dying-light-2-stay-human-reloaded-edition/info/",
         "date": "2026-12-15"
+      },
+      {
+        "title": "Bunnyhop",
+        "platform": "Various",
+        "type": "sale",
+        "description": "BunnyhopがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/bunnyhop/info/",
+        "date": "2026-12-16"
       }
     ],
     "review": [
-      {
-        "title": "【最大3人マルチ対応ローグライトアクション『Windblown』来年3月5日に正式リリース決定。...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【最大3人マルチ対応ローグライトアクション『Windblown』来年3月5日に正式リリース決定。...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261211-484146/",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【TGA26：“Atomic”ユニバースが舞台となるMMORPGシューター「Atomic Hea...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【TGA26：“Atomic”ユニバースが舞台となるMMORPGシューター「Atomic Hea...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173430.html",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【TGA26：フロム・ソフトウェアの完全新作「The Duskbloods」の発売日が2027年...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【TGA26：フロム・ソフトウェアの完全新作「The Duskbloods」の発売日が2027年...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12169964.html",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【TGA26：タミル料理ゲーム“Venba”を生んだVisai Gamesの次回作「Veera」...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【TGA26：タミル料理ゲーム“Venba”を生んだVisai Gamesの次回作「Veera」...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12146396.html",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【スイッチ2版『ゼノブレイド3』はDLSS活用で解像度・フレームレートが大幅進化！テック系メディ...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【スイッチ2版『ゼノブレイド3』はDLSS活用で解像度・フレームレートが大幅進化！テック系メディ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/11/192470.html",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【『バイオハザード RE:ベロニカ』来年秋発売へ。ゲームプレイ映像も初公開】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『バイオハザード RE:ベロニカ』来年秋発売へ。ゲームプレイ映像も初公開】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261211-484317/",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【TGA26：That’s No Moonが開発を手がけるシリーズ最新作「Crossfire」の...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【TGA26：That’s No Moonが開発を手がけるシリーズ最新作「Crossfire」の...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173621.html",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【TGA26：ドクター・ドゥームの参戦を告げる「Marvel Rivals」シーズン12“The...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【TGA26：ドクター・ドゥームの参戦を告げる「Marvel Rivals」シーズン12“The...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173541.html",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
-      {
-        "title": "【Steamで「賛否両論」だったゲーム『Storyteller』、3年半かけて「圧倒的に好評」ま...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Steamで「賛否両論」だったゲーム『Storyteller』、3年半かけて「圧倒的に好評」ま...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261211-484417/",
-        "date": "2026-12-11",
-        "is_translated": false
-      },
       {
         "title": "【ハクスラARPG『Path of Exile 2』、正式リリースでSteam同接「約57万人」...：レビュー】",
         "platform": "AUTOMATON",
@@ -640,19 +451,6 @@
         "url": "https://automaton-media.com/articles/newsjp/20261212-484620/",
         "date": "2026-12-12",
         "is_translated": false
-      },
-      {
-        "title": "【Armored Core Prisoner's Vigil is a bigger, gloo...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【Armored Core Prisoner's Vigil is a bigger, gloo...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
-        "date": "2026-12-11",
-        "is_translated": true
       },
       {
         "title": "【『A列車で行こう9 PRIME LINE』初心者攻略、電車運行編。正面衝突を防ぐコツと、街を育...：レビュー】",
@@ -1017,8 +815,99 @@
         "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
         "date": "2026-12-15",
         "is_translated": true
+      },
+      {
+        "title": "【Steamで今年遊んだゲーム振り返り「Steamリプレイ2026」公開。新作の割合や最長プレイ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【Steamで今年遊んだゲーム振り返り「Steamリプレイ2026」公開。新作の割合や最長プレイ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261216-485204/",
+        "date": "2026-12-16",
+        "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『ドラゴンクエストRPG　魔界樹と導かれし島』は、紛れもなく“RPG”だった。空...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『ドラゴンクエストRPG　魔界樹と導かれし島』は、紛れもなく“RPG”だった。空...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/20261216-485175/",
+        "date": "2026-12-16",
+        "is_translated": false
+      },
+      {
+        "title": "【Skyrim/Oblivion系オープンワールドRPG“Tainted Grail”の始まりと...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【Skyrim/Oblivion系オープンワールドRPG“Tainted Grail”の始まりと...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173875.html",
+        "date": "2026-12-16",
+        "is_translated": false
+      },
+      {
+        "title": "【今年最もプレイしたゲームや実績を含むプレイヤーデータをまとめた「Steamリプレイ2026」が公開】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【今年最もプレイしたゲームや実績を含むプレイヤーデータをまとめた「Steamリプレイ2026」が公開】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173918.html",
+        "date": "2026-12-15",
+        "is_translated": false
+      },
+      {
+        "title": "【Avengers: Doomsday Reviews Are Officially In — ...】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【Avengers: Doomsday Reviews Are Officially In — ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
+        "date": "2026-12-15",
+        "is_translated": true
+      },
+      {
+        "title": "【Avengers: Doomsday Review: Doomed to Tear Marve...】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【Avengers: Doomsday Review: Doomed to Tear Marve...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/avengers-doomsday-review/",
+        "date": "2026-12-15",
+        "is_translated": true
+      },
+      {
+        "title": "【Professor Layton and the New World of Steam Rev...：レビュー】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【Professor Layton and the New World of Steam Rev...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+        "date": "2026-12-15",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-15T18:21:24.643669"
+  "last_updated": "2026-12-16T04:06:30.862770"
 }
