@@ -460,6 +460,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
         "date": "2026-12-16"
+      },
+      {
+        "title": "CONTROL Resonant",
+        "platform": "Various",
+        "type": "sale",
+        "description": "CONTROL ResonantがVariousで-29%セール中です。",
+        "price": "$42.49",
+        "originalPrice": "",
+        "discount": "-29%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/control-resonant/info/",
+        "date": "2026-12-17"
       }
     ],
     "review": [
@@ -969,8 +981,47 @@
         "url": "https://doope.jp/2026/12173945.html",
         "date": "2026-12-17",
         "is_translated": false
+      },
+      {
+        "title": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ハ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ハ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/squadron-42-20261217-485426/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【極寒のサバイバルを描いた傑作の続編「BLACKFROST: The Long Dark 2」初...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【極寒のサバイバルを描いた傑作の続編「BLACKFROST: The Long Dark 2」初...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173950.html",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【Pearl Abyssのモンスター収集ADV『DokeV』待望の最新ゲームプレイ映像公開&20...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【Pearl Abyssのモンスター収集ADV『DokeV』待望の最新ゲームプレイ映像公開&20...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/17/192850.html",
+        "date": "2026-12-17",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-17T01:43:05.440241"
+  "last_updated": "2026-12-17T04:41:33.942563"
 }
