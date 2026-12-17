@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "Strange Antiquities",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel t…",
-        "price": "無料",
-        "originalPrice": "¥17",
-        "discount": "100% OFF",
-        "deadline": "2026年12月10日まで",
-        "url": "https://store.epicgames.com/ja/p/e87a7fa33e704dedb97a9927f0750857",
-        "date": "2026-12-10"
-      },
-      {
         "title": "Skull and Bones Deluxe Edition",
         "platform": "Epic Games",
         "type": "free",
@@ -27,18 +15,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:のバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle",
-        "date": "2026-12-07"
-      },
       {
         "title": "Pay What You WantGet Tombwater, HunterX: code name T, Lone F",
         "platform": "Humble Bundle",
@@ -197,42 +173,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "No Man's Sky",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "No Man's SkyがSteamで60% OFFセール中です。",
-        "price": "¥2,600",
-        "originalPrice": "¥6,500",
-        "discount": "60% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/275850",
-        "date": "2026-12-10"
-      },
-      {
-        "title": "Call of Juarez: Gunslinger",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Call of Juarez: GunslingerがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/call-of-juarez-gunslinger/info/",
-        "date": "2026-12-10"
-      },
-      {
-        "title": "Strange Antiquities",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Strange AntiquitiesがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/strange-antiquities/info/",
-        "date": "2026-12-10"
-      },
       {
         "title": "ASTRONEER",
         "platform": "Steam",
@@ -523,71 +463,6 @@
       }
     ],
     "review": [
-      {
-        "title": "【ハクスラARPG『Path of Exile 2』、正式リリースでSteam同接「約57万人」...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【ハクスラARPG『Path of Exile 2』、正式リリースでSteam同接「約57万人」...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261212-484620/",
-        "date": "2026-12-12",
-        "is_translated": false
-      },
-      {
-        "title": "【『A列車で行こう9 PRIME LINE』初心者攻略、電車運行編。正面衝突を防ぐコツと、街を育...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『A列車で行こう9 PRIME LINE』初心者攻略、電車運行編。正面衝突を防ぐコツと、街を育...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/guide/a-tarin-20261212-484643/",
-        "date": "2026-12-12",
-        "is_translated": false
-      },
-      {
-        "title": "【Valve新作MOBAシューター『Deadlock』には、悪質プレイヤーがクリスマスイベント報...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Valve新作MOBAシューター『Deadlock』には、悪質プレイヤーがクリスマスイベント報...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261212-484636/",
-        "date": "2026-12-12",
-        "is_translated": false
-      },
-      {
-        "title": "【高評価電車アクション『電車アタック』開発元、現時点では「続編の構想なし」。まだやりたいことが山...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【高評価電車アクション『電車アタック』開発元、現時点では「続編の構想なし」。まだやりたいことが山...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261212-484684/",
-        "date": "2026-12-12",
-        "is_translated": false
-      },
-      {
-        "title": "【Grand Theft Auto: Vice City review (2003)】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Grand Theft Auto: Vice City review (2003)】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
-        "date": "2026-12-12",
-        "is_translated": true
-      },
       {
         "title": "【『モンスターハンターワイルズ：アセンダンス』のブーストブレイサーは意外とややこしくない。大型拡...：レビュー】",
         "platform": "AUTOMATON",
@@ -1042,8 +917,60 @@
         "url": "https://www.inside-games.jp/article/2026/12/16/192812.html",
         "date": "2026-12-16",
         "is_translated": false
+      },
+      {
+        "title": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ゲ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ゲ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/squadron-42-20261217-485426/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【リラックマの新作ゲーム『アニメ リラックマ ごゆるりキャラクロス』発表、来年3月18日発売へ。...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【リラックマの新作ゲーム『アニメ リラックマ ごゆるりキャラクロス』発表、来年3月18日発売へ。...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261217-485385/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【脱出PvPvEシューター『Marathon』、“無料版”が来年3月に配信へ。フレンドとの協力プ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【脱出PvPvEシューター『Marathon』、“無料版”が来年3月に配信へ。フレンドとの協力プ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261217-485414/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【新生「Marathon」の無料スターターエディションがアナウンス、リリースは2027年3月：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【新生「Marathon」の無料スターターエディションがアナウンス、リリースは2027年3月：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173945.html",
+        "date": "2026-12-17",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-16T20:56:17.347907"
+  "last_updated": "2026-12-17T01:43:05.440241"
 }
