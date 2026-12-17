@@ -472,6 +472,30 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/control-resonant/info/",
         "date": "2026-12-17"
+      },
+      {
+        "title": "DAVE THE DIVER",
+        "platform": "Various",
+        "type": "sale",
+        "description": "DAVE THE DIVERがVariousで-65%セール中です。",
+        "price": "$7.06",
+        "originalPrice": "",
+        "discount": "-65%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/dave-the-diver/info/",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "Ready Or Not",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Ready Or NotがVariousで-66%セール中です。",
+        "price": "$16.99",
+        "originalPrice": "",
+        "discount": "-66%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/ready-or-not/info/",
+        "date": "2026-12-17"
       }
     ],
     "review": [
@@ -1020,8 +1044,73 @@
         "url": "https://www.inside-games.jp/article/2026/12/17/192850.html",
         "date": "2026-12-17",
         "is_translated": false
+      },
+      {
+        "title": "【『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/fate-20261218-485757/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料・地形破壊STG『カオス★スマッシュ』クリスマスイベント開催。“限定武器”無料配...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料・地形破壊STG『カオス★スマッシュ』クリスマスイベント開催。“限定武器”無料配...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261217-485702/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【2人協力ホラー『リアニマル』最近のレビューが「圧倒的に好評」に急上昇。新大型DLCも配信、今度...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【2人協力ホラー『リアニマル』最近のレビューが「圧倒的に好評」に急上昇。新大型DLCも配信、今度...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261217-485624/",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【南国の孤島に足を踏み入れたオカルト系YouTuberたちの惨劇を描く「Until Dawn 2...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【南国の孤島に足を踏み入れたオカルト系YouTuberたちの惨劇を描く「Until Dawn 2...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173940.html",
+        "date": "2026-12-17",
+        "is_translated": false
+      },
+      {
+        "title": "【Ken Levine氏最新作「Judas」の登場人物たちが左手に装着している「SOUL」とは何...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【Ken Levine氏最新作「Judas」の登場人物たちが左手に装着している「SOUL」とは何...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12173933.html",
+        "date": "2026-12-17",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-17T04:41:33.942563"
+  "last_updated": "2026-12-17T15:37:21.724872"
 }
