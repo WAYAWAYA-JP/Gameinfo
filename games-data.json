@@ -12,6 +12,18 @@
         "deadline": "2026年12月17日まで",
         "url": "https://store.epicgames.com/ja/p/skull-and-bones--deluxe-edition",
         "date": "2026-12-11"
+      },
+      {
+        "title": "My Time at Sandrock",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "My Time at SandrockがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月18日まで",
+        "url": "https://store.epicgames.com/ja/p/my-time-at-sandrock",
+        "date": "2026-12-17"
       }
     ],
     "bundle": [
@@ -1112,5 +1124,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T15:37:21.724872"
+  "last_updated": "2026-12-17T17:50:01.383194"
 }
