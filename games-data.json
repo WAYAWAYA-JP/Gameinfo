@@ -12,6 +12,18 @@
         "deadline": "2026年12月18日まで",
         "url": "https://store.epicgames.com/ja/p/my-time-at-sandrock",
         "date": "2026-12-17"
+      },
+      {
+        "title": "PlateUp!",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "PlateUp!がEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月19日まで",
+        "url": "https://store.epicgames.com/ja/p/plateup-a99631",
+        "date": "2026-12-18"
       }
     ],
     "bundle": [
@@ -519,6 +531,18 @@
         "discount": "-64%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/god-of-war/info/",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "My Time at Sandrock",
+        "platform": "Various",
+        "type": "sale",
+        "description": "My Time at SandrockがVariousで-81%セール中です。",
+        "price": "$7.76",
+        "originalPrice": "",
+        "discount": "-81%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/my-time-at-sandrock/info/",
         "date": "2026-12-18"
       }
     ],
@@ -1159,8 +1183,34 @@
         "url": "https://www.rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
         "date": "2026-12-18",
         "is_translated": true
+      },
+      {
+        "title": "【最大4人協力・レストラン経営ローグライト『プレートアップ！』24時間限定で無料配布中、Epic...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【最大4人協力・レストラン経営ローグライト『プレートアップ！』24時間限定で無料配布中、Epic...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261219-486025/",
+        "date": "2026-12-18",
+        "is_translated": false
+      },
+      {
+        "title": "【Avengers: Doomsday Officially Breaks an All-Tim...：レビュー】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【Avengers: Doomsday Officially Breaks an All-Tim...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/",
+        "date": "2026-12-18",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-18T15:36:13.285061"
+  "last_updated": "2026-12-18T17:34:53.625839"
 }
