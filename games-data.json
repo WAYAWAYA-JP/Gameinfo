@@ -448,6 +448,42 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/no-mans-sky/info/",
         "date": "2026-12-18"
+      },
+      {
+        "title": "サイバーパンク2077",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "サイバーパンク2077がSteamで70% OFFセール中です。",
+        "price": "¥2,633",
+        "originalPrice": "¥8,778",
+        "discount": "70% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1091500",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "ASTRONEER",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "ASTRONEERがSteamで90% OFFセール中です。",
+        "price": "¥350",
+        "originalPrice": "¥3,500",
+        "discount": "90% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/361420",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "Stray",
+        "platform": "Various",
+        "type": "sale",
+        "description": "StrayがVariousで-61%セール中です。",
+        "price": "$11.84",
+        "originalPrice": "",
+        "discount": "-61%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/stray/info/",
+        "date": "2026-12-18"
       }
     ],
     "review": [
@@ -1009,8 +1045,47 @@
         "url": "https://doope.jp/2026/12173933.html",
         "date": "2026-12-17",
         "is_translated": false
+      },
+      {
+        "title": "【探偵ミステリーアクションRPG『白銀の城』の世界は“フェティシズムの魔都”だった。肉感＋透け感...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【探偵ミステリーアクションRPG『白銀の城』の世界は“フェティシズムの魔都”だった。肉感＋透け感...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/20261218-485819/",
+        "date": "2026-12-18",
+        "is_translated": false
+      },
+      {
+        "title": "【『ACE COMBAT 8: WINGS OF THEVE』無料体験版がいきなり配信開始。ミッ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『ACE COMBAT 8: WINGS OF THEVE』無料体験版がいきなり配信開始。ミッ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261218-485820/",
+        "date": "2026-12-18",
+        "is_translated": false
+      },
+      {
+        "title": "【「Grand Theft Auto VI」がアメリカ市場最大のビデオゲームローンチを達成、Ci...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【「Grand Theft Auto VI」がアメリカ市場最大のビデオゲームローンチを達成、Ci...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174005.html",
+        "date": "2026-12-18",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-18T00:12:56.579197"
+  "last_updated": "2026-12-18T03:57:40.724134"
 }
