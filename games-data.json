@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "Skull and Bones Deluxe Edition",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Skull and Bones Deluxe EditionがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月17日まで",
-        "url": "https://store.epicgames.com/ja/p/skull-and-bones--deluxe-edition",
-        "date": "2026-12-11"
-      },
-      {
         "title": "My Time at Sandrock",
         "platform": "Epic Games",
         "type": "free",
@@ -27,18 +15,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Tombwater, HunterX: code name T, Lone F",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Tombwater, HunterX: code name T, Lone FのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/indie-metroidvania-mayhem",
-        "date": "2026-12-08"
-      },
       {
         "title": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The Midni",
         "platform": "Humble Bundle",
@@ -182,105 +158,33 @@
         "deadline": "",
         "url": "https://www.indiegala.com/bundle/massive-music5-bundle",
         "date": "2026-12-16"
+      },
+      {
+        "title": "Pay What You WantGet Paquerette Down the Bunburrows, Artisan",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Paquerette Down the Bunburrows, ArtisanのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/digdrivediscover-indieadventures-bundle",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "Pay What You WantGet Astral Ascent, Teenage Mutant Ninja Tur",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Astral Ascent, Teenage Mutant Ninja TurのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/beatdown-brigade-bundle",
+        "date": "2026-12-18"
       }
     ],
     "sale": [
-      {
-        "title": "ASTRONEER",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "ASTRONEERがSteamで90% OFFセール中です。",
-        "price": "¥350",
-        "originalPrice": "¥3,500",
-        "discount": "90% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/361420",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "Mount & Blade II: Bannerlord",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Mount & Blade II: BannerlordがSteamで60% OFFセール中です。",
-        "price": "¥2,600",
-        "originalPrice": "¥6,500",
-        "discount": "60% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/261550",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "Resident Evil Requiem",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Resident Evil RequiemがVariousで-50%セール中です。",
-        "price": "$34.95",
-        "originalPrice": "",
-        "discount": "-50%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/resident-evil-requiem/info/",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "007 First Light",
-        "platform": "Various",
-        "type": "sale",
-        "description": "007 First LightがVariousで-56%セール中です。",
-        "price": "$30.49",
-        "originalPrice": "",
-        "discount": "-56%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/007-first-light/info/",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "GUILTY GEAR -STRIVE-",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "GUILTY GEAR -STRIVE-がSteamで50% OFFセール中です。",
-        "price": "¥1,995",
-        "originalPrice": "¥3,990",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1384160",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "Red Dead Redemption 2",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Red Dead Redemption 2がVariousで-78%セール中です。",
-        "price": "$13.05",
-        "originalPrice": "",
-        "discount": "-78%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/red-dead-redemption-2/info/",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "Skull and Bones Deluxe Edition",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Skull and Bones Deluxe EditionがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/skull-and-bones-deluxe-edition/info/",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "Clair Obscur: Expedition 33",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Clair Obscur: Expedition 33がVariousで-35%セール中です。",
-        "price": "$32.49",
-        "originalPrice": "",
-        "discount": "-35%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/clair-obscur-expedition-33/info/",
-        "date": "2026-12-11"
-      },
       {
         "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
         "platform": "Various",
@@ -508,61 +412,45 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/ready-or-not/info/",
         "date": "2026-12-17"
+      },
+      {
+        "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Sekiro™: Shadows Die Twice - GOTY EditionがSteamで50% OFFセール中です。",
+        "price": "¥4,180",
+        "originalPrice": "¥8,360",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/814380",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "龍が如く 極２",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "龍が如く 極２がSteamで90% OFFセール中です。",
+        "price": "¥399",
+        "originalPrice": "¥3,990",
+        "discount": "90% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/3717340",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "No Man's Sky",
+        "platform": "Various",
+        "type": "sale",
+        "description": "No Man's SkyがVariousで-69%セール中です。",
+        "price": "$18.79",
+        "originalPrice": "",
+        "discount": "-69%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/no-mans-sky/info/",
+        "date": "2026-12-18"
       }
     ],
     "review": [
-      {
-        "title": "【『モンスターハンターワイルズ：アセンダンス』のブーストブレイサーは意外とややこしくない。大型拡...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『モンスターハンターワイルズ：アセンダンス』のブーストブレイサーは意外とややこしくない。大型拡...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/now-gaming/20261213-484751/",
-        "date": "2026-12-13",
-        "is_translated": false
-      },
-      {
-        "title": "【最大8人協力・“カジノ掘り出し”ギャンブルゲーム『アンダーグラウンドカジノ』発表＋Steam体...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【最大8人協力・“カジノ掘り出し”ギャンブルゲーム『アンダーグラウンドカジノ』発表＋Steam体...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261213-484766/",
-        "date": "2026-12-13",
-        "is_translated": false
-      },
-      {
-        "title": "【待望の正式F2Pローンチを果たした「Path of Exile 2」のSteam同時接続者数が...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【待望の正式F2Pローンチを果たした「Path of Exile 2」のSteam同時接続者数が...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173835.html",
-        "date": "2026-12-13",
-        "is_translated": false
-      },
-      {
-        "title": "【最大16人で楽しめる月面まるごとお掃除ゲーム「Moon Sweepers」の大型アップデート配...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【最大16人で楽しめる月面まるごとお掃除ゲーム「Moon Sweepers」の大型アップデート配...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173836.html",
-        "date": "2026-12-13",
-        "is_translated": false
-      },
       {
         "title": "【『アーマード・コア6』で「新作が発表されるまで毎日バルテウスを倒し続けた」プレイヤー、799日...】",
         "platform": "AUTOMATON",
@@ -1124,5 +1012,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T17:50:01.383194"
+  "last_updated": "2026-12-18T00:12:56.579197"
 }
