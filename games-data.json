@@ -544,6 +544,18 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/1462040",
         "date": "2026-12-19"
+      },
+      {
+        "title": "Red Dead Redemption 2",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Red Dead Redemption 2がVariousで-78%セール中です。",
+        "price": "$13.01",
+        "originalPrice": "",
+        "discount": "-78%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/red-dead-redemption-2/info/",
+        "date": "2026-12-19"
       }
     ],
     "review": [
@@ -1144,8 +1156,34 @@
         "url": "https://doope.jp/2026/12174047.html",
         "date": "2026-12-19",
         "is_translated": false
+      },
+      {
+        "title": "【Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261219-486120/",
+        "date": "2026-12-19",
+        "is_translated": false
+      },
+      {
+        "title": "【リプレイや観戦モードを含む「Warhammer 40,000: Dawn of War IV」...】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【リプレイや観戦モードを含む「Warhammer 40,000: Dawn of War IV」...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174019.html",
+        "date": "2026-12-19",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-19T03:54:09.433908"
+  "last_updated": "2026-12-19T14:52:45.899177"
 }
