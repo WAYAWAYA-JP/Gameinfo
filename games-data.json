@@ -24,6 +24,18 @@
         "deadline": "2026年12月19日まで",
         "url": "https://store.epicgames.com/ja/p/plateup-a99631",
         "date": "2026-12-18"
+      },
+      {
+        "title": "1000xRESIST",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "1000xRESISTがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月20日まで",
+        "url": "https://store.epicgames.com/ja/p/1000xresist-fd0537",
+        "date": "2026-12-19"
       }
     ],
     "bundle": [
@@ -555,6 +567,18 @@
         "discount": "-78%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/red-dead-redemption-2/info/",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "PlateUp!",
+        "platform": "Various",
+        "type": "sale",
+        "description": "PlateUp!がVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/plateup/info/",
         "date": "2026-12-19"
       }
     ],
@@ -1185,5 +1209,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19T14:52:45.899177"
+  "last_updated": "2026-12-19T16:49:48.405137"
 }
