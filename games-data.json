@@ -532,6 +532,18 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/2215430",
         "date": "2026-12-19"
+      },
+      {
+        "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "FINAL FANTASY VII REMAKE INTERGRADEがSteamで82% OFFセール中です。",
+        "price": "¥986",
+        "originalPrice": "¥5,478",
+        "discount": "82% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1462040",
+        "date": "2026-12-19"
       }
     ],
     "review": [
@@ -1067,8 +1079,73 @@
         "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
         "date": "2026-12-18",
         "is_translated": true
+      },
+      {
+        "title": "【「チェスの駒」が戦う高評価ソウルライク『Stonemachia』アプデで日本語対応。協力プレイ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【「チェスの駒」が戦う高評価ソウルライク『Stonemachia』アプデで日本語対応。協力プレイ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/stonemachia-20261219-486050/",
+        "date": "2026-12-19",
+        "is_translated": false
+      },
+      {
+        "title": "【いかだサバイバル「Raft」の新拡張“The Deep”がアナウンス、発売は2027年初頭：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【いかだサバイバル「Raft」の新拡張“The Deep”がアナウンス、発売は2027年初頭：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174056.html",
+        "date": "2026-12-19",
+        "is_translated": false
+      },
+      {
+        "title": "【回転する巨大構造物を調査する「Atomic Heart: The CUBE」の多彩なディテール...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【回転する巨大構造物を調査する「Atomic Heart: The CUBE」の多彩なディテール...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174013.html",
+        "date": "2026-12-19",
+        "is_translated": false
+      },
+      {
+        "title": "【カスタムロビーの機能拡張や新ドラゴンを導入する「Heroes of Might & Magic...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【カスタムロビーの機能拡張や新ドラゴンを導入する「Heroes of Might & Magic...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174007.html",
+        "date": "2026-12-19",
+        "is_translated": false
+      },
+      {
+        "title": "【「Call of Duty: Modern Warfare 4」の期間限定無料トライアルがスタ...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【「Call of Duty: Modern Warfare 4」の期間限定無料トライアルがスタ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174047.html",
+        "date": "2026-12-19",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-19T00:06:44.802892"
+  "last_updated": "2026-12-19T03:54:09.433908"
 }
