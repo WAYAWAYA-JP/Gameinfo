@@ -28,42 +28,6 @@
     ],
     "bundle": [
       {
-        "title": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The Midni",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The MidniのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/upload-vr-winter-2026",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Pay What You WantGet Spirit City: Lofi Sessions, Teeto, and ",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Spirit City: Lofi Sessions, Teeto, and のバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/women-led-games-grant-program-bundle",
-        "date": "2026-12-09"
-      },
-      {
-        "title": "Avenger Princess bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Avenger Princess bundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/avenger-princess-bundle",
-        "date": "2026-12-09"
-      },
-      {
         "title": "Pay What You WantGet Bloodstained: Ritual of the Night, Citi",
         "platform": "Humble Bundle",
         "type": "bundle",
@@ -194,21 +158,33 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/beatdown-brigade-bundle",
         "date": "2026-12-18"
+      },
+      {
+        "title": "Pay What You WantGet Void Reaver, Arcadium - Space Odyssey, ",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Void Reaver, Arcadium - Space Odyssey, のバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/shoot-for-team-rubicon",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "Pay What You WantGet Little Rocket Lab, Battle Suit Aces, Le",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Little Rocket Lab, Battle Suit Aces, LeのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/handheld-verified-collection",
+        "date": "2026-12-19"
       }
     ],
     "sale": [
-      {
-        "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-        "platform": "Various",
-        "type": "sale",
-        "description": "S.T.A.L.K.E.R. 2: Heart of ChornobylがVariousで-49%セール中です。",
-        "price": "$30.47",
-        "originalPrice": "",
-        "discount": "-49%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/stalker-2-heart-of-chornobyl/info/",
-        "date": "2026-12-12"
-      },
       {
         "title": "Dying Light - Hellraid",
         "platform": "Various",
@@ -544,113 +520,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/my-time-at-sandrock/info/",
         "date": "2026-12-18"
+      },
+      {
+        "title": "Ghost of Tsushima DIRECTOR'S CUT",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Ghost of Tsushima DIRECTOR'S CUTがSteamで50% OFFセール中です。",
+        "price": "¥3,795",
+        "originalPrice": "¥7,590",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/2215430",
+        "date": "2026-12-19"
       }
     ],
     "review": [
-      {
-        "title": "【『アーマード・コア6』で「新作が発表されるまで毎日バルテウスを倒し続けた」プレイヤー、799日...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『アーマード・コア6』で「新作が発表されるまで毎日バルテウスを倒し続けた」プレイヤー、799日...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261214-484818/",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【一時的にSteam向けの販売が停止されていた「Secret Neighbor」の販売が再開：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【一時的にSteam向けの販売が停止されていた「Secret Neighbor」の販売が再開：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173864.html",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【テオのスーパーノヴァがまさかの2連発！相殺から相殺へ繋ぐ操虫棍も楽しい『モンハンワイルズ：アセ...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【テオのスーパーノヴァがまさかの2連発！相殺から相殺へ繋ぐ操虫棍も楽しい『モンハンワイルズ：アセ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/14/192636.html",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【“病み系配信者”を育成する『NEEDY GIRL OVERDOSE』が897円！ SF人狼や9...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【“病み系配信者”を育成する『NEEDY GIRL OVERDOSE』が897円！ SF人狼や9...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/14/192632.html",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【不正アクセスで復旧待ちだった人気マルチホラー『Secret Neighbor』、Steam版が...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【不正アクセスで復旧待ちだった人気マルチホラー『Secret Neighbor』、Steam版が...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261214-484896/",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【長期メンテ中の『グランブルーファンタジー』、Web上に『バックパック・バトル』公認の「リュック...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【長期メンテ中の『グランブルーファンタジー』、Web上に『バックパック・バトル』公認の「リュック...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261214-484891/",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【“お姉さん系上司”との微百合ADV『余燼列車』、好評率100％の熱烈スタート。「量子パズル」や...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【“お姉さん系上司”との微百合ADV『余燼列車』、好評率100％の熱烈スタート。「量子パズル」や...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261214-484870/",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【Steamマルチ「おでこのカード当て」ゲーム『Stuck On Me』ブームの兆し。当てるカー...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Steamマルチ「おでこのカード当て」ゲーム『Stuck On Me』ブームの兆し。当てるカー...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261214-484938/",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
       {
         "title": "【基本プレイ無料『サカつく2026』が12月16日に『サカつく2027』に大進化。弱くても大成長...】",
         "platform": "AUTOMATON",
@@ -675,45 +559,6 @@
         "deadline": "",
         "url": "https://doope.jp/2026/12173902.html",
         "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【美しい沖縄のロケーションや新要素が確認できる「Forza Horizon 6: Racers ...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【美しい沖縄のロケーションや新要素が確認できる「Forza Horizon 6: Racers ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173874.html",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【Larian Studios最新作「Divinity」初のゲームプレイお披露目が2027年4月...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【Larian Studios最新作「Divinity」初のゲームプレイお披露目が2027年4月...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173879.html",
-        "date": "2026-12-14",
-        "is_translated": false
-      },
-      {
-        "title": "【傑作“Dispatch”を生んだAdHocが脚本を手がける「Until Dawn 2 -祟り島...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【傑作“Dispatch”を生んだAdHocが脚本を手がける「Until Dawn 2 -祟り島...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173878.html",
-        "date": "2026-12-14",
         "is_translated": false
       },
       {
@@ -1209,8 +1054,21 @@
         "url": "https://www.polygon.com/avengers-doomsday-all-time-box-office-preview-record-marvel/",
         "date": "2026-12-18",
         "is_translated": true
+      },
+      {
+        "title": "【Steam won't allow third-party events to fill in...：レビュー】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Steam won't allow third-party events to fill in...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+        "date": "2026-12-18",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-18T17:34:53.625839"
+  "last_updated": "2026-12-19T00:06:44.802892"
 }
