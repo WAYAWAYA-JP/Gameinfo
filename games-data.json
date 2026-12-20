@@ -36,6 +36,18 @@
         "deadline": "2026年12月20日まで",
         "url": "https://store.epicgames.com/ja/p/1000xresist-fd0537",
         "date": "2026-12-19"
+      },
+      {
+        "title": "Graveyard Keeper",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Graveyard KeeperがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月21日まで",
+        "url": "https://store.epicgames.com/ja/p/graveyard-keeper-fa5116",
+        "date": "2026-12-20"
       }
     ],
     "bundle": [
@@ -580,6 +592,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/elden-ring/info/",
         "date": "2026-12-20"
+      },
+      {
+        "title": "Train Simulator: The Holiday Express",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Train Simulator: The Holiday ExpressがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+        "date": "2026-12-20"
       }
     ],
     "review": [
@@ -1092,5 +1116,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-20T15:03:07.353308"
+  "last_updated": "2026-12-20T17:05:14.424132"
 }
