@@ -198,42 +198,6 @@
     ],
     "sale": [
       {
-        "title": "Dying Light - Hellraid",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Dying Light - HellraidがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dying-light-hellraid/info/",
-        "date": "2026-12-13"
-      },
-      {
-        "title": "PInlody Midnight Gold",
-        "platform": "Various",
-        "type": "sale",
-        "description": "PInlody Midnight GoldがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
-        "date": "2026-12-13"
-      },
-      {
-        "title": "Wondering Heart",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Wondering HeartがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/wondering-heart/info/",
-        "date": "2026-12-13"
-      },
-      {
         "title": "MELTY BLOOD: TYPE LUMINA",
         "platform": "Steam",
         "type": "sale",
@@ -592,126 +556,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/silent-hill-2/info/",
         "date": "2026-12-19"
+      },
+      {
+        "title": "Baldur's Gate 3",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Baldur's Gate 3がVariousで-35%セール中です。",
+        "price": "$38.99",
+        "originalPrice": "",
+        "discount": "-35%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/baldurs-gate-3/info/",
+        "date": "2026-12-20"
       }
     ],
     "review": [
-      {
-        "title": "【基本プレイ無料『サカつく2026』が12月16日に『サカつく2027』に大進化。弱くても大成長...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料『サカつく2026』が12月16日に『サカつく2027』に大進化。弱くても大成長...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261215-484987/",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【マルチプレイヤーパーティゲーム「Sledding Game」のクリスマスアップデートが配信】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【マルチプレイヤーパーティゲーム「Sledding Game」のクリスマスアップデートが配信】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173902.html",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【“圧倒的に好評”巨大戦車ワンオペシム『IRON NEST』待望のマルチプレイが来年実装へ。つい...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【“圧倒的に好評”巨大戦車ワンオペシム『IRON NEST』待望のマルチプレイが来年実装へ。つい...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261215-485096/",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料探偵アクションRPG『白銀の城』の「車椅子暴走お姉さん」がなぜか熱い人気。儚さゼ...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料探偵アクションRPG『白銀の城』の「車椅子暴走お姉さん」がなぜか熱い人気。儚さゼ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261215-485049/",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【ロバート山本博さんの『ファイアーエムブレム 万紫千紅』実況プレイ、第2部クリアしたけど“チーム...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【ロバート山本博さんの『ファイアーエムブレム 万紫千紅』実況プレイ、第2部クリアしたけど“チーム...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261215-485151/",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【H・G・ウェルズの“宇宙戦争”にインスパイアされたアクションアドベンチャー「The War o...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【H・G・ウェルズの“宇宙戦争”にインスパイアされたアクションアドベンチャー「The War o...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173880.html",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【愛犬とのんびり釣りが楽しめる「Cast n Chill」のPS5版発売日が2026年12月21...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【愛犬とのんびり釣りが楽しめる「Cast n Chill」のPS5版発売日が2026年12月21...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173877.html",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【和風アクションRPG『朧村正怪奇譚』4日連続の実機プレイ映像第1弾「百姫伝編」公開！奥義の自由...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【和風アクションRPG『朧村正怪奇譚』4日連続の実機プレイ映像第1弾「百姫伝編」公開！奥義の自由...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/15/192758.html",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【Armored Core Prisoner's Vigil might not be a nu...：レビュー】",
-        "platform": "Rock Paper Shotgun",
-        "type": "review",
-        "description": "【Armored Core Prisoner's Vigil might not be a nu...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-might-not-be-a-numbered-sequel-but-fromsoft-want-you-to-know-its-a-true-followup-to-ac6-with-more-to-it-than-just-its-new-co-op-crossplay",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
       {
         "title": "【Steamで今年遊んだゲーム振り返り「Steamリプレイ2026」公開。新作の割合や最長プレイ...】",
         "platform": "AUTOMATON",
@@ -750,58 +609,6 @@
         "url": "https://doope.jp/2026/12173875.html",
         "date": "2026-12-16",
         "is_translated": false
-      },
-      {
-        "title": "【今年最もプレイしたゲームや実績を含むプレイヤーデータをまとめた「Steamリプレイ2026」が公開】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【今年最もプレイしたゲームや実績を含むプレイヤーデータをまとめた「Steamリプレイ2026」が公開】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173918.html",
-        "date": "2026-12-15",
-        "is_translated": false
-      },
-      {
-        "title": "【Avengers: Doomsday Reviews Are Officially In — ...】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【Avengers: Doomsday Reviews Are Officially In — ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
-        "title": "【Avengers: Doomsday Review: Doomed to Tear Marve...】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【Avengers: Doomsday Review: Doomed to Tear Marve...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/avengers-doomsday-review/",
-        "date": "2026-12-15",
-        "is_translated": true
-      },
-      {
-        "title": "【Professor Layton and the New World of Steam Rev...：レビュー】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【Professor Layton and the New World of Steam Rev...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
-        "date": "2026-12-15",
-        "is_translated": true
       },
       {
         "title": "【「海洋恐怖症の人は絶対にプレイしないでください」潜水艇で深海に潜り、“何か”を撮影するホラー『...】",
@@ -1218,8 +1025,34 @@
         "url": "https://doope.jp/2026/12174019.html",
         "date": "2026-12-19",
         "is_translated": false
+      },
+      {
+        "title": "【注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めなゲ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めなゲ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261218-486012/",
+        "date": "2026-12-20",
+        "is_translated": false
+      },
+      {
+        "title": "【新作デッキ構築RPG『ミリアサンズ』、3分超のプレイ映像が公開！CBT「起筆テスト」参加者募集...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【新作デッキ構築RPG『ミリアサンズ』、3分超のプレイ映像が公開！CBT「起筆テスト」参加者募集...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/20/193028.html",
+        "date": "2026-12-20",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-19T23:44:27.615479"
+  "last_updated": "2026-12-20T03:41:43.500580"
 }
