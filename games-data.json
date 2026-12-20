@@ -568,6 +568,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/baldurs-gate-3/info/",
         "date": "2026-12-20"
+      },
+      {
+        "title": "Elden Ring",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Elden RingがVariousで-44%セール中です。",
+        "price": "$33.88",
+        "originalPrice": "",
+        "discount": "-44%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/elden-ring/info/",
+        "date": "2026-12-20"
       }
     ],
     "review": [
@@ -1051,8 +1063,34 @@
         "url": "https://www.inside-games.jp/article/2026/12/20/193028.html",
         "date": "2026-12-20",
         "is_translated": false
+      },
+      {
+        "title": "【『白銀の城』は“ヨーロピアンチル癒し系お散歩ゲーム”として楽しんでいる。アプデが来た『ホロウナ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『白銀の城』は“ヨーロピアンチル癒し系お散歩ゲーム”として楽しんでいる。アプデが来た『ホロウナ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/now-gaming/20261220-486203/",
+        "date": "2026-12-20",
+        "is_translated": false
+      },
+      {
+        "title": "【猟奇殺人の容疑者を尋問する、はずだった。容疑者どころか“世界観”まで謎が謎を呼ぶ、予測不能なS...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【猟奇殺人の容疑者を尋問する、はずだった。容疑者どころか“世界観”まで謎が謎を呼ぶ、予測不能なS...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/special-column/20261220-486181/",
+        "date": "2026-12-20",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-20T03:41:43.500580"
+  "last_updated": "2026-12-20T15:03:07.353308"
 }
