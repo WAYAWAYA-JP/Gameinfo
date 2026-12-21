@@ -210,54 +210,6 @@
     ],
     "sale": [
       {
-        "title": "MELTY BLOOD: TYPE LUMINA",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "MELTY BLOOD: TYPE LUMINAがSteamで90% OFFセール中です。",
-        "price": "¥748",
-        "originalPrice": "¥7,480",
-        "discount": "90% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1372280",
-        "date": "2026-12-14"
-      },
-      {
-        "title": "World of Warships — Starter Pack: Ishizuchi",
-        "platform": "Various",
-        "type": "sale",
-        "description": "World of Warships — Starter Pack: IshizuchiがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/world-of-warships-starter-pack-ishizuchi/info/",
-        "date": "2026-12-14"
-      },
-      {
-        "title": "Edge of Memories - Legacy Costume Pack",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Edge of Memories - Legacy Costume PackがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/edge-of-memories-legacy-costume-pack/info/",
-        "date": "2026-12-14"
-      },
-      {
-        "title": "グランド・セフト・オートV エンハンスト",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "グランド・セフト・オートV エンハンストがSteamで50% OFFセール中です。",
-        "price": "¥2,190",
-        "originalPrice": "¥4,380",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/3240220",
-        "date": "2026-12-14"
-      },
-      {
         "title": "Street Fighter 6",
         "platform": "Steam",
         "type": "sale",
@@ -604,100 +556,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
         "date": "2026-12-20"
+      },
+      {
+        "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Train Sim World® 7: Metrolink Holiday Train PackがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+        "date": "2026-12-21"
       }
     ],
     "review": [
-      {
-        "title": "【Steamで今年遊んだゲーム振り返り「Steamリプレイ2026」公開。新作の割合や最長プレイ...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Steamで今年遊んだゲーム振り返り「Steamリプレイ2026」公開。新作の割合や最長プレイ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261216-485204/",
-        "date": "2026-12-16",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料『ドラゴンクエストRPG　魔界樹と導かれし島』は、紛れもなく“RPG”だった。空...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料『ドラゴンクエストRPG　魔界樹と導かれし島』は、紛れもなく“RPG”だった。空...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/20261216-485175/",
-        "date": "2026-12-16",
-        "is_translated": false
-      },
-      {
-        "title": "【Skyrim/Oblivion系オープンワールドRPG“Tainted Grail”の始まりと...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【Skyrim/Oblivion系オープンワールドRPG“Tainted Grail”の始まりと...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173875.html",
-        "date": "2026-12-16",
-        "is_translated": false
-      },
-      {
-        "title": "【「海洋恐怖症の人は絶対にプレイしないでください」潜水艇で深海に潜り、“何か”を撮影するホラー『...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【「海洋恐怖症の人は絶対にプレイしないでください」潜水艇で深海に潜り、“何か”を撮影するホラー『...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/16/192803.html",
-        "date": "2026-12-16",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料探偵アクションRPG『白銀の城』、ドジっ子メイド「フウ」の“永久コンボ”が発見さ...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料探偵アクションRPG『白銀の城』、ドジっ子メイド「フウ」の“永久コンボ”が発見さ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261216-485352/",
-        "date": "2026-12-16",
-        "is_translated": false
-      },
-      {
-        "title": "【32年前の名作レースゲーム『リッジレーサー2』アーケードアーカイブスで復活、12月17日配信へ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【32年前の名作レースゲーム『リッジレーサー2』アーケードアーカイブスで復活、12月17日配信へ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261216-485320/",
-        "date": "2026-12-16",
-        "is_translated": false
-      },
-      {
-        "title": "【GU×「ジョジョ」コラボ商品、レビュー欄がお祭り状態にー「肌触りがディ・モールト ベネ」「ほお...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【GU×「ジョジョ」コラボ商品、レビュー欄がお祭り状態にー「肌触りがディ・モールト ベネ」「ほお...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/16/192812.html",
-        "date": "2026-12-16",
-        "is_translated": false
-      },
       {
         "title": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ゲ...：レビュー】",
         "platform": "AUTOMATON",
@@ -1113,8 +986,34 @@
         "url": "https://automaton-media.com/articles/special-column/20261220-486181/",
         "date": "2026-12-20",
         "is_translated": false
+      },
+      {
+        "title": "【新キャラクター“タガー”の「Avatar Legends: The Fighting Game...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【新キャラクター“タガー”の「Avatar Legends: The Fighting Game...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174067.html",
+        "date": "2026-12-20",
+        "is_translated": false
+      },
+      {
+        "title": "【The Witcher review (2007)】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【The Witcher review (2007)】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+        "date": "2026-12-20",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-20T17:05:14.424132"
+  "last_updated": "2026-12-21T00:13:19.579966"
 }
