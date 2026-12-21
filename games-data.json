@@ -48,6 +48,18 @@
         "deadline": "2026年12月21日まで",
         "url": "https://store.epicgames.com/ja/p/graveyard-keeper-fa5116",
         "date": "2026-12-20"
+      },
+      {
+        "title": "Demonic Mahjong",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Demonic MahjongがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月22日まで",
+        "url": "https://store.epicgames.com/ja/p/demonic-mahjong-b2778d",
+        "date": "2026-12-21"
       }
     ],
     "bundle": [
@@ -1062,8 +1074,21 @@
         "url": "https://doope.jp/2026/12174090.html",
         "date": "2026-12-21",
         "is_translated": false
+      },
+      {
+        "title": "【Logitech G Pro X3 Superstrike review】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Logitech G Pro X3 Superstrike review】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
+        "date": "2026-12-21",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-21T03:59:16.995423"
+  "last_updated": "2026-12-21T18:37:47.276097"
 }
