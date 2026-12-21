@@ -568,6 +568,30 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
         "date": "2026-12-21"
+      },
+      {
+        "title": "グランド・セフト・オートV エンハンスト",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "グランド・セフト・オートV エンハンストがSteamで50% OFFセール中です。",
+        "price": "¥2,190",
+        "originalPrice": "¥4,380",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/3240220",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "Graveyard Keeper",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Graveyard KeeperがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/graveyard-keeper/info/",
+        "date": "2026-12-21"
       }
     ],
     "review": [
@@ -1012,8 +1036,34 @@
         "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
         "date": "2026-12-20",
         "is_translated": true
+      },
+      {
+        "title": "【超リアル志向FPS『OPERATOR』ついにアルファ版卒業、過去最大の盛り上がり。車両運転シス...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【超リアル志向FPS『OPERATOR』ついにアルファ版卒業、過去最大の盛り上がり。車両運転シス...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261221-486255/",
+        "date": "2026-12-21",
+        "is_translated": false
+      },
+      {
+        "title": "【ローグライトなマルチプレイヤーFPS「PUBG: DED.NET」のロケーションを紹介する新ト...】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【ローグライトなマルチプレイヤーFPS「PUBG: DED.NET」のロケーションを紹介する新ト...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174090.html",
+        "date": "2026-12-21",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-21T00:13:19.579966"
+  "last_updated": "2026-12-21T03:59:16.995423"
 }
