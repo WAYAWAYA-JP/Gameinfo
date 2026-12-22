@@ -170,6 +170,30 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/handheld-verified-collection",
         "date": "2026-12-19"
+      },
+      {
+        "title": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:のバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Cursed Gate bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Cursed Gate bundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/cursed-gate-bundle",
+        "date": "2026-12-22"
       }
     ],
     "sale": [
@@ -848,8 +872,73 @@
         "url": "https://doope.jp/2026/12174112.html",
         "date": "2026-12-22",
         "is_translated": false
+      },
+      {
+        "title": "【『アークナイツ：エンドフィールド』バージョン2.0先行プレイ感想。「辛さ」のあるストーリー、「...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『アークナイツ：エンドフィールド』バージョン2.0先行プレイ感想。「辛さ」のあるストーリー、「...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/ake-20261222-486420/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【『鳴潮』Ver4.0実装予定の装着型メカを先行して体験してきた。空を飛んだり、海に潜ったり、実...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『鳴潮』Ver4.0実装予定の装着型メカを先行して体験してきた。空を飛んだり、海に潜ったり、実...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/wuwa-20261222-486398/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【マルチ対応サバイバルクラフト『RuneScape: Dragonwilds』で、声優・青木瑠璃...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【マルチ対応サバイバルクラフト『RuneScape: Dragonwilds』で、声優・青木瑠璃...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/interviewsjp/runescape-dragonwilds-20261222-486338/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【東方二次創作“マッスル”対戦アクション『東方肉弾幕』無料版公開。みんな筋肉ムキムキの謎異変に拳...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【東方二次創作“マッスル”対戦アクション『東方肉弾幕』無料版公開。みんな筋肉ムキムキの謎異変に拳...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261222-486378/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【『原神』璃月の新キャラ「萍末（ピンマ）」公開！「ピンばあや」の若かりし頃がまさかのプレイアブル化】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【『原神』璃月の新キャラ「萍末（ピンマ）」公開！「ピンばあや」の若かりし頃がまさかのプレイアブル化】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/22/193153.html",
+        "date": "2026-12-22",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-22T02:33:29.334433"
+  "last_updated": "2026-12-22T05:35:50.086834"
 }
