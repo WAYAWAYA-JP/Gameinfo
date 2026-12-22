@@ -64,54 +64,6 @@
     ],
     "bundle": [
       {
-        "title": "Pay What You WantGet Bloodstained: Ritual of the Night, Citi",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Bloodstained: Ritual of the Night, CitiのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/humble-15th-anniversary-indie-icons-showcase-holiday-encore",
-        "date": "2026-12-12"
-      },
-      {
-        "title": "Pay What You WantGet Formula Legends – Formula E: Electric E",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Formula Legends – Formula E: Electric EのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/fullthrottleracingbundle-bundle",
-        "date": "2026-12-12"
-      },
-      {
-        "title": "Pay What You WantGet Bokuten - Why I Became an Angel, ef - t",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Bokuten - Why I Became an Angel, ef - tのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/late-night-visual-novels-lo-fi-and-heart-beats",
-        "date": "2026-12-12"
-      },
-      {
-        "title": "Cursed Gate bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Cursed Gate bundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/cursed-gate-bundle",
-        "date": "2026-12-12"
-      },
-      {
         "title": "HHPower Halt Bundle",
         "platform": "IndieGala",
         "type": "bundle",
@@ -221,54 +173,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "Street Fighter 6",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Street Fighter 6がSteamで50% OFFセール中です。",
-        "price": "¥2,495",
-        "originalPrice": "¥4,990",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1364780",
-        "date": "2026-12-15"
-      },
-      {
-        "title": "Julai",
-        "platform": "Various",
-        "type": "sale",
-        "description": "JulaiがVariousでセール中です。",
-        "price": "$9.99",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/julai/info/",
-        "date": "2026-12-15"
-      },
-      {
-        "title": "Kingdom Come: Deliverance II",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Kingdom Come: Deliverance IIがVariousで-70%セール中です。",
-        "price": "$17.79",
-        "originalPrice": "",
-        "discount": "-70%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/kingdom-come-deliverance-ii/info/",
-        "date": "2026-12-15"
-      },
-      {
-        "title": "Dying Light 2 Stay Human - Reloaded Edition",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Dying Light 2 Stay Human - Reloaded EditionがVariousで-91%セール中です。",
-        "price": "$5.18",
-        "originalPrice": "",
-        "discount": "-91%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dying-light-2-stay-human-reloaded-edition/info/",
-        "date": "2026-12-15"
-      },
       {
         "title": "Bunnyhop",
         "platform": "Various",
@@ -608,162 +512,6 @@
     ],
     "review": [
       {
-        "title": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ゲ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ゲ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/squadron-42-20261217-485426/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【リラックマの新作ゲーム『アニメ リラックマ ごゆるりキャラクロス』発表、来年3月18日発売へ。...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【リラックマの新作ゲーム『アニメ リラックマ ごゆるりキャラクロス』発表、来年3月18日発売へ。...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261217-485385/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【脱出PvPvEシューター『Marathon』、“無料版”が来年3月に配信へ。フレンドとの協力プ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【脱出PvPvEシューター『Marathon』、“無料版”が来年3月に配信へ。フレンドとの協力プ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261217-485414/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【新生「Marathon」の無料スターターエディションがアナウンス、リリースは2027年3月：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【新生「Marathon」の無料スターターエディションがアナウンス、リリースは2027年3月：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173945.html",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ハ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【開発期間“約14年”の銀河戦争SFアクション『Squadron 42』、来年7月1日配信へ。ハ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/squadron-42-20261217-485426/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【極寒のサバイバルを描いた傑作の続編「BLACKFROST: The Long Dark 2」初...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【極寒のサバイバルを描いた傑作の続編「BLACKFROST: The Long Dark 2」初...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173950.html",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【Pearl Abyssのモンスター収集ADV『DokeV』待望の最新ゲームプレイ映像公開&20...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【Pearl Abyssのモンスター収集ADV『DokeV』待望の最新ゲームプレイ映像公開&20...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/17/192850.html",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/fate-20261218-485757/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料・地形破壊STG『カオス★スマッシュ』クリスマスイベント開催。“限定武器”無料配...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料・地形破壊STG『カオス★スマッシュ』クリスマスイベント開催。“限定武器”無料配...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261217-485702/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【2人協力ホラー『リアニマル』最近のレビューが「圧倒的に好評」に急上昇。新大型DLCも配信、今度...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【2人協力ホラー『リアニマル』最近のレビューが「圧倒的に好評」に急上昇。新大型DLCも配信、今度...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261217-485624/",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【南国の孤島に足を踏み入れたオカルト系YouTuberたちの惨劇を描く「Until Dawn 2...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【南国の孤島に足を踏み入れたオカルト系YouTuberたちの惨劇を描く「Until Dawn 2...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173940.html",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
-        "title": "【Ken Levine氏最新作「Judas」の登場人物たちが左手に装着している「SOUL」とは何...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【Ken Levine氏最新作「Judas」の登場人物たちが左手に装着している「SOUL」とは何...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12173933.html",
-        "date": "2026-12-17",
-        "is_translated": false
-      },
-      {
         "title": "【探偵ミステリーアクションRPG『白銀の城』の世界は“フェティシズムの魔都”だった。肉感＋透け感...：レビュー】",
         "platform": "AUTOMATON",
         "type": "review",
@@ -1087,8 +835,21 @@
         "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
         "date": "2026-12-21",
         "is_translated": true
+      },
+      {
+        "title": "【探偵パズル「The Roottrees are Dead」の販売が50万本を突破：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【探偵パズル「The Roottrees are Dead」の販売が50万本を突破：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174112.html",
+        "date": "2026-12-22",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-21T20:57:48.218326"
+  "last_updated": "2026-12-22T02:33:29.334433"
 }
