@@ -60,6 +60,18 @@
         "deadline": "2026年12月22日まで",
         "url": "https://store.epicgames.com/ja/p/demonic-mahjong-b2778d",
         "date": "2026-12-21"
+      },
+      {
+        "title": "Dungeon Clawler",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Dungeon ClawlerがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月23日まで",
+        "url": "https://store.epicgames.com/ja/p/dungeon-clawler-e9f16f",
+        "date": "2026-12-22"
       }
     ],
     "bundle": [
@@ -532,6 +544,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/graveyard-keeper/info/",
         "date": "2026-12-21"
+      },
+      {
+        "title": "Resident Evil Requiem",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Resident Evil RequiemがVariousで-53%セール中です。",
+        "price": "$32.89",
+        "originalPrice": "",
+        "discount": "-53%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/resident-evil-requiem/info/",
+        "date": "2026-12-22"
       }
     ],
     "review": [
@@ -937,8 +961,86 @@
         "url": "https://www.inside-games.jp/article/2026/12/22/193153.html",
         "date": "2026-12-22",
         "is_translated": false
+      },
+      {
+        "title": "【高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【高評価クレーンゲーム×ローグライク『ダンジョンクロウラー』24時間限定で無料配布中、Epic ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261223-486528/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『白銀の城』の意外と知らない便利機能いろいろ紹介。宝箱は近づく必要なし、郵便ポス...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『白銀の城』の意外と知らない便利機能いろいろ紹介。宝箱は近づく必要なし、郵便ポス...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/guide/20261222-486503/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【『Destiny』元ゲームデザイナーいわく、「熱心なファンの声に応じたゲーム作り」は危険。“プ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『Destiny』元ゲームデザイナーいわく、「熱心なファンの声に応じたゲーム作り」は危険。“プ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261222-486489/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【忍者TRPG「シノビガミ」新ルール「標」は“うちよそ”が捗りそう。忍者と“戦わない相棒”でタッ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【忍者TRPG「シノビガミ」新ルール「標」は“うちよそ”が捗りそう。忍者と“戦わない相棒”でタッ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/shinobigami-20261222-486442/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【『原神』ピンばあや、約6年越しにまさかのプレイアブル実装か。「歌塵浪市真君」こと萍末（ピンマ）...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『原神』ピンばあや、約6年越しにまさかのプレイアブル実装か。「歌塵浪市真君」こと萍末（ピンマ）...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261222-486464/",
+        "date": "2026-12-22",
+        "is_translated": false
+      },
+      {
+        "title": "【続編の発売が迫る新生「Lords of the Fallen」の販売が300万本を突破、総プレ...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【続編の発売が迫る新生「Lords of the Fallen」の販売が300万本を突破、総プレ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174086.html",
+        "date": "2026-12-22",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-22T05:35:50.086834"
+  "last_updated": "2026-12-22T16:29:18.509247"
 }
