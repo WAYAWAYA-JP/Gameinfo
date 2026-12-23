@@ -72,6 +72,18 @@
         "deadline": "2026年12月23日まで",
         "url": "https://store.epicgames.com/ja/p/dungeon-clawler-e9f16f",
         "date": "2026-12-22"
+      },
+      {
+        "title": "Fortune Seller",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Fortune SellerがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月24日まで",
+        "url": "https://store.epicgames.com/ja/p/fortune-seller-218103",
+        "date": "2026-12-23"
       }
     ],
     "bundle": [
@@ -229,6 +241,18 @@
         "discount": "",
         "deadline": "",
         "url": "https://www.humblebundle.com/games/party-games-for-the-holidays",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Noble Desires Bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Noble Desires BundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/noble-desires-bundle",
         "date": "2026-12-23"
       }
     ],
@@ -567,6 +591,30 @@
         "discount": "-61%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/outer-wilds/info/",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "PRAGMATA",
+        "platform": "Various",
+        "type": "sale",
+        "description": "PRAGMATAがVariousで-46%セール中です。",
+        "price": "$32.39",
+        "originalPrice": "",
+        "discount": "-46%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/pragmata/info/",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Monster Hunter Wilds",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Monster Hunter WildsがVariousで-39%セール中です。",
+        "price": "$24.59",
+        "originalPrice": "",
+        "discount": "-39%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/monster-hunter-wilds/info/",
         "date": "2026-12-23"
       }
     ],
@@ -973,8 +1021,60 @@
         "url": "https://www.inside-games.jp/article/2026/12/23/193212.html",
         "date": "2026-12-23",
         "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『NTE』新キャラ「ニーシャ（CV若山詩音さん）」実装で、ついにビル街を「スイン...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『NTE』新キャラ「ニーシャ（CV若山詩音さん）」実装で、ついにビル街を「スイン...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/special-column/20261223-486689/",
+        "date": "2026-12-23",
+        "is_translated": false
+      },
+      {
+        "title": "【『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/taskbar-dragons-20261223-486614/",
+        "date": "2026-12-23",
+        "is_translated": false
+      },
+      {
+        "title": "【'Werwulf' Review: Robert Eggers Officially Tops...】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【'Werwulf' Review: Robert Eggers Officially Tops...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/werwulf-review-robert-eggers/",
+        "date": "2026-12-23",
+        "is_translated": true
+      },
+      {
+        "title": "【The 10 Worst Games of 2026, Ranked According to...：レビュー】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【The 10 Worst Games of 2026, Ranked According to...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/worst-games-2026-metacritic-scores/",
+        "date": "2026-12-23",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-23T04:49:39.688044"
+  "last_updated": "2026-12-23T16:18:02.047475"
 }
