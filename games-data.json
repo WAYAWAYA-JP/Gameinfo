@@ -544,6 +544,30 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/gothic-1-remake/info/",
         "date": "2026-12-23"
+      },
+      {
+        "title": "Clair Obscur: Expedition 33",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Clair Obscur: Expedition 33がVariousで-34%セール中です。",
+        "price": "$32.75",
+        "originalPrice": "",
+        "discount": "-34%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/clair-obscur-expedition-33/info/",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "Outer Wilds",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Outer WildsがVariousで-61%セール中です。",
+        "price": "$9.75",
+        "originalPrice": "",
+        "discount": "-61%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/outer-wilds/info/",
+        "date": "2026-12-23"
       }
     ],
     "review": [
@@ -923,8 +947,34 @@
         "url": "https://doope.jp/2026/12174128.html",
         "date": "2026-12-22",
         "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『タスクバー＆ドラゴンズ』、Steamで早期アクセス配信開始。『パズドラ』のガン...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『タスクバー＆ドラゴンズ』、Steamで早期アクセス配信開始。『パズドラ』のガン...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261223-486534/",
+        "date": "2026-12-23",
+        "is_translated": false
+      },
+      {
+        "title": "【AI邪神ちゃんにボケ倒したら、熱いノリツッコミが一生返ってきた。AIチャット『邪神ちゃんロイド...：レビュー】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【AI邪神ちゃんにボケ倒したら、熱いノリツッコミが一生返ってきた。AIチャット『邪神ちゃんロイド...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/23/193212.html",
+        "date": "2026-12-23",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-23T01:03:28.228232"
+  "last_updated": "2026-12-23T04:49:39.688044"
 }
