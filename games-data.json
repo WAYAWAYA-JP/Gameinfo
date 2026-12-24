@@ -72,6 +72,18 @@
         "deadline": "2026年12月24日まで",
         "url": "https://store.epicgames.com/ja/p/fortune-seller-218103",
         "date": "2026-12-23"
+      },
+      {
+        "title": "Sea of Stars: Sunset Edition",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Sea of Stars: Sunset EditionがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月25日まで",
+        "url": "https://store.epicgames.com/ja/p/sea-of-stars-sunset-edition-c9cf97",
+        "date": "2026-12-24"
       }
     ],
     "bundle": [
@@ -984,8 +996,21 @@
         "url": "https://www.inside-games.jp/article/2026/12/24/193266.html",
         "date": "2026-12-24",
         "is_translated": false
+      },
+      {
+        "title": "【注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261224-486987/",
+        "date": "2026-12-24",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-24T04:54:51.398632"
+  "last_updated": "2026-12-24T16:08:24.161908"
 }
