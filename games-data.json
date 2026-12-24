@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "My Time at Sandrock",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "My Time at SandrockがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月18日まで",
-        "url": "https://store.epicgames.com/ja/p/my-time-at-sandrock",
-        "date": "2026-12-17"
-      },
-      {
         "title": "PlateUp!",
         "platform": "Epic Games",
         "type": "free",
@@ -254,45 +242,21 @@
         "deadline": "",
         "url": "https://www.indiegala.com/bundle/noble-desires-bundle",
         "date": "2026-12-23"
+      },
+      {
+        "title": "Pay What You WantGet Supermarket Chaos, Tidy Up the Town, To",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Supermarket Chaos, Tidy Up the Town, ToのバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/tidy-up-clean-up-for-camp-kesem",
+        "date": "2026-12-24"
       }
     ],
     "sale": [
-      {
-        "title": "CONTROL Resonant",
-        "platform": "Various",
-        "type": "sale",
-        "description": "CONTROL ResonantがVariousで-29%セール中です。",
-        "price": "$42.49",
-        "originalPrice": "",
-        "discount": "-29%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/control-resonant/info/",
-        "date": "2026-12-17"
-      },
-      {
-        "title": "DAVE THE DIVER",
-        "platform": "Various",
-        "type": "sale",
-        "description": "DAVE THE DIVERがVariousで-65%セール中です。",
-        "price": "$7.06",
-        "originalPrice": "",
-        "discount": "-65%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/dave-the-diver/info/",
-        "date": "2026-12-17"
-      },
-      {
-        "title": "Ready Or Not",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Ready Or NotがVariousで-66%セール中です。",
-        "price": "$16.99",
-        "originalPrice": "",
-        "discount": "-66%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/ready-or-not/info/",
-        "date": "2026-12-17"
-      },
       {
         "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
         "platform": "Steam",
@@ -631,97 +595,6 @@
       }
     ],
     "review": [
-      {
-        "title": "【「チェスの駒」が戦う高評価ソウルライク『Stonemachia』アプデで日本語対応。協力プレイ...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【「チェスの駒」が戦う高評価ソウルライク『Stonemachia』アプデで日本語対応。協力プレイ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/stonemachia-20261219-486050/",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
-      {
-        "title": "【いかだサバイバル「Raft」の新拡張“The Deep”がアナウンス、発売は2027年初頭：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【いかだサバイバル「Raft」の新拡張“The Deep”がアナウンス、発売は2027年初頭：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174056.html",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
-      {
-        "title": "【回転する巨大構造物を調査する「Atomic Heart: The CUBE」の多彩なディテール...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【回転する巨大構造物を調査する「Atomic Heart: The CUBE」の多彩なディテール...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174013.html",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
-      {
-        "title": "【カスタムロビーの機能拡張や新ドラゴンを導入する「Heroes of Might & Magic...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【カスタムロビーの機能拡張や新ドラゴンを導入する「Heroes of Might & Magic...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174007.html",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
-      {
-        "title": "【「Call of Duty: Modern Warfare 4」の期間限定無料トライアルがスタ...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【「Call of Duty: Modern Warfare 4」の期間限定無料トライアルがスタ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174047.html",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
-      {
-        "title": "【Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Steamの「実績」機能を生かして“ゲーム改善”につなげた開発者の報告が話題に。「体験版の離脱...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261219-486120/",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
-      {
-        "title": "【リプレイや観戦モードを含む「Warhammer 40,000: Dawn of War IV」...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【リプレイや観戦モードを含む「Warhammer 40,000: Dawn of War IV」...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174019.html",
-        "date": "2026-12-19",
-        "is_translated": false
-      },
       {
         "title": "【注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めなゲ...：レビュー】",
         "platform": "AUTOMATON",
@@ -1085,8 +958,21 @@
         "url": "https://www.polygon.com/worst-games-2026-metacritic-scores/",
         "date": "2026-12-23",
         "is_translated": true
+      },
+      {
+        "title": "【Lego Incredibles game delisted from Steam in th...：レビュー】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Lego Incredibles game delisted from Steam in th...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+        "date": "2026-12-23",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-23T18:52:46.992651"
+  "last_updated": "2026-12-24T01:10:58.715841"
 }
