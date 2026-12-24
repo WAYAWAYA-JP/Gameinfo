@@ -604,6 +604,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
         "date": "2026-12-23"
+      },
+      {
+        "title": "Wondering Heart",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Wondering HeartがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/wondering-heart/info/",
+        "date": "2026-12-24"
       }
     ],
     "review": [
@@ -1009,8 +1021,34 @@
         "url": "https://automaton-media.com/articles/newsjp/20261224-486987/",
         "date": "2026-12-24",
         "is_translated": false
+      },
+      {
+        "title": "【高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Games...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Games...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261225-487029/",
+        "date": "2026-12-24",
+        "is_translated": false
+      },
+      {
+        "title": "【Path of Exile 2 review: The pinnacle of modern ...】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【Path of Exile 2 review: The pinnacle of modern ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+        "date": "2026-12-24",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-24T16:08:24.161908"
+  "last_updated": "2026-12-24T18:33:12.838243"
 }
