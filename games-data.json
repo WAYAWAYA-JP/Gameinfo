@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "PlateUp!",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "PlateUp!がEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月19日まで",
-        "url": "https://store.epicgames.com/ja/p/plateup-a99631",
-        "date": "2026-12-18"
-      },
-      {
         "title": "1000xRESIST",
         "platform": "Epic Games",
         "type": "free",
@@ -87,18 +75,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "HHPower Halt Bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "HHPower Halt BundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/power-halt-bundle",
-        "date": "2026-12-15"
-      },
       {
         "title": "Pay What You WantGet Palworld, V Rising, Subnautica: Below Z",
         "platform": "Humble Bundle",
@@ -269,126 +245,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Sekiro™: Shadows Die Twice - GOTY EditionがSteamで50% OFFセール中です。",
-        "price": "¥4,180",
-        "originalPrice": "¥8,360",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/814380",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "龍が如く 極２",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "龍が如く 極２がSteamで90% OFFセール中です。",
-        "price": "¥399",
-        "originalPrice": "¥3,990",
-        "discount": "90% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/3717340",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "No Man's Sky",
-        "platform": "Various",
-        "type": "sale",
-        "description": "No Man's SkyがVariousで-69%セール中です。",
-        "price": "$18.79",
-        "originalPrice": "",
-        "discount": "-69%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/no-mans-sky/info/",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "サイバーパンク2077",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "サイバーパンク2077がSteamで70% OFFセール中です。",
-        "price": "¥2,633",
-        "originalPrice": "¥8,778",
-        "discount": "70% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1091500",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "ASTRONEER",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "ASTRONEERがSteamで90% OFFセール中です。",
-        "price": "¥350",
-        "originalPrice": "¥3,500",
-        "discount": "90% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/361420",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "Stray",
-        "platform": "Various",
-        "type": "sale",
-        "description": "StrayがVariousで-61%セール中です。",
-        "price": "$11.84",
-        "originalPrice": "",
-        "discount": "-61%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/stray/info/",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "FINAL FANTASY VII REBIRTH",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REBIRTHがSteamで85% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥6,578",
-        "discount": "85% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2909400",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "The Last of Us™ Part I",
-        "platform": "Various",
-        "type": "sale",
-        "description": "The Last of Us™ Part IがVariousで-57%セール中です。",
-        "price": "$25.75",
-        "originalPrice": "",
-        "discount": "-57%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/the-last-of-us-part-i/info/",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "God of War",
-        "platform": "Various",
-        "type": "sale",
-        "description": "God of WarがVariousで-64%セール中です。",
-        "price": "$17.75",
-        "originalPrice": "",
-        "discount": "-64%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/god-of-war/info/",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "My Time at Sandrock",
-        "platform": "Various",
-        "type": "sale",
-        "description": "My Time at SandrockがVariousで-81%セール中です。",
-        "price": "$7.76",
-        "originalPrice": "",
-        "discount": "-81%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/my-time-at-sandrock/info/",
-        "date": "2026-12-18"
-      },
       {
         "title": "Ghost of Tsushima DIRECTOR'S CUT",
         "platform": "Steam",
@@ -616,87 +472,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/wondering-heart/info/",
         "date": "2026-12-24"
+      },
+      {
+        "title": "PInlody Midnight Gold",
+        "platform": "Various",
+        "type": "sale",
+        "description": "PInlody Midnight GoldがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+        "date": "2026-12-25"
       }
     ],
     "review": [
-      {
-        "title": "【注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めなゲ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【注目のデッキ構築大型RPG『ミリアサンズ』、破れタイツ海賊やケモミミ騎士など“太もも”多めなゲ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261218-486012/",
-        "date": "2026-12-20",
-        "is_translated": false
-      },
-      {
-        "title": "【新作デッキ構築RPG『ミリアサンズ』、3分超のプレイ映像が公開！CBT「起筆テスト」参加者募集...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【新作デッキ構築RPG『ミリアサンズ』、3分超のプレイ映像が公開！CBT「起筆テスト」参加者募集...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/20/193028.html",
-        "date": "2026-12-20",
-        "is_translated": false
-      },
-      {
-        "title": "【『白銀の城』は“ヨーロピアンチル癒し系お散歩ゲーム”として楽しんでいる。アプデが来た『ホロウナ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『白銀の城』は“ヨーロピアンチル癒し系お散歩ゲーム”として楽しんでいる。アプデが来た『ホロウナ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/now-gaming/20261220-486203/",
-        "date": "2026-12-20",
-        "is_translated": false
-      },
-      {
-        "title": "【猟奇殺人の容疑者を尋問する、はずだった。容疑者どころか“世界観”まで謎が謎を呼ぶ、予測不能なS...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【猟奇殺人の容疑者を尋問する、はずだった。容疑者どころか“世界観”まで謎が謎を呼ぶ、予測不能なS...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/special-column/20261220-486181/",
-        "date": "2026-12-20",
-        "is_translated": false
-      },
-      {
-        "title": "【新キャラクター“タガー”の「Avatar Legends: The Fighting Game...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【新キャラクター“タガー”の「Avatar Legends: The Fighting Game...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174067.html",
-        "date": "2026-12-20",
-        "is_translated": false
-      },
-      {
-        "title": "【The Witcher review (2007)】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【The Witcher review (2007)】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-        "date": "2026-12-20",
-        "is_translated": true
-      },
       {
         "title": "【超リアル志向FPS『OPERATOR』ついにアルファ版卒業、過去最大の盛り上がり。車両運転シス...：レビュー】",
         "platform": "AUTOMATON",
@@ -1050,5 +840,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24T18:33:12.838243"
+  "last_updated": "2026-12-25T01:05:08.944284"
 }
