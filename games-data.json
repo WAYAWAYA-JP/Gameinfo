@@ -72,6 +72,18 @@
         "deadline": "2026年12月25日まで",
         "url": "https://store.epicgames.com/ja/p/sea-of-stars-sunset-edition-c9cf97",
         "date": "2026-12-24"
+      },
+      {
+        "title": "DEATHLOOP",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "DEATHLOOPがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月26日まで",
+        "url": "https://store.epicgames.com/ja/p/deathloop",
+        "date": "2026-12-25"
       }
     ],
     "bundle": [
@@ -520,6 +532,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/bunnyhop/info/",
         "date": "2026-12-25"
+      },
+      {
+        "title": "Fortune Seller",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Fortune SellerがVariousで-30%セール中です。",
+        "price": "$4.89",
+        "originalPrice": "",
+        "discount": "-30%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/fortune-seller/info/",
+        "date": "2026-12-25"
       }
     ],
     "review": [
@@ -873,8 +897,60 @@
         "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
         "date": "2026-12-24",
         "is_translated": true
+      },
+      {
+        "title": "【Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261225-487135/",
+        "date": "2026-12-25",
+        "is_translated": false
+      },
+      {
+        "title": "【SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
+        "date": "2026-12-25",
+        "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃな...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃな...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/columnjp/20261225-487061/",
+        "date": "2026-12-25",
+        "is_translated": false
+      },
+      {
+        "title": "【『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサ...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730/",
+        "date": "2026-12-25",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-25T04:41:09.362682"
+  "last_updated": "2026-12-25T16:14:04.067123"
 }
