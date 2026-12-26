@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "1000xRESIST",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "1000xRESISTがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月20日まで",
-        "url": "https://store.epicgames.com/ja/p/1000xresist-fd0537",
-        "date": "2026-12-19"
-      },
-      {
         "title": "Graveyard Keeper",
         "platform": "Epic Games",
         "type": "free",
@@ -87,54 +75,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Palworld, V Rising, Subnautica: Below Z",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Palworld, V Rising, Subnautica: Below ZのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/survival-fittest",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "Pay What You WantGet Mr. Sleepy Man, Antonblast, Shovel Knig",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Mr. Sleepy Man, Antonblast, Shovel KnigのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/choctopus-platform-peril",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "Pay What You WantGet Skull Horde, Tiny Auto Knights, Monster",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Skull Horde, Tiny Auto Knights, MonsterのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/automated-triumph-auto-battlers-bundle",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "Massive Music 5 Bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Massive Music 5 BundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/massive-music5-bundle",
-        "date": "2026-12-16"
-      },
       {
         "title": "Pay What You WantGet Paquerette Down the Bunburrows, Artisan",
         "platform": "Humble Bundle",
@@ -254,69 +194,21 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/tidy-up-clean-up-for-camp-kesem",
         "date": "2026-12-24"
+      },
+      {
+        "title": "Pay What You WantGet Bad Cheese, Loretta, Perish, Dark Pals:",
+        "platform": "Humble Bundle",
+        "type": "bundle",
+        "description": "Pay What You WantGet Bad Cheese, Loretta, Perish, Dark Pals:のバンドルがHumble Bundleで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.humblebundle.com/games/winter-indie-horrors",
+        "date": "2026-12-26"
       }
     ],
     "sale": [
-      {
-        "title": "Ghost of Tsushima DIRECTOR'S CUT",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Ghost of Tsushima DIRECTOR'S CUTがSteamで50% OFFセール中です。",
-        "price": "¥3,795",
-        "originalPrice": "¥7,590",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2215430",
-        "date": "2026-12-19"
-      },
-      {
-        "title": "FINAL FANTASY VII REMAKE INTERGRADE",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REMAKE INTERGRADEがSteamで82% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥5,478",
-        "discount": "82% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1462040",
-        "date": "2026-12-19"
-      },
-      {
-        "title": "Red Dead Redemption 2",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Red Dead Redemption 2がVariousで-78%セール中です。",
-        "price": "$13.01",
-        "originalPrice": "",
-        "discount": "-78%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/red-dead-redemption-2/info/",
-        "date": "2026-12-19"
-      },
-      {
-        "title": "PlateUp!",
-        "platform": "Various",
-        "type": "sale",
-        "description": "PlateUp!がVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/plateup/info/",
-        "date": "2026-12-19"
-      },
-      {
-        "title": "SILENT HILL 2",
-        "platform": "Various",
-        "type": "sale",
-        "description": "SILENT HILL 2がVariousで-77%セール中です。",
-        "price": "$16.09",
-        "originalPrice": "",
-        "discount": "-77%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/silent-hill-2/info/",
-        "date": "2026-12-19"
-      },
       {
         "title": "Baldur's Gate 3",
         "platform": "Various",
@@ -556,48 +448,21 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/2909400",
         "date": "2026-12-25"
+      },
+      {
+        "title": "DEATHLOOP",
+        "platform": "Various",
+        "type": "sale",
+        "description": "DEATHLOOPがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/deathloop/info/",
+        "date": "2026-12-26"
       }
     ],
     "review": [
-      {
-        "title": "【超リアル志向FPS『OPERATOR』ついにアルファ版卒業、過去最大の盛り上がり。車両運転シス...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【超リアル志向FPS『OPERATOR』ついにアルファ版卒業、過去最大の盛り上がり。車両運転シス...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261221-486255/",
-        "date": "2026-12-21",
-        "is_translated": false
-      },
-      {
-        "title": "【ローグライトなマルチプレイヤーFPS「PUBG: DED.NET」のロケーションを紹介する新ト...】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【ローグライトなマルチプレイヤーFPS「PUBG: DED.NET」のロケーションを紹介する新ト...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174090.html",
-        "date": "2026-12-21",
-        "is_translated": false
-      },
-      {
-        "title": "【Logitech G Pro X3 Superstrike review】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Logitech G Pro X3 Superstrike review】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-        "date": "2026-12-21",
-        "is_translated": true
-      },
       {
         "title": "【探偵パズル「The Roottrees are Dead」の販売が50万本を突破：レビュー】",
         "platform": "doope!",
@@ -961,8 +826,21 @@
         "url": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730/",
         "date": "2026-12-25",
         "is_translated": false
+      },
+      {
+        "title": "【『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261225-487145/",
+        "date": "2026-12-25",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-25T18:34:24.665064"
+  "last_updated": "2026-12-26T00:55:46.819020"
 }
