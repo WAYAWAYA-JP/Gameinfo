@@ -72,6 +72,18 @@
         "deadline": "2026年12月26日まで",
         "url": "https://store.epicgames.com/ja/p/deathloop",
         "date": "2026-12-25"
+      },
+      {
+        "title": "UNBEATABLE",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "UNBEATABLEがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月27日まで",
+        "url": "https://store.epicgames.com/ja/p/unbeatable-e0ea49",
+        "date": "2026-12-26"
       }
     ],
     "bundle": [
@@ -890,5 +902,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-26T15:31:31.013489"
+  "last_updated": "2026-12-26T17:33:09.436120"
 }
