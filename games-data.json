@@ -206,6 +206,18 @@
         "deadline": "",
         "url": "https://www.humblebundle.com/games/winter-indie-horrors",
         "date": "2026-12-26"
+      },
+      {
+        "title": "Massive Music 5 Bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Massive Music 5 BundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/massive-music5-bundle",
+        "date": "2026-12-26"
       }
     ],
     "sale": [
@@ -459,6 +471,30 @@
         "discount": "-100%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/deathloop/info/",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "Ghost of Tsushima DIRECTOR'S CUT",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "Ghost of Tsushima DIRECTOR'S CUTがSteamで50% OFFセール中です。",
+        "price": "¥3,795",
+        "originalPrice": "¥7,590",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/2215430",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "FINAL FANTASY VII REMAKE INTERGRADEがSteamで82% OFFセール中です。",
+        "price": "¥986",
+        "originalPrice": "¥5,478",
+        "discount": "82% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/1462040",
         "date": "2026-12-26"
       }
     ],
@@ -842,5 +878,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-26T00:55:46.819020"
+  "last_updated": "2026-12-26T04:38:30.496913"
 }
