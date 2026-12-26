@@ -496,6 +496,18 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/1462040",
         "date": "2026-12-26"
+      },
+      {
+        "title": "Stray",
+        "platform": "Various",
+        "type": "sale",
+        "description": "StrayがVariousで-62%セール中です。",
+        "price": "$11.38",
+        "originalPrice": "",
+        "discount": "-62%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/stray/info/",
+        "date": "2026-12-26"
       }
     ],
     "review": [
@@ -878,5 +890,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-26T04:38:30.496913"
+  "last_updated": "2026-12-26T15:31:31.013489"
 }
