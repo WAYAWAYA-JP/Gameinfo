@@ -72,6 +72,18 @@
         "deadline": "2026年12月27日まで",
         "url": "https://store.epicgames.com/ja/p/unbeatable-e0ea49",
         "date": "2026-12-26"
+      },
+      {
+        "title": "Monument Valley 3",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Monument Valley 3がEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月28日まで",
+        "url": "https://store.epicgames.com/ja/p/monument-valley-3-e8f642",
+        "date": "2026-12-27"
       }
     ],
     "bundle": [
@@ -496,6 +508,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/avatar-legends-the-fighting-game-tagah-character-pack/info/",
         "date": "2026-12-27"
+      },
+      {
+        "title": "Together After Dark",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Together After DarkがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/together-after-dark/info/",
+        "date": "2026-12-27"
       }
     ],
     "review": [
@@ -735,5 +759,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-27T15:51:54.028218"
+  "last_updated": "2026-12-27T17:56:04.562911"
 }
