@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "Demonic Mahjong",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Demonic MahjongがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月22日まで",
-        "url": "https://store.epicgames.com/ja/p/demonic-mahjong-b2778d",
-        "date": "2026-12-21"
-      },
-      {
         "title": "Dungeon Clawler",
         "platform": "Epic Games",
         "type": "free",
@@ -87,30 +75,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Paquerette Down the Bunburrows, Artisan",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Paquerette Down the Bunburrows, ArtisanのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/digdrivediscover-indieadventures-bundle",
-        "date": "2026-12-18"
-      },
-      {
-        "title": "Pay What You WantGet Astral Ascent, Teenage Mutant Ninja Tur",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Astral Ascent, Teenage Mutant Ninja TurのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/beatdown-brigade-bundle",
-        "date": "2026-12-18"
-      },
       {
         "title": "Pay What You WantGet Void Reaver, Arcadium - Space Odyssey, ",
         "platform": "Humble Bundle",
@@ -233,42 +197,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Train Sim World® 7: Metrolink Holiday Train PackがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "グランド・セフト・オートV エンハンスト",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "グランド・セフト・オートV エンハンストがSteamで50% OFFセール中です。",
-        "price": "¥2,190",
-        "originalPrice": "¥4,380",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/3240220",
-        "date": "2026-12-21"
-      },
-      {
-        "title": "Graveyard Keeper",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Graveyard KeeperがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/graveyard-keeper/info/",
-        "date": "2026-12-21"
-      },
       {
         "title": "Resident Evil Requiem",
         "platform": "Various",
@@ -524,97 +452,6 @@
     ],
     "review": [
       {
-        "title": "【基本プレイ無料『タスクバー＆ドラゴンズ』、Steamで早期アクセス配信開始。『パズドラ』のガン...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料『タスクバー＆ドラゴンズ』、Steamで早期アクセス配信開始。『パズドラ』のガン...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261223-486534/",
-        "date": "2026-12-23",
-        "is_translated": false
-      },
-      {
-        "title": "【AI邪神ちゃんにボケ倒したら、熱いノリツッコミが一生返ってきた。AIチャット『邪神ちゃんロイド...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【AI邪神ちゃんにボケ倒したら、熱いノリツッコミが一生返ってきた。AIチャット『邪神ちゃんロイド...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/23/193212.html",
-        "date": "2026-12-23",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料『NTE』新キャラ「ニーシャ（CV若山詩音さん）」実装で、ついにビル街を「スイン...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料『NTE』新キャラ「ニーシャ（CV若山詩音さん）」実装で、ついにビル街を「スイン...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/special-column/20261223-486689/",
-        "date": "2026-12-23",
-        "is_translated": false
-      },
-      {
-        "title": "【『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/reportjp/taskbar-dragons-20261223-486614/",
-        "date": "2026-12-23",
-        "is_translated": false
-      },
-      {
-        "title": "【'Werwulf' Review: Robert Eggers Officially Tops...】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【'Werwulf' Review: Robert Eggers Officially Tops...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/werwulf-review-robert-eggers/",
-        "date": "2026-12-23",
-        "is_translated": true
-      },
-      {
-        "title": "【The 10 Worst Games of 2026, Ranked According to...：レビュー】",
-        "platform": "Polygon",
-        "type": "review",
-        "description": "【The 10 Worst Games of 2026, Ranked According to...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.polygon.com/worst-games-2026-metacritic-scores/",
-        "date": "2026-12-23",
-        "is_translated": true
-      },
-      {
-        "title": "【Lego Incredibles game delisted from Steam in th...：レビュー】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Lego Incredibles game delisted from Steam in th...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-        "date": "2026-12-23",
-        "is_translated": true
-      },
-      {
         "title": "【【コスプレ】水着の『ブラウンダスト2』『NIKKE』、魅惑の夏衣装ライザまで！ホットすぎた「夏...：レビュー】",
         "platform": "インサイド",
         "type": "review",
@@ -756,8 +593,47 @@
         "url": "https://doope.jp/2026/12174194.html",
         "date": "2026-12-27",
         "is_translated": false
+      },
+      {
+        "title": "【だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261228-487419/",
+        "date": "2026-12-27",
+        "is_translated": false
+      },
+      {
+        "title": "【『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/now-gaming/20261227-487383/",
+        "date": "2026-12-27",
+        "is_translated": false
+      },
+      {
+        "title": "【Might and Magic VI～VIIIにインスパイアされた新作RPG「Spell & ...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【Might and Magic VI～VIIIにインスパイアされた新作RPG「Spell & ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174170.html",
+        "date": "2026-12-28",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-27T17:56:04.562911"
+  "last_updated": "2026-12-28T00:36:15.177512"
 }
