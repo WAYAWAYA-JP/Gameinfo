@@ -72,6 +72,18 @@
         "deadline": "2026年12月28日まで",
         "url": "https://store.epicgames.com/ja/p/monument-valley-3-e8f642",
         "date": "2026-12-27"
+      },
+      {
+        "title": "Alien: Isolation",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Alien: IsolationがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月29日まで",
+        "url": "https://store.epicgames.com/ja/p/alien-isolation",
+        "date": "2026-12-28"
       }
     ],
     "bundle": [
@@ -448,6 +460,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/together-after-dark/info/",
         "date": "2026-12-27"
+      },
+      {
+        "title": "グランド・セフト・オートV エンハンスト",
+        "platform": "Steam",
+        "type": "sale",
+        "description": "グランド・セフト・オートV エンハンストがSteamで50% OFFセール中です。",
+        "price": "¥2,190",
+        "originalPrice": "¥4,380",
+        "discount": "50% OFF",
+        "deadline": "",
+        "url": "https://store.steampowered.com/app/3240220",
+        "date": "2026-12-28"
       }
     ],
     "review": [
@@ -632,8 +656,86 @@
         "url": "https://doope.jp/2026/12174170.html",
         "date": "2026-12-28",
         "is_translated": false
+      },
+      {
+        "title": "【『Escape from Tarkov』シーズン2開幕で、過去最高「Steam同接6万人」突破...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『Escape from Tarkov』シーズン2開幕で、過去最高「Steam同接6万人」突破...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261228-487517/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【マルチ対応・恐竜なりきりサバイバル『The Isle』Steamで大ブーム、11年経って今がい...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【マルチ対応・恐竜なりきりサバイバル『The Isle』Steamで大ブーム、11年経って今がい...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261228-487489/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【Steamで今年「賛否両論」から大逆転したゲーム8選。怒涛のアプデで汚名返上、もはや“別物”に...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【Steamで今年「賛否両論」から大逆転したゲーム8選。怒涛のアプデで汚名返上、もはや“別物”に...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/special-column/20261225-487198/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【漫画「封神演義」のその後を描く新作ローグライトアクション！多彩な宝貝を駆使して最強の道士「申公...：レビュー】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【漫画「封神演義」のその後を描く新作ローグライトアクション！多彩な宝貝を駆使して最強の道士「申公...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/28/193459.html",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【レイトンとルークが再会した『レイトン教授と蒸気の新世界』、あなたの評価は「大満足」？それとも「...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【レイトンとルークが再会した『レイトン教授と蒸気の新世界』、あなたの評価は「大満足」？それとも「...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/28/193456.html",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【PC Gamer's hardware reviews of 2026: The PC gea...】",
+        "platform": "PC Gamer",
+        "type": "review",
+        "description": "【PC Gamer's hardware reviews of 2026: The PC gea...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
+        "date": "2026-12-28",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-28T04:49:53.050927"
+  "last_updated": "2026-12-28T19:45:40.569271"
 }
