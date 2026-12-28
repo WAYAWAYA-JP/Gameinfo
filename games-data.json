@@ -472,6 +472,18 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/3240220",
         "date": "2026-12-28"
+      },
+      {
+        "title": "UNBEATABLE",
+        "platform": "Various",
+        "type": "sale",
+        "description": "UNBEATABLEがVariousで-40%セール中です。",
+        "price": "$16.68",
+        "originalPrice": "",
+        "discount": "-40%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/unbeatable/info/",
+        "date": "2026-12-28"
       }
     ],
     "review": [
@@ -734,8 +746,60 @@
         "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
         "date": "2026-12-28",
         "is_translated": true
+      },
+      {
+        "title": "【高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Ep...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Ep...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【中世自由サンドボックスRPG『歴史の終わり』1月11日正式リリースへ。プレイヤーが何もしなくて...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【中世自由サンドボックスRPG『歴史の終わり』1月11日正式リリースへ。プレイヤーが何もしなくて...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261228-487605/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/interviewsjp/20261228-487552/",
+        "date": "2026-12-28",
+        "is_translated": false
+      },
+      {
+        "title": "【ボリュームが凄い…！『勝利の女神：NIKKE』より「エレグ」が1/4スケールでフィギュア化、表...：レビュー】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【ボリュームが凄い…！『勝利の女神：NIKKE』より「エレグ」が1/4スケールでフィギュア化、表...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/29/193465.html",
+        "date": "2026-12-28",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-28T19:45:40.569271"
+  "last_updated": "2026-12-28T22:13:14.734369"
 }
