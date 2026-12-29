@@ -698,8 +698,21 @@
         "url": "https://www.inside-games.jp/article/2026/12/29/193465.html",
         "date": "2026-12-28",
         "is_translated": false
+      },
+      {
+        "title": "【D&D’s 2026 Releases Review: The Promise and Pro...】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【D&D’s 2026 Releases Review: The Promise and Pro...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
+        "date": "2026-12-29",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-29T03:29:29.764111"
+  "last_updated": "2026-12-29T05:57:01.745961"
 }
