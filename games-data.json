@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "Dungeon Clawler",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Dungeon ClawlerがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月23日まで",
-        "url": "https://store.epicgames.com/ja/p/dungeon-clawler-e9f16f",
-        "date": "2026-12-22"
-      },
-      {
         "title": "Fortune Seller",
         "platform": "Epic Games",
         "type": "free",
@@ -87,30 +75,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Void Reaver, Arcadium - Space Odyssey, ",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Void Reaver, Arcadium - Space Odyssey, のバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/shoot-for-team-rubicon",
-        "date": "2026-12-19"
-      },
-      {
-        "title": "Pay What You WantGet Little Rocket Lab, Battle Suit Aces, Le",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Little Rocket Lab, Battle Suit Aces, LeのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/handheld-verified-collection",
-        "date": "2026-12-19"
-      },
       {
         "title": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:",
         "platform": "Humble Bundle",
@@ -209,18 +173,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "Resident Evil Requiem",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Resident Evil RequiemがVariousで-53%セール中です。",
-        "price": "$32.89",
-        "originalPrice": "",
-        "discount": "-53%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/resident-evil-requiem/info/",
-        "date": "2026-12-22"
-      },
       {
         "title": "Gothic 1 Remake",
         "platform": "Various",
@@ -488,58 +440,6 @@
     ],
     "review": [
       {
-        "title": "【【コスプレ】水着の『ブラウンダスト2』『NIKKE』、魅惑の夏衣装ライザまで！ホットすぎた「夏...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【【コスプレ】水着の『ブラウンダスト2』『NIKKE』、魅惑の夏衣装ライザまで！ホットすぎた「夏...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/24/193266.html",
-        "date": "2026-12-24",
-        "is_translated": false
-      },
-      {
-        "title": "【注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261224-486987/",
-        "date": "2026-12-24",
-        "is_translated": false
-      },
-      {
-        "title": "【高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Games...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【高評価ドット絵RPG『Sea of Stars』24時間限定で無料配布中、Epic Games...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261225-487029/",
-        "date": "2026-12-24",
-        "is_translated": false
-      },
-      {
-        "title": "【Path of Exile 2 review: The pinnacle of modern ...】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【Path of Exile 2 review: The pinnacle of modern ...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-        "date": "2026-12-24",
-        "is_translated": true
-      },
-      {
         "title": "【Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根...：レビュー】",
         "platform": "AUTOMATON",
         "type": "review",
@@ -801,5 +701,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28T22:13:14.734369"
+  "last_updated": "2026-12-29T03:29:29.764111"
 }
