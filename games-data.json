@@ -72,6 +72,18 @@
         "deadline": "2026年12月29日まで",
         "url": "https://store.epicgames.com/ja/p/alien-isolation",
         "date": "2026-12-28"
+      },
+      {
+        "title": "The Survivalists",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "The SurvivalistsがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月30日まで",
+        "url": "https://store.epicgames.com/ja/p/the-survivalists-a43bfc",
+        "date": "2026-12-29"
       }
     ],
     "bundle": [
@@ -436,6 +448,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/unbeatable/info/",
         "date": "2026-12-28"
+      },
+      {
+        "title": "Two Skateboards Driving Simulator",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Two Skateboards Driving SimulatorがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/two-skateboards-driving-simulator/info/",
+        "date": "2026-12-29"
       }
     ],
     "review": [
@@ -711,8 +735,60 @@
         "url": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
         "date": "2026-12-29",
         "is_translated": true
+      },
+      {
+        "title": "【新たなサイコホラー『叫魂JIAOHUN』先行プレイ感想。美しさは不穏さに、オリエンタルは不気味...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【新たなサイコホラー『叫魂JIAOHUN』先行プレイ感想。美しさは不穏さに、オリエンタルは不気味...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/reportjp/jiaohun-20261229-487688/",
+        "date": "2026-12-29",
+        "is_translated": false
+      },
+      {
+        "title": "【傑作の現世代フルリメイク「Heroes of Might and Magic III Rema...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【傑作の現世代フルリメイク「Heroes of Might and Magic III Rema...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174175.html",
+        "date": "2026-12-29",
+        "is_translated": false
+      },
+      {
+        "title": "【『GTA6』出演俳優のひとりが“ゲームは無駄な時間”としてプレイせず。でも収録は3年超、台本の...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【『GTA6』出演俳優のひとりが“ゲームは無駄な時間”としてプレイせず。でも収録は3年超、台本の...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/29/193492.html",
+        "date": "2026-12-29",
+        "is_translated": false
+      },
+      {
+        "title": "【台湾の美麗コスプレイヤーがお出迎え！初プレイアブル出展の錬金術ローグライト『Lumora: M...】",
+        "platform": "インサイド",
+        "type": "review",
+        "description": "【台湾の美麗コスプレイヤーがお出迎え！初プレイアブル出展の錬金術ローグライト『Lumora: M...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.inside-games.jp/article/2026/12/29/193487.html",
+        "date": "2026-12-29",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-29T05:57:01.745961"
+  "last_updated": "2026-12-29T16:57:27.875517"
 }
