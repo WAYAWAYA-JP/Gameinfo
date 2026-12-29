@@ -787,8 +787,34 @@
         "url": "https://www.inside-games.jp/article/2026/12/29/193487.html",
         "date": "2026-12-29",
         "is_translated": false
+      },
+      {
+        "title": "【『VRChat』Steam版で過去最高同接「約9万人」を記録。オンラインライブに年越しイベント...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『VRChat』Steam版で過去最高同接「約9万人」を記録。オンラインライブに年越しイベント...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261229-487733/",
+        "date": "2026-12-29",
+        "is_translated": false
+      },
+      {
+        "title": "【Review: Fox’s ‘Baywatch’ Reboot Is a Glorious T...】",
+        "platform": "Polygon",
+        "type": "review",
+        "description": "【Review: Fox’s ‘Baywatch’ Reboot Is a Glorious T...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
+        "date": "2026-12-29",
+        "is_translated": true
       }
     ]
   },
-  "last_updated": "2026-12-29T16:57:27.875517"
+  "last_updated": "2026-12-29T19:48:07.577795"
 }
