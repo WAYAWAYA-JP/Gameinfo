@@ -72,6 +72,18 @@
         "deadline": "2026年12月30日まで",
         "url": "https://store.epicgames.com/ja/p/the-survivalists-a43bfc",
         "date": "2026-12-29"
+      },
+      {
+        "title": "Another Crab's Treasure",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "Another Crab's TreasureがEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2026年12月31日まで",
+        "url": "https://store.epicgames.com/ja/p/another-crabs-treasure-643c46",
+        "date": "2026-12-30"
       }
     ],
     "bundle": [
@@ -170,6 +182,18 @@
         "deadline": "",
         "url": "https://www.indiegala.com/bundle/massive-music5-bundle",
         "date": "2026-12-26"
+      },
+      {
+        "title": "Pixel Traditions 6 Bundle",
+        "platform": "IndieGala",
+        "type": "bundle",
+        "description": "Pixel Traditions 6 BundleのバンドルがIndieGalaで販売中です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://www.indiegala.com/bundle/pixel-traditions6-bundle",
+        "date": "2026-12-30"
       }
     ],
     "sale": [
@@ -387,6 +411,18 @@
         "discount": "-100%",
         "deadline": "",
         "url": "https://isthereanydeal.com/game/train-sim-world-7-metrolink-holiday-train-pack/info/",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "Alien: Isolation",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Alien: IsolationがVariousで-74%セール中です。",
+        "price": "$10.40",
+        "originalPrice": "",
+        "discount": "-74%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/alien-isolation/info/",
         "date": "2026-12-30"
       }
     ],
@@ -754,8 +790,34 @@
         "url": "https://www.inside-games.jp/article/2026/12/30/193509.html",
         "date": "2026-12-30",
         "is_translated": false
+      },
+      {
+        "title": "【Steamの今年売れた・プレイされたゲームTOP100が公開。定価790円の『めっちゃカメレオ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【Steamの今年売れた・プレイされたゲームTOP100が公開。定価790円の『めっちゃカメレオ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261230-487850/",
+        "date": "2026-12-30",
+        "is_translated": false
+      },
+      {
+        "title": "【日本のSteamユーザー、英語圏よりも「じっくり遊んでからレビューしてる」との調査結果。投稿傾...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【日本のSteamユーザー、英語圏よりも「じっくり遊んでからレビューしてる」との調査結果。投稿傾...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20261230-487797/",
+        "date": "2026-12-30",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-30T04:58:19.593022"
+  "last_updated": "2026-12-30T16:49:11.205736"
 }
