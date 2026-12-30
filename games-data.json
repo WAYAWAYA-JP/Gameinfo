@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "Fortune Seller",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "Fortune SellerがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月24日まで",
-        "url": "https://store.epicgames.com/ja/p/fortune-seller-218103",
-        "date": "2026-12-23"
-      },
-      {
         "title": "Sea of Stars: Sunset Edition",
         "platform": "Epic Games",
         "type": "free",
@@ -185,78 +173,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "Gothic 1 Remake",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Gothic 1 RemakeがVariousで-53%セール中です。",
-        "price": "$23.44",
-        "originalPrice": "",
-        "discount": "-53%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/gothic-1-remake/info/",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Clair Obscur: Expedition 33",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Clair Obscur: Expedition 33がVariousで-34%セール中です。",
-        "price": "$32.75",
-        "originalPrice": "",
-        "discount": "-34%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/clair-obscur-expedition-33/info/",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Outer Wilds",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Outer WildsがVariousで-61%セール中です。",
-        "price": "$9.75",
-        "originalPrice": "",
-        "discount": "-61%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/outer-wilds/info/",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "PRAGMATA",
-        "platform": "Various",
-        "type": "sale",
-        "description": "PRAGMATAがVariousで-46%セール中です。",
-        "price": "$32.39",
-        "originalPrice": "",
-        "discount": "-46%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/pragmata/info/",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Monster Hunter Wilds",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Monster Hunter WildsがVariousで-39%セール中です。",
-        "price": "$24.59",
-        "originalPrice": "",
-        "discount": "-39%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/monster-hunter-wilds/info/",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Courier of the Dead",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Courier of the DeadがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/courier-of-the-dead/info/",
-        "date": "2026-12-23"
-      },
       {
         "title": "Wondering Heart",
         "platform": "Various",
@@ -463,71 +379,6 @@
       }
     ],
     "review": [
-      {
-        "title": "【Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261225-487135/",
-        "date": "2026-12-25",
-        "is_translated": false
-      },
-      {
-        "title": "【SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
-        "date": "2026-12-25",
-        "is_translated": false
-      },
-      {
-        "title": "【基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃな...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃな...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/columnjp/20261225-487061/",
-        "date": "2026-12-25",
-        "is_translated": false
-      },
-      {
-        "title": "【『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサ...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730/",
-        "date": "2026-12-25",
-        "is_translated": false
-      },
-      {
-        "title": "【『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261225-487145/",
-        "date": "2026-12-25",
-        "is_translated": false
-      },
       {
         "title": "【スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic G...：レビュー】",
         "platform": "AUTOMATON",
@@ -813,8 +664,47 @@
         "url": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
         "date": "2026-12-29",
         "is_translated": true
+      },
+      {
+        "title": "【プーチン政権によるウクライナ侵攻に強い影響を受けたシリーズ最新作「Metro 2039」がロシ...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【プーチン政権によるウクライナ侵攻に強い影響を受けたシリーズ最新作「Metro 2039」がロシ...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174220.html",
+        "date": "2026-12-30",
+        "is_translated": false
+      },
+      {
+        "title": "【「Forza Horizon 6」に多数の新車を導入する“レジェンド・エクスプローラー”のゲー...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【「Forza Horizon 6」に多数の新車を導入する“レジェンド・エクスプローラー”のゲー...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174219.html",
+        "date": "2026-12-30",
+        "is_translated": false
+      },
+      {
+        "title": "【Valveが「Steam」の多彩な販売データをまとめた「ベストオブ2026」の分野別上位タイト...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【Valveが「Steam」の多彩な販売データをまとめた「ベストオブ2026」の分野別上位タイト...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2026/12174217.html",
+        "date": "2026-12-29",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-29T19:48:07.577795"
+  "last_updated": "2026-12-30T01:46:50.092509"
 }
