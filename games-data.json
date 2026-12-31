@@ -72,6 +72,18 @@
         "deadline": "2026年12月31日まで",
         "url": "https://store.epicgames.com/ja/p/another-crabs-treasure-643c46",
         "date": "2026-12-30"
+      },
+      {
+        "title": "PAYDAY 3",
+        "platform": "Epic Games",
+        "type": "free",
+        "description": "PAYDAY 3がEpic Gamesで無料配布中です。",
+        "price": "無料",
+        "originalPrice": "",
+        "discount": "100% OFF",
+        "deadline": "2027年01月07日まで",
+        "url": "https://store.epicgames.com/ja/p/payday-3",
+        "date": "2026-12-31"
       }
     ],
     "bundle": [
@@ -448,6 +460,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/alien-isolation/info/",
         "date": "2026-12-30"
+      },
+      {
+        "title": "Train Simulator: The Holiday Express",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Train Simulator: The Holiday ExpressがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/train-simulator-the-holiday-express/info/",
+        "date": "2026-12-31"
       }
     ],
     "review": [
@@ -853,8 +877,34 @@
         "url": "https://doope.jp/2026/12174234.html",
         "date": "2026-12-30",
         "is_translated": false
+      },
+      {
+        "title": "【基本プレイ無料『七つの大罪：Origin』大型アプデがめちゃくちゃデカい。ついに「殲滅状態（ア...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【基本プレイ無料『七つの大罪：Origin』大型アプデがめちゃくちゃデカい。ついに「殲滅状態（ア...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/the-seven-deadly-sins-origin-20261231-487864/",
+        "date": "2026-12-31",
+        "is_translated": false
+      },
+      {
+        "title": "【PS5/PS4向け「PS Plusフリープレイ」1月はなんと協力マルチ『ゴースト・オブ・ヨウテ...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【PS5/PS4向け「PS Plusフリープレイ」1月はなんと協力マルチ『ゴースト・オブ・ヨウテ...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/psplus-20261231-487922/",
+        "date": "2026-12-31",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-31T05:01:15.182228"
+  "last_updated": "2026-12-31T16:58:46.676874"
 }
