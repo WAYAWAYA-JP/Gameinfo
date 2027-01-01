@@ -424,6 +424,18 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/elden-ring/info/",
         "date": "2027-01-01"
+      },
+      {
+        "title": "Another Crab's Treasure",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Another Crab's TreasureがVariousで-70%セール中です。",
+        "price": "$9.14",
+        "originalPrice": "",
+        "discount": "-70%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/another-crabs-treasure/info/",
+        "date": "2027-01-01"
       }
     ],
     "review": [
@@ -842,8 +854,21 @@
         "url": "https://www.inside-games.jp/article/2027/01/01/193614.html",
         "date": "2027-01-01",
         "is_translated": false
+      },
+      {
+        "title": "【『エルデンリング』実写映画版の監督、ゲームが好きすぎてキャスト陣を集め「実演プレイ会」していた...】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『エルデンリング』実写映画版の監督、ゲームが好きすぎてキャスト陣を集め「実演プレイ会」していた...】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20270101-488088/",
+        "date": "2027-01-01",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2027-01-01T17:06:14.188103"
+  "last_updated": "2027-01-01T19:40:03.987870"
 }
