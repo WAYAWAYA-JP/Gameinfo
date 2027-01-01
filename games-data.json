@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "DEATHLOOP",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "DEATHLOOPがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月26日まで",
-        "url": "https://store.epicgames.com/ja/p/deathloop",
-        "date": "2026-12-25"
-      },
-      {
         "title": "UNBEATABLE",
         "platform": "Epic Games",
         "type": "free",
@@ -87,30 +75,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Nicktoons & The Dice of Destiny, Bluey:のバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/outright-games-x-gamemill-big-family-fun-bundle",
-        "date": "2026-12-22"
-      },
-      {
-        "title": "Cursed Gate bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Cursed Gate bundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/cursed-gate-bundle",
-        "date": "2026-12-22"
-      },
       {
         "title": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The Midni",
         "platform": "Humble Bundle",
@@ -245,78 +209,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "PInlody Midnight Gold",
-        "platform": "Various",
-        "type": "sale",
-        "description": "PInlody Midnight GoldがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
-        "date": "2026-12-25"
-      },
-      {
-        "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Sekiro™: Shadows Die Twice - GOTY EditionがSteamで50% OFFセール中です。",
-        "price": "¥4,180",
-        "originalPrice": "¥8,360",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/814380",
-        "date": "2026-12-25"
-      },
-      {
-        "title": "サイバーパンク2077",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "サイバーパンク2077がSteamで70% OFFセール中です。",
-        "price": "¥2,633",
-        "originalPrice": "¥8,778",
-        "discount": "70% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1091500",
-        "date": "2026-12-25"
-      },
-      {
-        "title": "Bunnyhop",
-        "platform": "Various",
-        "type": "sale",
-        "description": "BunnyhopがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/bunnyhop/info/",
-        "date": "2026-12-25"
-      },
-      {
-        "title": "Fortune Seller",
-        "platform": "Various",
-        "type": "sale",
-        "description": "Fortune SellerがVariousで-30%セール中です。",
-        "price": "$4.89",
-        "originalPrice": "",
-        "discount": "-30%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/fortune-seller/info/",
-        "date": "2026-12-25"
-      },
-      {
-        "title": "FINAL FANTASY VII REBIRTH",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REBIRTHがSteamで85% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥6,578",
-        "discount": "85% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2909400",
-        "date": "2026-12-25"
-      },
       {
         "title": "DEATHLOOP",
         "platform": "Various",
@@ -475,45 +367,6 @@
       }
     ],
     "review": [
-      {
-        "title": "【月面まるごとお掃除ゲーム「Moon Sweepers」の販売が200万本を突破：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【月面まるごとお掃除ゲーム「Moon Sweepers」の販売が200万本を突破：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174194.html",
-        "date": "2026-12-27",
-        "is_translated": false
-      },
-      {
-        "title": "【だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【だまし絵パズル『モニュメントバレー3』24時間限定で無料配布中、Epic Gamesストアにて...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261228-487419/",
-        "date": "2026-12-27",
-        "is_translated": false
-      },
-      {
-        "title": "【『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『白銀の城』のストーリーがめちゃくちゃよかった。一夜限りの『VA-11 Hall-A』10周年...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/now-gaming/20261227-487383/",
-        "date": "2026-12-27",
-        "is_translated": false
-      },
       {
         "title": "【Might and Magic VI～VIIIにインスパイアされた新作RPG「Spell & ...：レビュー】",
         "platform": "doope!",
@@ -903,8 +756,21 @@
         "url": "https://automaton-media.com/articles/newsjp/psplus-20261231-487922/",
         "date": "2026-12-31",
         "is_translated": false
+      },
+      {
+        "title": "【噂：Nintendo Switch 2版「Dead Island 2」が台湾のレーティング審査...：レビュー】",
+        "platform": "doope!",
+        "type": "review",
+        "description": "【噂：Nintendo Switch 2版「Dead Island 2」が台湾のレーティング審査...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://doope.jp/2027/01174228.html",
+        "date": "2027-01-01",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2026-12-31T19:42:03.714033"
+  "last_updated": "2027-01-01T01:48:00.774060"
 }
