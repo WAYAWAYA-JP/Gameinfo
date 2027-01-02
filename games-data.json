@@ -376,6 +376,18 @@
         "deadline": "",
         "url": "https://store.steampowered.com/app/2215430",
         "date": "2027-01-02"
+      },
+      {
+        "title": "Wondering Heart",
+        "platform": "Various",
+        "type": "sale",
+        "description": "Wondering HeartがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/wondering-heart/info/",
+        "date": "2027-01-02"
       }
     ],
     "review": [
@@ -664,8 +676,34 @@
         "url": "https://automaton-media.com/articles/newsjp/20270101-488088/",
         "date": "2027-01-01",
         "is_translated": false
+      },
+      {
+        "title": "【『パズドラ』放置ゲーム『タスクバー＆ドラゴンズ』継続的に“1万人”に遊ばれ、年末年始のStea...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『パズドラ』放置ゲーム『タスクバー＆ドラゴンズ』継続的に“1万人”に遊ばれ、年末年始のStea...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/20270102-488158/",
+        "date": "2027-01-02",
+        "is_translated": false
+      },
+      {
+        "title": "【『スプラトゥーン』公式アカウントが投稿した動画に「4」という数字があると話題に。続編の匂わせか...：レビュー】",
+        "platform": "AUTOMATON",
+        "type": "review",
+        "description": "【『スプラトゥーン』公式アカウントが投稿した動画に「4」という数字があると話題に。続編の匂わせか...：レビュー】のレビュー記事です。",
+        "price": "",
+        "originalPrice": "",
+        "discount": "",
+        "deadline": "",
+        "url": "https://automaton-media.com/articles/newsjp/spla-20260102-488132/",
+        "date": "2027-01-02",
+        "is_translated": false
       }
     ]
   },
-  "last_updated": "2027-01-02T04:53:24.936340"
+  "last_updated": "2027-01-02T15:59:01.699669"
 }
