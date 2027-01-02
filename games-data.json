@@ -2,18 +2,6 @@
   "pc": {
     "free": [
       {
-        "title": "UNBEATABLE",
-        "platform": "Epic Games",
-        "type": "free",
-        "description": "UNBEATABLEがEpic Gamesで無料配布中です。",
-        "price": "無料",
-        "originalPrice": "",
-        "discount": "100% OFF",
-        "deadline": "2026年12月27日まで",
-        "url": "https://store.epicgames.com/ja/p/unbeatable-e0ea49",
-        "date": "2026-12-26"
-      },
-      {
         "title": "Monument Valley 3",
         "platform": "Epic Games",
         "type": "free",
@@ -75,42 +63,6 @@
       }
     ],
     "bundle": [
-      {
-        "title": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The Midni",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Bootstrap Island, CONVRGENCE, The MidniのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/upload-vr-winter-2026",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Pay What You WantGet Biped 2, We, Junk Artist, Swords 'n Mag",
-        "platform": "Humble Bundle",
-        "type": "bundle",
-        "description": "Pay What You WantGet Biped 2, We, Junk Artist, Swords 'n MagのバンドルがHumble Bundleで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.humblebundle.com/games/party-games-for-the-holidays",
-        "date": "2026-12-23"
-      },
-      {
-        "title": "Noble Desires Bundle",
-        "platform": "IndieGala",
-        "type": "bundle",
-        "description": "Noble Desires BundleのバンドルがIndieGalaで販売中です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.indiegala.com/bundle/noble-desires-bundle",
-        "date": "2026-12-23"
-      },
       {
         "title": "Pay What You WantGet Supermarket Chaos, Tidy Up the Town, To",
         "platform": "Humble Bundle",
@@ -221,54 +173,6 @@
       }
     ],
     "sale": [
-      {
-        "title": "DEATHLOOP",
-        "platform": "Various",
-        "type": "sale",
-        "description": "DEATHLOOPがVariousで-100%セール中です。",
-        "price": "$0.00",
-        "originalPrice": "",
-        "discount": "-100%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/deathloop/info/",
-        "date": "2026-12-26"
-      },
-      {
-        "title": "Ghost of Tsushima DIRECTOR'S CUT",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "Ghost of Tsushima DIRECTOR'S CUTがSteamで50% OFFセール中です。",
-        "price": "¥3,795",
-        "originalPrice": "¥7,590",
-        "discount": "50% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/2215430",
-        "date": "2026-12-26"
-      },
-      {
-        "title": "FINAL FANTASY VII REMAKE INTERGRADE",
-        "platform": "Steam",
-        "type": "sale",
-        "description": "FINAL FANTASY VII REMAKE INTERGRADEがSteamで82% OFFセール中です。",
-        "price": "¥986",
-        "originalPrice": "¥5,478",
-        "discount": "82% OFF",
-        "deadline": "",
-        "url": "https://store.steampowered.com/app/1462040",
-        "date": "2026-12-26"
-      },
-      {
-        "title": "Stray",
-        "platform": "Various",
-        "type": "sale",
-        "description": "StrayがVariousで-62%セール中です。",
-        "price": "$11.38",
-        "originalPrice": "",
-        "discount": "-62%",
-        "deadline": "",
-        "url": "https://isthereanydeal.com/game/stray/info/",
-        "date": "2026-12-26"
-      },
       {
         "title": "The Seven Enchantments",
         "platform": "Various",
@@ -436,152 +340,21 @@
         "deadline": "",
         "url": "https://isthereanydeal.com/game/another-crabs-treasure/info/",
         "date": "2027-01-01"
+      },
+      {
+        "title": "PInlody Midnight Gold",
+        "platform": "Various",
+        "type": "sale",
+        "description": "PInlody Midnight GoldがVariousで-100%セール中です。",
+        "price": "$0.00",
+        "originalPrice": "",
+        "discount": "-100%",
+        "deadline": "",
+        "url": "https://isthereanydeal.com/game/pinlody-midnight-gold/info/",
+        "date": "2027-01-02"
       }
     ],
     "review": [
-      {
-        "title": "【Might and Magic VI～VIIIにインスパイアされた新作RPG「Spell & ...：レビュー】",
-        "platform": "doope!",
-        "type": "review",
-        "description": "【Might and Magic VI～VIIIにインスパイアされた新作RPG「Spell & ...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://doope.jp/2026/12174170.html",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【『Escape from Tarkov』シーズン2開幕で、過去最高「Steam同接6万人」突破...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【『Escape from Tarkov』シーズン2開幕で、過去最高「Steam同接6万人」突破...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261228-487517/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【マルチ対応・恐竜なりきりサバイバル『The Isle』Steamで大ブーム、11年経って今がい...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【マルチ対応・恐竜なりきりサバイバル『The Isle』Steamで大ブーム、11年経って今がい...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261228-487489/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【Steamで今年「賛否両論」から大逆転したゲーム8選。怒涛のアプデで汚名返上、もはや“別物”に...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【Steamで今年「賛否両論」から大逆転したゲーム8選。怒涛のアプデで汚名返上、もはや“別物”に...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/special-column/20261225-487198/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【漫画「封神演義」のその後を描く新作ローグライトアクション！多彩な宝貝を駆使して最強の道士「申公...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【漫画「封神演義」のその後を描く新作ローグライトアクション！多彩な宝貝を駆使して最強の道士「申公...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/28/193459.html",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【レイトンとルークが再会した『レイトン教授と蒸気の新世界』、あなたの評価は「大満足」？それとも「...】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【レイトンとルークが再会した『レイトン教授と蒸気の新世界』、あなたの評価は「大満足」？それとも「...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/28/193456.html",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【PC Gamer's hardware reviews of 2026: The PC gea...】",
-        "platform": "PC Gamer",
-        "type": "review",
-        "description": "【PC Gamer's hardware reviews of 2026: The PC gea...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-        "date": "2026-12-28",
-        "is_translated": true
-      },
-      {
-        "title": "【高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Ep...：レビュー】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Ep...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【中世自由サンドボックスRPG『歴史の終わり』1月11日正式リリースへ。プレイヤーが何もしなくて...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【中世自由サンドボックスRPG『歴史の終わり』1月11日正式リリースへ。プレイヤーが何もしなくて...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/newsjp/20261228-487605/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり...】",
-        "platform": "AUTOMATON",
-        "type": "review",
-        "description": "【ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり...】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://automaton-media.com/articles/interviewsjp/20261228-487552/",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
-      {
-        "title": "【ボリュームが凄い…！『勝利の女神：NIKKE』より「エレグ」が1/4スケールでフィギュア化、表...：レビュー】",
-        "platform": "インサイド",
-        "type": "review",
-        "description": "【ボリュームが凄い…！『勝利の女神：NIKKE』より「エレグ」が1/4スケールでフィギュア化、表...：レビュー】のレビュー記事です。",
-        "price": "",
-        "originalPrice": "",
-        "discount": "",
-        "deadline": "",
-        "url": "https://www.inside-games.jp/article/2026/12/29/193465.html",
-        "date": "2026-12-28",
-        "is_translated": false
-      },
       {
         "title": "【D&D’s 2026 Releases Review: The Promise and Pro...】",
         "platform": "Polygon",
@@ -870,5 +643,5 @@
       }
     ]
   },
-  "last_updated": "2027-01-01T19:40:03.987870"
+  "last_updated": "2027-01-02T01:49:53.037169"
 }
